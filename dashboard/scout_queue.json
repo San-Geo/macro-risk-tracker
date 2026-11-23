@@ -1,19 +1,19 @@
 {
- "generated": "2026-11-16",
+ "generated": "2026-11-23",
  "model": "claude-sonnet-4-6",
- "new_count": 4,
- "pending_count": 20,
+ "new_count": 2,
+ "pending_count": 22,
  "expired_now": 0,
  "items": {
   "boj-officials-signal-rate-hikes-every-few-months-17d037": {
    "headline": "BOJ officials signal rate hikes every few months; 30yr JGB yields at 3.88%, 10yr at 2.61% \u2014 carry trade unwind risk acute",
-   "summary": "Japan's 30-year JGB yield reached 4.01\u20134.20% on Nov 13\u201316, 2026 (the highest level in decades), while the 10-year climbed to 2.88%. The BOJ faces a dilemma between fragile household consumption and imported inflation from a weak yen, with elevated Middle East oil prices compounding the fiscal burden.",
-   "as_of": "2026-11-16",
+   "summary": "Japan's 30-year JGB yield reached 4.01\u20134.03% in mid-November (10-year at 2.87% as of Nov 19), with the BOJ policy rate at 1.25% and market pricing for a December hike fluctuating between 65% and 80% amid global equity volatility. The FY27 budget draft and JGB issuance plan \u2014 key Takaichi fiscal-plan tests \u2014 are due in December, with MUFG flagging fiscal policy uncertainty as the dominant driver of JGB yields through year-end.",
+   "as_of": "2026-11-23",
    "sources": [
+    "https://theindustryspread.com/japan-jgb-hike-already-in-the-yield/",
     "https://tradingeconomics.com/japan/30-year-bond-yield",
-    "https://tradingeconomics.com/japan/government-bond-yield",
-    "https://www.bloomberg.com/markets/rates-bonds/government-bonds/japan",
-    "https://www.fxcm.com/au/insights/global-macro-and-markets-briefing-16-november-2026/"
+    "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-9-november-2026",
+    "https://tradingeconomics.com/japan/interest-rate"
    ],
    "materiality": "high",
    "classification": "existing_indicator",
@@ -21,12 +21,134 @@
    "target_indicator": "30-year JGB yield (%)",
    "proposed_indicator": null,
    "proposed_story": null,
-   "rationale": "The 30-year JGB at 4.01\u20134.20% is a fresh multi-decade high and significantly above any prior risk-tracker reading. With Japan holding >$1.1 trillion of US Treasuries, life insurers deeply underwater on duration, and an estimated $280bn of leveraged short-yen carry still outstanding, further yield rises could trigger a disorderly unwind. The BOJ's explicit acknowledgment that oil-price/Middle East tensions are cutting into corporate profits and household real income adds a new cross-story link to s20_sea_lanes.",
+   "rationale": "The 30-year JGB at 4.01\u20134.03% is a multi-decade high and an independent stress point for life insurers, pension funds, and JGB holders globally. The BOJ's hike-probability volatility (65\u201380% for December) combined with an upcoming Takaichi fiscal plan release creates a material near-term event risk. This directly updates the s2_japan 30-year JGB yield indicator and elevates the Takaichi plan financing clarity indicator from 'ok' toward 'unclear,' given MUFG's explicit warning that fiscal policy uncertainty is now the dominant yield driver.",
    "status": "pending",
    "first_seen": "2026-06-30",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
    "id": "boj-officials-signal-rate-hikes-every-few-months-17d037",
-   "sightings": 45
+   "sightings": 46
+  },
+  "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb": {
+   "headline": "Iran mines Strait of Hormuz at scale: six tankers struck on Nov 15\u201316, UKMTO confirms attack",
+   "summary": "Oil flows through the Strait of Hormuz fell to ~9.5 mb/d in the 10 days through Nov 19 (vs. 12.2 mb/d in October), with Iran averaging ~1 tanker attack per day and two supertankers struck by naval mines this week. The IEA's World Energy Outlook 2026 (Nov 19) confirms this is 'the largest supply disruption in the history of the global oil market,' though a Q4 crude surplus is now forming.",
+   "as_of": "2026-11-23",
+   "sources": [
+    "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
+    "https://www.cnbc.com/2026/11/20/oil-wti-brent-hormuz.html",
+    "https://houseofsaud.com/hormuz-oil-volumes-fall-november-2026/",
+    "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s20_sea_lanes",
+   "target_indicator": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "Hormuz status is captured by s20_sea_lanes. The active IEA designation as the largest-ever oil supply shock, combined with ~1 attack/day in November and a fresh mine-strike on two supertankers as of Nov 20, keeps this indicator at '1 contested' but trending toward '2' given IEA Director Birol stating confidence in shipping 'has been shattered.' The diverging crude (surplus) vs. diesel (shortage) dynamic is a nuance not captured by existing indicators \u2014 see item 2 below for the story_gap filing.",
+   "status": "pending",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
+   "sightings": 2,
+   "id": "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb"
+  },
+  "china-us-extend-rare-earth-export-control-suspen-7b2ee0": {
+   "headline": "China\u2013US extend rare-earth export-control suspension to Jan 10 2027, but heavy-RE prices already up 242%",
+   "summary": "China's MOFCOM issued Announcement 2026/58 on Nov 9, extending the suspension of six 2025 rare-earth and battery export control rules \u2014 including the extraterritorial '0.1% rule' \u2014 through Jan 10, 2027, as part of a two-month US-China trade truce in which the US also extended tariff exclusions on 178 Chinese products and suspended port fees on Chinese vessels. The April 2025 licensing regime for seven heavy rare earths (dysprosium, terbium, etc.) remains in force.",
+   "as_of": "2026-11-09",
+   "sources": [
+    "https://www.thompsonhinesmartrade.com/2026/11/china-extends-suspension-of-rare-earth-export-controls/",
+    "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027",
+    "https://hscodematch.com/news/china-keeps-rare-earth-export-controls-suspended-until-jan-10-2027/",
+    "https://globaltradealert.org/state-act/94713-china-government-announces-export-controls-on-rare-earth-related-items-and-technology-for-foreign-entities/"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s6_rare_earths",
+   "target_indicator": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "This is the pivotal biannual checkpoint for s6_rare_earths. The pause status indicator moves to '0 extended' (through Jan 10, 2027), but the materiality is high because (a) the extension is only 2 months, not a durable resolution; (b) the April 2025 licensing regime for seven heavy rare earths remains fully in force; (c) the Jan 10, 2027 expiry creates the next hard deadline during a period of continued US-China tension. The tracker should note the short extension window and log the Jan 10 expiry as a future event flag.",
+   "status": "pending",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
+   "sightings": 2,
+   "id": "china-us-extend-rare-earth-export-control-suspen-7b2ee0"
+  },
+  "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44": {
+   "headline": "AI capex\u2013revenue gap widens: Alphabet Q3 EPS misses by ~12%, AI equity sell-off signals circular-financing stress",
+   "summary": "The ECB's November 2026 Financial Stability Review (published ~Nov 18) explicitly names 'ambitious earnings expectations for AI firms' as a vulnerability that 'leaves financial markets vulnerable to abrupt adjustments,' alongside fiscal imbalances and geoeconomic tensions \u2014 marking the first time the ECB has elevated AI valuations to a primary systemic risk in its FSR. This comes as Amundi and S&P Global separately note a rotation out of AI stocks and growing scrutiny of AI capex-vs-revenue gaps.",
+   "as_of": "2026-11-18",
+   "sources": [
+    "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+    "https://eaccny.com/news/chapternews/ecb-financial-stability-review-november-2026/",
+    "https://research-center.amundi.com/article/global-investment-views-november-2026",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026"
+   ],
+   "materiality": "medium",
+   "classification": "existing_indicator",
+   "target_story": "s8_ai_capex",
+   "target_indicator": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The ECB FSR elevating AI valuations to a top-3 systemic risk is a significant institutional signal that the s8_ai_capex story has moved from an investor-community concern to a formal financial-stability watchdog concern. Combined with the FXCM report of a 4.97% NAS100 weekly decline on AI valuation questions and Amundi's explicit 'rotation out of AI-related stocks' call, the AI capex-vs-revenue gap indicator should be moved from '1 wide' to '2 widening fast.' The ECB specifically flags correlated valuation losses in non-bank bond portfolios as the transmission mechanism.",
+   "status": "pending",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-11-23",
+   "sightings": 2,
+   "id": "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44"
+  },
+  "iran-war-creates-structural-diesel-shortage-even-2c6b08": {
+   "headline": "Iran War Creates Structural Diesel Shortage Even as Crude Moves to Surplus",
+   "summary": "Reuters correspondent Ron Bousso (Nov 23) reports that the Iran war's destruction of Gulf refinery capacity has created a 'stubborn diesel shortage' persisting even as crude inventories rebuild and the IEA projects a Q4 crude surplus of 1.7 mb/d. No existing s20_sea_lanes indicator tracks the crude/refined-product split, which now carries independent inflation and industrial-activity risk.",
+   "as_of": "2026-11-23",
+   "sources": [
+    "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
+    "https://theprint.in/economy/global-oil-supply-fell-by-16-1-mn-barrels-per-day-at-peak-of-hormuz-disruption-iea-energy-outlook-2026/3103621/"
+   ],
+   "materiality": "medium",
+   "classification": "story_gap",
+   "target_story": "s20_sea_lanes",
+   "target_indicator": null,
+   "proposed_indicator": {
+    "label": "Crude-to-diesel spread divergence (war-induced refinery loss proxy)",
+    "type": "band",
+    "rubric": "0 = crack spread within \u00b1$5 of pre-war norm; 1 = diesel crack $5\u2013$15 above crude recovery trend; 2 = diesel crack >$15 above crude recovery trend, signalling structural refinery-capacity loss",
+    "sources": [
+     "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
+     "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/"
+    ],
+    "suggested_weight": 0.15
+   },
+   "proposed_story": null,
+   "rationale": "The crude/diesel bifurcation is a second-order shock from the Hormuz crisis. Diesel prices feed directly into agricultural, industrial, and logistics inflation globally, particularly for emerging-market importers. The existing s20 WTI indicator would show a falling crude price and signal 'easing' when the actual risk (diesel scarcity, persistent core inflation) is rising. A refined-product crack-spread indicator closes this gap.",
+   "status": "pending",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "sightings": 1,
+   "id": "iran-war-creates-structural-diesel-shortage-even-2c6b08"
+  },
+  "france-oat-bund-spread-at-156-bp-ahead-of-s-p-ra-6984d8": {
+   "headline": "France OAT-Bund Spread at 156 bp Ahead of S&P Rating Review Due Nov 27",
+   "summary": "The OAT-Bund 10-year spread was 156.3 bp as of Nov 17 \u2014 having peaked at 176 bp on Oct 23, wider than Italy and Greece \u2014 with S&P's sovereign rating review for France scheduled for Nov 27 and France's public debt projected at 121.7% of GDP. The ECB's November 2026 Financial Stability Review explicitly flags euro-area sovereign repricing risk and warns the ECB may face a difficult choice between backstop operations and a spreading confidence crisis.",
+   "as_of": "2026-11-17",
+   "sources": [
+    "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+    "https://admiralmarkets.com/analytics/traders-blog/oat-bund-spread-france-euro",
+    "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+    "https://www.tftc.io/france-oat-bund-spread-wider-italy-greece-debt-121-percent-gdp"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s10_france",
+   "target_indicator": "Rating action (0 stable / 1 negative outlook / 2 downgrade)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The S&P review on Nov 27 \u2014 4 days away \u2014 is a live binary catalyst for the s10_france rating-action indicator to move from 1 to 2. At 156 bp spread with debt above 121% of GDP and a fragmented parliament still unable to pass the full \u20ac54B budget, the probability of a downgrade or negative-outlook revision is non-trivial. The ECB FSR flagging euro-area sovereign fragility amplifies the contagion pathway. This is both an indicator-state update AND an imminent event flag.",
+   "status": "pending",
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "sightings": 1,
+   "id": "france-oat-bund-spread-at-156-bp-ahead-of-s-p-ra-6984d8"
   },
   "synchronized-global-sovereign-bond-rout-us-10y-a-b800bb": {
    "headline": "Synchronized global sovereign bond rout: US 10y at 4.80%, UK 30y at 5.82% (highest since 1998), German 10y at 2011 highs",
@@ -50,51 +172,6 @@
    "last_seen": "2026-11-16",
    "sightings": 12,
    "id": "synchronized-global-sovereign-bond-rout-us-10y-a-b800bb"
-  },
-  "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb": {
-   "headline": "Iran mines Strait of Hormuz at scale: six tankers struck on Nov 15\u201316, UKMTO confirms attack",
-   "summary": "Iran's IRGC Navy mined the southern transit route of the Strait of Hormuz, claiming six oil tankers caught fire over Nov 15\u201316 alone; a 3rd US aircraft carrier arrived in the region the same day. The strait \u2014 which carries ~20% of global oil \u2014 has been contested since Iran began restricting traffic in late February 2026 following US-Israeli strikes.",
-   "as_of": "2026-11-16",
-   "sources": [
-    "https://iranwire.com/en/news/160297-irgc-reports-explosions-aboard-two-oil-tankers-in-the-strait-of-hormuz/",
-    "https://houseofsaud.com/iran-tankers-mines-hormuz-ukmto-nov16/",
-    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Mines-in-Strait-of-Hormuz.html",
-    "https://abcnews.com/International/live-updates/iran-live-updates-tanker-attacked-strait-hormuz-ukmto/?id=138171071&entryId=138171210"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s20_sea_lanes",
-   "target_indicator": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "Six tankers struck by mines in a 48-hour window, with UKMTO confirming at least one attack independently and Iran explicitly warning commercial shipping off the southern transit route \u2014 this is an escalation from 'contested' toward 'functionally closed' for unescorted traffic. WTI crude and the Bund yield trajectory are directly affected; the s20 Hormuz/Red Sea status indicator should move to 2 (closed/near-closed for commercial unescorted transit). Also applies second-order pressure to s18_food_fertilizer (Hormuz fertilizer input disruption) and s6_rare_earths (Persian Gulf freight corridors).",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
-   "sightings": 1,
-   "id": "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb"
-  },
-  "china-us-extend-rare-earth-export-control-suspen-7b2ee0": {
-   "headline": "China\u2013US extend rare-earth export-control suspension to Jan 10 2027, but heavy-RE prices already up 242%",
-   "summary": "On Nov 9 2026, MOFCOM formally extended the suspension of the Oct-2025 rare-earth export-control package (Announcements 55\u201362) until Jan 10 2027 as part of a two-month US\u2013China trade-truce rollover. Despite the extension, the April 2025 licensing regime on dysprosium, terbium and yttrium remains fully in force, with Platts dysprosium oxide now at ~$4,100/kg outside China \u2014 a ~19x premium over domestic Chinese prices.",
-   "as_of": "2026-11-13",
-   "sources": [
-    "https://www.thompsonhinesmartrade.com/2026/11/china-extends-suspension-of-rare-earth-export-controls/",
-    "https://discoveryalert.com/analysis/rare-earth-export-controls-china-pause-prices-november-2026/",
-    "https://rawmaterials.net/rare-earth-export-controls-china-confirms-extension-of-trade-arrangements-with-u-s/"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s6_rare_earths",
-   "target_indicator": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The Nov-2025 pause status indicator moves from '1 expiring' back to '0 extended' \u2014 the cliff-edge lapse was avoided. However, the concurrent data point that the April-2025 dysprosium/terbium/yttrium license regime remains intact and has produced a ~19x ex-China price premium is highly material for the 'Ex-China heavy rare-earth price premium' indicator, which should be updated to reflect ~19x for Dy and ~125x for Y. The partial extension also reveals the fragility: each two-month rollover is a fresh negotiating pressure point.",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
-   "sightings": 1,
-   "id": "china-us-extend-rare-earth-export-control-suspen-7b2ee0"
   },
   "fed-december-hike-now-near-certain-us-cpi-2-8-10-e8254a": {
    "headline": "Fed December hike now near-certain; US CPI 2.8%, 10-year Treasury near 4.86% \u2014 tightening cycle resumes",
@@ -127,28 +204,6 @@
    "last_seen": "2026-11-16",
    "sightings": 1,
    "id": "fed-december-hike-now-near-certain-us-cpi-2-8-10-e8254a"
-  },
-  "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44": {
-   "headline": "AI capex\u2013revenue gap widens: Alphabet Q3 EPS misses by ~12%, AI equity sell-off signals circular-financing stress",
-   "summary": "Alphabet's Q3 2026 adjusted EPS of $2.67 missed the $3.02 consensus by ~12% despite cloud revenue more than doubling to $30.71bn, and AI-related shares have fallen broadly as investors question cash-flow sustainability. Wall Street is explicitly beginning to question AI valuations, while TSMC and CoreWeave offered strong guidance the same week \u2014 widening the divergence between infrastructure suppliers and hyperscaler profitability.",
-   "as_of": "2026-11-09",
-   "sources": [
-    "https://www.fxcm.com/markets/insights/global-macro-and-markets-briefing-02-november-2026/",
-    "https://www.deloitte.com/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html",
-    "https://tanaysuthar.substack.com/p/global-macro-weekly-15th-november"
-   ],
-   "materiality": "medium",
-   "classification": "existing_indicator",
-   "target_story": "s8_ai_capex",
-   "target_indicator": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "Alphabet's EPS miss on enormous capex spend is a live data point for the AI circular-financing story: capex is rising faster than monetisable revenue, the equity market is repricing that gap, and both Deloitte and FXCM cite it as a primary investor concern this week. The 'AI capex-vs-revenue gap concern' indicator should move from 1 (wide) toward 2 (widening fast), particularly given simultaneous IG-spread pressure from large-scale AI-linked debt issuance. The Anthropic IPO drawing 6x demand adds a secondary signal that private AI funding appetite remains strong even as public-market patience shrinks.",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
-   "sightings": 1,
-   "id": "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44"
   },
   "strait-of-hormuz-partial-reopening-in-early-june-3cc554": {
    "headline": "Strait of Hormuz: partial reopening in early June after ~3-month near-total blockade, but mines uncleared and flows well below pre-war levels (as of late June 2026)",
@@ -194,99 +249,6 @@
    "last_seen": "2026-11-09",
    "sightings": 6,
    "id": "china-japan-rare-earth-dual-use-controls-expand--f24a9c"
-  },
-  "nasdaq-enters-correction-11-9-after-democratic-m-9fb1dd": {
-   "headline": "Nasdaq enters correction (-11.9%) after Democratic midterm sweep triggers data-center moratorium fears",
-   "summary": "On November 5, the Nasdaq Composite fell 5.52% and the Nasdaq-100 dropped 6.4%\u2014its worst single day since March 2020\u2014wiping ~$2.5 trillion in market value as investors priced in tighter AI-infrastructure regulation following Democratic 'blue-wave' midterm victories. 40 of 41 state ballot measures on data-center construction restrictions passed, and ING simultaneously sought to offload a $500M portfolio of 12 data-center loans, the first visible bank-to-private-credit deleveraging in AI infrastructure.",
-   "as_of": "2026-11-05",
-   "sources": [
-    "https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges",
-    "https://www.cnbc.com/2026/11/06/ing-ai-data-center-loans-debt.html",
-    "https://thenextweb.com/news/ai-stocks-sell-off-nasdaq-correction",
-    "https://finance.yahoo.com/technology/ai/articles/ai-data-center-stocks-slip-112314079.html"
-   ],
-   "materiality": "high",
-   "classification": "story_gap",
-   "target_story": "s8_ai_capex",
-   "target_indicator": null,
-   "proposed_indicator": {
-    "label": "AI-capex political/regulatory headwind (0 none / 1 emerging / 2 acute)",
-    "type": "band",
-    "rubric": "0 = no material legislative or ballot-measure threat to data-center construction pipeline; 1 = isolated state-level moratoria or proposed regulation affecting <10% of planned US capacity; 2 = multi-state moratoria or federal legislation that credibly delays >10% of the announced hyperscaler/Stargate capex pipeline. Current reading: 2 (40/41 ballot measures passed restricting data-center construction across 10 states; Texas Governor-elect campaigned on a moratorium).",
-    "sources": [
-     "https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges",
-     "https://thenextweb.com/news/ai-stocks-sell-off-nasdaq-correction",
-     "https://en.sedaily.com/international/2026/11/06/nasdaq-plunges-55-percent-into-correction-on-ai-regulation"
-    ],
-    "suggested_weight": 0.25
-   },
-   "proposed_story": null,
-   "rationale": "s8_ai_capex already tracks capex-vs-revenue gap and GPU-backed debt stress, but has no indicator for the political/regulatory risk to the construction pipeline itself. The midterm ballot-measure wave is a structurally new transmission channel: it simultaneously raises the capex overhang risk (projects delayed = sunk-cost debt with no revenue) and the GPU-backed debt refinancing stress. The ING loan-sale is a leading edge of GPU/data-center debt redistribution into private credit (crosslinks s3_private_credit). A new ordinal indicator is needed to track this dimension.",
-   "status": "pending",
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-11-09",
-   "sightings": 1,
-   "id": "nasdaq-enters-correction-11-9-after-democratic-m-9fb1dd"
-  },
-  "euro-area-ppi-hits-record-11-1-global-energy-sho-90bf86": {
-   "headline": "Euro Area PPI hits record 11.1%; global energy shock feeding sticky upstream inflation and ECB rate-hike pressure",
-   "summary": "Eurozone producer-price inflation rose to a record 11.1% in October (the highest in the series), driven by energy-cost pass-through from the Hormuz oil shock, with the ECB holding its deposit rate at 2.5% despite inflation hitting a three-year high of 3.8% in September. Markets are pricing a December ECB hike, while China's factory-gate prices rose 5.0% YoY and UK motor-fuel prices were up ~30%, signalling a broad-based, energy-driven PPI shock across major economies.",
-   "as_of": "2026-11-08",
-   "sources": [
-    "https://tanaysuthar.substack.com/p/global-macro-weekly-8th-november",
-    "https://analysisofficial.substack.com/p/global-macro-week-ahead-nov-913-2026",
-    "https://www.hitchell.com/post/november-2026-market-update",
-    "https://research-center.amundi.com/article/global-investment-views-november-2026"
-   ],
-   "materiality": "high",
-   "classification": "new_risk",
-   "target_story": null,
-   "target_indicator": null,
-   "proposed_indicator": null,
-   "proposed_story": {
-    "name": "Energy-shock second-round inflation (stagflation corridor)",
-    "why": "The 2026 Hormuz disruption has now produced a simultaneous, multi-economy PPI surge (Eurozone record 11.1%, China +5.0%, UK fuel +30%) that is feeding into consumer prices and forcing central banks in both developed markets (ECB, BOE, RBA) and emerging markets to tighten even as growth slows. This is distinct from s20_sea_lanes (physical disruption) and s18_food_fertilizer (food/fertilizer specific); it represents a macro-financial transmission risk\u2014rising real rates, compressed corporate margins, EM hard-currency stress from imported inflation\u2014that cuts across multiple existing stories but is not fully captured by any single one. The IMF projects global headline inflation at 4.7% in 2026, and the feedback loop between energy prices, wage expectations, and central-bank credibility is the dominant macro risk for H1 2027.",
-    "proposed_level": 8,
-    "set": "Set 3",
-    "indicators": [
-     {
-      "label": "Eurozone PPI YoY (%)",
-      "type": "value",
-      "rubric": "Current: 11.1% (Oct 2026 record). Threshold: >8% = elevated; >10% = acute second-round risk. Source: Eurostat flash PPI release.",
-      "sources": [
-       "https://tanaysuthar.substack.com/p/global-macro-weekly-8th-november",
-       "https://analysisofficial.substack.com/p/global-macro-week-ahead-nov-913-2026"
-      ],
-      "suggested_weight": 0.3
-     },
-     {
-      "label": "Number of G20 CBs actively hiking (count, rolling 3-month)",
-      "type": "value",
-      "rubric": "0\u20132 = contained; 3\u20135 = coordinated tightening; 6+ = synchronised shock risk. Tracks ECB, BOE, RBA, Banxico, SARB, etc. Current: at least 4 (ECB Dec hike priced, RBA hiked to 6.85%, EM CBs turning hawkish per Nov-8 data).",
-      "sources": [
-       "https://www.marketintelshot.com/2026/11/2026-11-08-yield-inflation-rates-global.html",
-       "https://tanaysuthar.substack.com/p/global-macro-weekly-8th-november"
-      ],
-      "suggested_weight": 0.35
-     },
-     {
-      "label": "Stagflation signal composite (0 no / 1 partial / 2 confirmed)",
-      "type": "band",
-      "rubric": "0 = inflation falling AND growth above trend in all G7; 1 = inflation sticky + growth slowing in \u22652 G7; 2 = inflation rising + contraction in \u22651 G7 or global PMI <49. Current: 1 (inflation sticky across G7, Eurozone growth mixed, UK/Germany stagnating).",
-      "sources": [
-       "https://research-center.amundi.com/article/global-investment-views-november-2026",
-       "https://allaboutshipping.co.uk/wp-content/uploads/2026/11/GLOBAL_AND_REGIONAL_MONTHLY_November-2026.pdf"
-      ],
-      "suggested_weight": 0.35
-     }
-    ]
-   },
-   "rationale": "No existing story fully captures the second-order macro-financial transmission of the Hormuz energy shock into a synchronised global tightening cycle. s20_sea_lanes tracks the physical chokepoint; s18_food_fertilizer tracks food/fertilizer; s4_dev_debt tracks EM debt stress. But the cross-cutting risk\u2014record Eurozone PPI forcing ECB hikes even as growth slows, compressing sovereign fiscal space (France, Italy), raising EM hard-currency debt servicing costs, and tightening the AI-capex financing environment simultaneously\u2014warrants a dedicated story. The IMF's 4.7% global inflation forecast for 2026 and the ECB's reluctance to backstop French debt while also hiking rates is the core fragility.",
-   "status": "pending",
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-11-09",
-   "sightings": 1,
-   "id": "euro-area-ppi-hits-record-11-1-global-energy-sho-90bf86"
   }
  },
  "shown": 10

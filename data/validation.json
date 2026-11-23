@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20T19:14:55.594575+00:00",
+  "generated": "2026-11-23T23:02:22.671884+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -128,7 +128,7 @@
   "sensitivity": {
     "as_of_overall": 7.8,
     "max_story_swing": 2,
-    "max_overall_swing": 0.2,
+    "max_overall_swing": 0.3,
     "movers": [
       {
         "id": "license_flow",
@@ -138,33 +138,23 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.4,
-        "overall_swing": 0.2
-      },
-      {
-        "id": "regional_bank_stress",
-        "label": "Regional-bank CRE stress (0 calm / 1 isolated / 2 cluster)",
-        "story": "CRE maturity wall / regional banks",
-        "set": 2,
-        "weight": 1.5,
-        "story_swing": 2,
-        "set_swing": 0.4,
-        "overall_swing": 0.1
-      },
-      {
-        "id": "direct_lending_default",
-        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
-        "story": "Private credit's opaque expansion",
-        "set": 1,
-        "weight": 1.5,
-        "story_swing": 2,
-        "set_swing": 0.3,
-        "overall_swing": 0.2
+        "overall_swing": 0.3
       },
       {
         "id": "peg_deviation",
         "label": "Largest stablecoin max peg deviation (%)",
         "story": "Stablecoins & Treasury demand",
         "set": 1,
+        "weight": 1.5,
+        "story_swing": 2,
+        "set_swing": 0.3,
+        "overall_swing": 0.1
+      },
+      {
+        "id": "regional_bank_stress",
+        "label": "Regional-bank CRE stress (0 calm / 1 isolated / 2 cluster)",
+        "story": "CRE maturity wall / regional banks",
+        "set": 2,
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.3,
@@ -191,9 +181,19 @@
         "overall_swing": 0.2
       },
       {
-        "id": "china_ppi",
-        "label": "China PPI YoY (%) - large swing either way is worse",
-        "story": "China's price spillover (deflation or cost-push)",
+        "id": "direct_lending_default",
+        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
+        "story": "Private credit's opaque expansion",
+        "set": 1,
+        "weight": 1.5,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.2
+      },
+      {
+        "id": "truce_status",
+        "label": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
+        "story": "Critical minerals as a weapon",
         "set": 4,
         "weight": 1.0,
         "story_swing": 1,
@@ -201,9 +201,9 @@
         "overall_swing": 0.2
       },
       {
-        "id": "trade_actions",
-        "label": "New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating)",
-        "story": "China's price spillover (deflation or cost-push)",
+        "id": "re_blacklist",
+        "label": "US domestic RE producer blacklist (0 none / 1 entity-specific ban / 2 sector-wide ban)",
+        "story": "Critical minerals as a weapon",
         "set": 4,
         "weight": 1.0,
         "story_swing": 1,
@@ -211,8 +211,28 @@
         "overall_swing": 0.2
       },
       {
-        "id": "hormuz_redsea_status",
-        "label": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
+        "id": "ai_revenue_gap",
+        "label": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
+        "story": "AI build-out circular financing",
+        "set": 2,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.2
+      },
+      {
+        "id": "gpu_refi_stress",
+        "label": "GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute)",
+        "story": "AI build-out circular financing",
+        "set": 2,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.2
+      },
+      {
+        "id": "oil_price",
+        "label": "WTI crude oil (USD/bbl, CL=F)",
         "story": "Sea lanes & undersea cables",
         "set": 4,
         "weight": 1.0,
@@ -226,26 +246,6 @@
         "story": "Treasury basis trade (hidden leverage)",
         "set": 1,
         "weight": 1.5,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.1
-      },
-      {
-        "id": "dxy",
-        "label": "Broad US dollar index (FRED DTWEXBGS)",
-        "story": "Developing-world debt crisis",
-        "set": 3,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.1
-      },
-      {
-        "id": "truce_status",
-        "label": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
         "overall_swing": 0.1
