@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-23",
-  "generated_at": "2026-11-23 23:00 UTC",
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24 21:29 UTC",
   "aggregates": {
-    "1": 6.0,
+    "1": 5.8,
     "3": 4.8,
     "4": 6.6,
     "2": 5.4,
     "5": 5.5,
-    "overall": 7.8
+    "overall": 7.7
   },
-  "narrative": "**Headline:** Macro risk remains High overall, with two financial-system stories moderating but 9 stories at High or above.\n\n**Stories with level changes:**\n\n\u2022 **Hidden consumer debt** moved within Elevated (6\u21925): Subprime auto 60+ day delinquency fell to 6.27% in October, marking three consecutive months of year-over-year declines per Fitch Ratings. Reduced near-term distress in this household-leverage channel.\n\n\u2022 **Clearinghouses (financial chokepoint)** moved within Elevated (6\u21925): VIX declined to 26.62 from 31.43, lowering near-term volatility stress on clearing members and collateral cycles.\n\n**Watch closest:** Private credit's opaque expansion remains High\u2014the least-transparent corner of non-bank finance continues expanding without full regulatory visibility into leverage and liquidity mismatches.",
+  "narrative": "**HEADLINE**\nMacro risk remains High at 7.7, with nine stories at High or above and no intraday changes.\n\n**NO CHANGES**\nNo stories moved bands since the previous run.\n\n**HIGHEST-RISK STORY TO WATCH**\nPrivate credit's opaque expansion (level 8, High) \u2014 the system's least-transparent leverage point.",
   "stories": [
     {
       "id": "s1_basis_trade",
       "name": "Treasury basis trade (hidden leverage)",
       "set": 1,
       "base_level": 5,
-      "raw_level": 6.25,
+      "raw_level": 5.5,
       "level": 6,
       "band": "Elevated",
       "indicators": [
@@ -32,22 +32,22 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/SOFR",
-          "as_of": "2026-11-20",
+          "as_of": "2026-11-23",
           "provenance": "FRED"
         },
         {
           "id": "move",
           "label": "MOVE index (Treasury volatility)",
-          "value": 100.9137,
-          "band": 1,
+          "value": 98.9113,
+          "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
-          "delta": 0.75,
+          "delta": 0.0,
           "source": "market:^MOVE",
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -69,7 +69,7 @@
       "summary": "Hedge funds run a highly leveraged arbitrage between Treasury cash bonds and futures. It is a major source of liquidity, but a spike in funding costs or Treasury volatility can force rapid unwinds, as briefly happened in March 2020 and again in 2025.",
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=6",
       "spark": [
-        7,
+        6,
         6,
         6,
         6,
@@ -88,7 +88,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -104,7 +104,7 @@
         {
           "id": "usdjpy",
           "label": "USD/JPY (yen strengthening = lower = risk)",
-          "value": 158.986,
+          "value": 159.236,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -113,13 +113,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/JPY=X",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
           "id": "jgb30",
           "label": "30-year JGB yield (%)",
-          "value": 4.03,
+          "value": 4.014,
           "band": 2,
           "baseline_band": 0,
           "weight": 1.0,
@@ -128,7 +128,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-          "as_of": "2026-11-19",
+          "as_of": "2026-11-20",
           "provenance": "MOF"
         },
         {
@@ -154,8 +154,8 @@
         7,
         7,
         7,
-        7,
         6,
+        7,
         7,
         7,
         7,
@@ -169,7 +169,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -185,7 +185,7 @@
         {
           "id": "hy_oas",
           "label": "US high-yield OAS (%, \u2248310bps)",
-          "value": 3.76,
+          "value": 3.63,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -194,7 +194,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "as_of": "2026-11-20",
+          "as_of": "2026-11-23",
           "provenance": "FRED"
         },
         {
@@ -250,7 +250,7 @@
       ],
       "trend": {
         "prev": 8,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -281,7 +281,7 @@
         {
           "id": "real10",
           "label": "US 10y real yield (TIPS, %)",
-          "value": 2.77,
+          "value": 2.79,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -290,7 +290,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/DFII10",
-          "as_of": "2026-11-20",
+          "as_of": "2026-11-23",
           "provenance": "FRED"
         },
         {
@@ -321,7 +321,7 @@
         5,
         5,
         5,
-        5,
+        7,
         7,
         7,
         7,
@@ -331,7 +331,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -362,7 +362,7 @@
         {
           "id": "usdcny",
           "label": "USD/CNY (yuan depreciation = higher = risk)",
-          "value": 6.6548,
+          "value": 6.6635,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -371,7 +371,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CNY=X",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -412,7 +412,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -508,7 +508,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -524,7 +524,7 @@
         {
           "id": "peg_deviation",
           "label": "Largest stablecoin max peg deviation (%)",
-          "value": 0.11,
+          "value": 0.12,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -533,13 +533,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "DefiLlama"
         },
         {
           "id": "stablecoin_supply",
           "label": "Total USD stablecoin supply ($bn)",
-          "value": 284.3,
+          "value": 284.2,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -548,7 +548,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "DefiLlama"
         },
         {
@@ -589,7 +589,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -605,7 +605,7 @@
         {
           "id": "ig_oas",
           "label": "US investment-grade OAS (%) - big-issuer proxy",
-          "value": 0.98,
+          "value": 0.97,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -614,7 +614,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "as_of": "2026-11-20",
+          "as_of": "2026-11-23",
           "provenance": "FRED"
         },
         {
@@ -670,7 +670,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -736,7 +736,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -818,7 +818,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -894,12 +894,12 @@
         6,
         6,
         6,
-        6,
+        5,
         5
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": -1
       }
     },
@@ -915,7 +915,7 @@
         {
           "id": "gold",
           "label": "Gold price (USD/oz)",
-          "value": 3634.3999,
+          "value": 3550.2,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -924,7 +924,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/GC=F",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -980,7 +980,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1022,7 +1022,7 @@
           "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
           "as_of": "2026-04-01",
           "provenance": "FRED",
-          "age_days": 236,
+          "age_days": 237,
           "stale_for_cadence": true
         },
         {
@@ -1063,7 +1063,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1144,7 +1144,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1171,7 +1171,7 @@
           "source_url": "https://emp.lbl.gov/publications/queued-2026-edition-characteristics",
           "as_of": "2025-12-31",
           "provenance": "Agent",
-          "age_days": 330,
+          "age_days": 331,
           "stale_for_cadence": true
         },
         {
@@ -1227,7 +1227,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1243,7 +1243,7 @@
         {
           "id": "copper_price",
           "label": "Copper price (USD/lb, COMEX HG=F)",
-          "value": 5.612,
+          "value": 5.4825,
           "band": 1,
           "baseline_band": 1,
           "weight": 0.5,
@@ -1252,7 +1252,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/HG=F",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -1298,7 +1298,7 @@
         5,
         5,
         5,
-        5,
+        4,
         4,
         4,
         4,
@@ -1308,7 +1308,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1374,7 +1374,7 @@
         5,
         5,
         5,
-        5,
+        4,
         4,
         4,
         4,
@@ -1389,7 +1389,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1444,9 +1444,9 @@
           "cadence": "event",
           "stale": false,
           "source_url": "https://portwatch.imf.org",
-          "as_of": "2026-11-15",
+          "as_of": "2026-11-22",
           "provenance": "PortWatch",
-          "measured_note": "Strait of Hormuz 2.3 ships/day vs 76 normal (3%). Source: International Monetary Fund, PortWatch"
+          "measured_note": "Strait of Hormuz 2.7 ships/day vs 76 normal (4%). Source: International Monetary Fund, PortWatch"
         }
       ],
       "summary": "Food security depends on concentrated fertilizer supply chains - potash, phosphate, and gas-derived nitrogen - exposed to export curbs and shipping chokepoints. Curbs or input shocks feed through to prices with a lag.",
@@ -1471,7 +1471,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1552,7 +1552,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1577,14 +1577,14 @@
           "cadence": "event",
           "stale": false,
           "source_url": "https://portwatch.imf.org",
-          "as_of": "2026-11-15",
+          "as_of": "2026-11-22",
           "provenance": "PortWatch",
-          "measured_note": "Strait of Hormuz 2.3 ships/day vs 76 normal (3%); Bab el-Mandeb (Red Sea) 25.6 ships/day vs 68 normal (38%). Source: International Monetary Fund, PortWatch"
+          "measured_note": "Strait of Hormuz 2.7 ships/day vs 76 normal (4%); Bab el-Mandeb (Red Sea) 27 ships/day vs 68 normal (40%). Source: International Monetary Fund, PortWatch"
         },
         {
           "id": "oil_price",
           "label": "WTI crude oil (USD/bbl, CL=F)",
-          "value": 80.25,
+          "value": 81.45,
           "band": 1,
           "baseline_band": 1,
           "weight": 1.0,
@@ -1593,7 +1593,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CL=F",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -1634,7 +1634,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     },
@@ -1643,14 +1643,14 @@
       "name": "Clearinghouses (financial chokepoint)",
       "set": 1,
       "base_level": 4,
-      "raw_level": 5.0,
+      "raw_level": 4.75,
       "level": 5,
       "band": "Elevated",
       "indicators": [
         {
           "id": "vix",
           "label": "Equity volatility (VIX)",
-          "value": 26.62,
+          "value": 26.41,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -1659,22 +1659,22 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^VIX",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
           "id": "move_ccp",
           "label": "Treasury volatility (MOVE)",
-          "value": 100.9137,
-          "band": 1,
+          "value": 98.9113,
+          "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
-          "delta": 0.25,
+          "delta": 0.0,
           "source": "market:^MOVE",
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "Market"
         },
         {
@@ -1697,7 +1697,6 @@
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=14",
       "spark": [
         5,
-        5,
         4,
         5,
         5,
@@ -1711,11 +1710,12 @@
         5,
         5,
         6,
+        5,
         5
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-16",
+        "since": "2026-11-17",
         "change": 0
       }
     }
@@ -3729,7 +3729,7 @@
     "live_total": 19,
     "fell_back": 0,
     "agent_last": "2026-11-23",
-    "agent_days_ago": 0,
+    "agent_days_ago": 1,
     "agent_flags": 8,
     "offline": false,
     "carried": [],
@@ -3737,15 +3737,15 @@
     "portwatch": {
       "ok": 2,
       "total": 2,
-      "as_of": "2026-11-15"
+      "as_of": "2026-11-22"
     },
     "ledger_ok": true
   },
   "aggregates_trend": {
     "overall": {
       "prev": 7.8,
-      "since": "2026-11-16",
-      "change": 0.0,
+      "since": "2026-11-17",
+      "change": -0.1,
       "crosses_methodology": false,
       "ref_version": "3.0",
       "version": "3.0"
@@ -3778,13 +3778,13 @@
     "flags": []
   },
   "overall_breakdown": {
-    "overall": 7.8,
-    "breadth_mean": 5.69,
+    "overall": 7.7,
+    "breadth_mean": 5.64,
     "tail_mean": 7.0,
     "tail_k": 7,
     "n_high_stories": 9,
-    "soft_high": 7.0,
-    "correlated_premium": 1.5
+    "soft_high": 6.75,
+    "correlated_premium": 1.43
   },
   "method_version": "3.0",
   "plain": {
@@ -4220,8 +4220,8 @@
       {
         "id": "vix",
         "label": "VIX",
-        "value": 35.89,
-        "as_of": "2026-11-20",
+        "value": 26.62,
+        "as_of": "2026-11-23",
         "unit": "",
         "note": "Expected US stock-market volatility - the most-watched fear gauge. Calm markets usually sit below ~20.",
         "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -4238,8 +4238,8 @@
       {
         "id": "hy_oas",
         "label": "High-yield spread",
-        "value": 3.76,
-        "as_of": "2026-11-20",
+        "value": 3.63,
+        "as_of": "2026-11-23",
         "unit": "pp",
         "note": "The extra yield markets demand to lend to risky companies - the market's own price of credit stress. Calm is roughly below ~4.",
         "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -4270,18 +4270,18 @@
     "readings": {
       "hormuz": {
         "name": "Strait of Hormuz",
-        "avg7": 2.3,
+        "avg7": 2.7,
         "baseline": 75.81,
-        "ratio": 0.03,
-        "as_of": "2026-11-15",
+        "ratio": 0.036,
+        "as_of": "2026-11-22",
         "days": 7
       },
       "bab_el_mandeb": {
         "name": "Bab el-Mandeb (Red Sea)",
-        "avg7": 25.6,
+        "avg7": 27.0,
         "baseline": 67.63,
-        "ratio": 0.378,
-        "as_of": "2026-11-15",
+        "ratio": 0.399,
+        "as_of": "2026-11-22",
         "days": 7
       }
     },
@@ -4289,39 +4289,39 @@
       "hormuz_redsea_status": {
         "value": 2,
         "agent_value": 2,
-        "as_of": "2026-11-15",
+        "as_of": "2026-11-22",
         "readings": {
           "hormuz": {
             "name": "Strait of Hormuz",
-            "avg7": 2.3,
+            "avg7": 2.7,
             "baseline": 75.81,
-            "ratio": 0.03,
-            "as_of": "2026-11-15"
+            "ratio": 0.036,
+            "as_of": "2026-11-22"
           },
           "bab_el_mandeb": {
             "name": "Bab el-Mandeb (Red Sea)",
-            "avg7": 25.6,
+            "avg7": 27.0,
             "baseline": 67.63,
-            "ratio": 0.378,
-            "as_of": "2026-11-15"
+            "ratio": 0.399,
+            "as_of": "2026-11-22"
           }
         },
-        "note": "Strait of Hormuz 2.3 ships/day vs 76 normal (3%); Bab el-Mandeb (Red Sea) 25.6 ships/day vs 68 normal (38%). Source: International Monetary Fund, PortWatch"
+        "note": "Strait of Hormuz 2.7 ships/day vs 76 normal (4%); Bab el-Mandeb (Red Sea) 27 ships/day vs 68 normal (40%). Source: International Monetary Fund, PortWatch"
       },
       "hormuz_fertilizer": {
         "value": 2,
         "agent_value": 2,
-        "as_of": "2026-11-15",
+        "as_of": "2026-11-22",
         "readings": {
           "hormuz": {
             "name": "Strait of Hormuz",
-            "avg7": 2.3,
+            "avg7": 2.7,
             "baseline": 75.81,
-            "ratio": 0.03,
-            "as_of": "2026-11-15"
+            "ratio": 0.036,
+            "as_of": "2026-11-22"
           }
         },
-        "note": "Strait of Hormuz 2.3 ships/day vs 76 normal (3%). Source: International Monetary Fund, PortWatch"
+        "note": "Strait of Hormuz 2.7 ships/day vs 76 normal (4%). Source: International Monetary Fund, PortWatch"
       }
     }
   },
