@@ -1,44 +1,44 @@
 {
-  "date": "2026-11-24",
-  "generated_at": "2026-11-24 21:29 UTC",
+  "date": "2026-11-25",
+  "generated_at": "2026-11-25 20:37 UTC",
   "aggregates": {
-    "1": 5.8,
+    "1": 5.9,
     "3": 4.8,
     "4": 6.6,
     "2": 5.4,
     "5": 5.5,
-    "overall": 7.7
+    "overall": 7.8
   },
-  "narrative": "**HEADLINE**\nMacro risk remains High at 7.7, with nine stories at High or above and no intraday changes.\n\n**NO CHANGES**\nNo stories moved bands since the previous run.\n\n**HIGHEST-RISK STORY TO WATCH**\nPrivate credit's opaque expansion (level 8, High) \u2014 the system's least-transparent leverage point.",
+  "narrative": "**HEADLINE**\nMacro risk stands High at 7.8, with no stories changing band today; nine risks remain at High or above.\n\n**STORIES WITH LEVEL CHANGES**\nNone.\n\n**HIGHEST-RISK STORY TO WATCH**\nPrivate credit's opaque expansion (High, level 8).",
   "stories": [
     {
       "id": "s1_basis_trade",
       "name": "Treasury basis trade (hidden leverage)",
       "set": 1,
       "base_level": 5,
-      "raw_level": 5.5,
+      "raw_level": 6.0,
       "level": 6,
       "band": "Elevated",
       "indicators": [
         {
           "id": "sofr_effr_spread",
           "label": "SOFR minus EFFR (%)",
-          "value": 0.04,
-          "band": 0,
+          "value": 0.06,
+          "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
-          "delta": 0.0,
+          "delta": 0.5,
           "source": "fred_spread:SOFR:EFFR",
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/SOFR",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "FRED"
         },
         {
           "id": "move",
           "label": "MOVE index (Treasury volatility)",
-          "value": 98.9113,
+          "value": 97.5271,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -47,7 +47,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -88,7 +88,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -104,7 +104,7 @@
         {
           "id": "usdjpy",
           "label": "USD/JPY (yen strengthening = lower = risk)",
-          "value": 159.236,
+          "value": 159.194,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -113,13 +113,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/JPY=X",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
           "id": "jgb30",
           "label": "30-year JGB yield (%)",
-          "value": 4.014,
+          "value": 3.99,
           "band": 2,
           "baseline_band": 0,
           "weight": 1.0,
@@ -128,7 +128,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-          "as_of": "2026-11-20",
+          "as_of": "2026-11-24",
           "provenance": "MOF"
         },
         {
@@ -153,8 +153,8 @@
         7,
         7,
         7,
-        7,
         6,
+        7,
         7,
         7,
         7,
@@ -169,7 +169,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -185,7 +185,7 @@
         {
           "id": "hy_oas",
           "label": "US high-yield OAS (%, \u2248310bps)",
-          "value": 3.63,
+          "value": 3.72,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -194,7 +194,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "FRED"
         },
         {
@@ -250,7 +250,7 @@
       ],
       "trend": {
         "prev": 8,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -320,7 +320,7 @@
         5,
         5,
         5,
-        5,
+        7,
         7,
         7,
         7,
@@ -331,7 +331,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -362,7 +362,7 @@
         {
           "id": "usdcny",
           "label": "USD/CNY (yuan depreciation = higher = risk)",
-          "value": 6.6635,
+          "value": 6.6747,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -371,7 +371,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CNY=X",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -412,7 +412,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -508,7 +508,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -533,13 +533,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "DefiLlama"
         },
         {
           "id": "stablecoin_supply",
           "label": "Total USD stablecoin supply ($bn)",
-          "value": 284.2,
+          "value": 283.5,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -548,7 +548,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "DefiLlama"
         },
         {
@@ -589,7 +589,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -605,7 +605,7 @@
         {
           "id": "ig_oas",
           "label": "US investment-grade OAS (%) - big-issuer proxy",
-          "value": 0.97,
+          "value": 0.98,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -614,7 +614,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "as_of": "2026-11-23",
+          "as_of": "2026-11-24",
           "provenance": "FRED"
         },
         {
@@ -670,7 +670,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -736,7 +736,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -818,7 +818,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -893,13 +893,13 @@
         6,
         6,
         6,
-        6,
+        5,
         5,
         5
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": -1
       }
     },
@@ -915,7 +915,7 @@
         {
           "id": "gold",
           "label": "Gold price (USD/oz)",
-          "value": 3550.2,
+          "value": 3606.8999,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -924,7 +924,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/GC=F",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -980,7 +980,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1022,7 +1022,7 @@
           "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
           "as_of": "2026-04-01",
           "provenance": "FRED",
-          "age_days": 237,
+          "age_days": 238,
           "stale_for_cadence": true
         },
         {
@@ -1063,7 +1063,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1144,7 +1144,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1171,7 +1171,7 @@
           "source_url": "https://emp.lbl.gov/publications/queued-2026-edition-characteristics",
           "as_of": "2025-12-31",
           "provenance": "Agent",
-          "age_days": 331,
+          "age_days": 332,
           "stale_for_cadence": true
         },
         {
@@ -1227,7 +1227,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1243,7 +1243,7 @@
         {
           "id": "copper_price",
           "label": "Copper price (USD/lb, COMEX HG=F)",
-          "value": 5.4825,
+          "value": 5.484,
           "band": 1,
           "baseline_band": 1,
           "weight": 0.5,
@@ -1252,7 +1252,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/HG=F",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -1297,7 +1297,7 @@
         5,
         5,
         5,
-        5,
+        4,
         4,
         4,
         4,
@@ -1308,7 +1308,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1373,7 +1373,7 @@
         5,
         5,
         5,
-        5,
+        4,
         4,
         4,
         4,
@@ -1389,7 +1389,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1471,7 +1471,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1552,7 +1552,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1584,7 +1584,7 @@
         {
           "id": "oil_price",
           "label": "WTI crude oil (USD/bbl, CL=F)",
-          "value": 81.45,
+          "value": 83.98,
           "band": 1,
           "baseline_band": 1,
           "weight": 1.0,
@@ -1593,7 +1593,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CL=F",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -1634,7 +1634,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     },
@@ -1650,7 +1650,7 @@
         {
           "id": "vix",
           "label": "Equity volatility (VIX)",
-          "value": 26.41,
+          "value": 27.99,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -1659,13 +1659,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^VIX",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
           "id": "move_ccp",
           "label": "Treasury volatility (MOVE)",
-          "value": 98.9113,
+          "value": 97.5271,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -1674,7 +1674,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-11-24",
+          "as_of": "2026-11-25",
           "provenance": "Market"
         },
         {
@@ -1696,7 +1696,6 @@
       "summary": "Central counterparties now concentrate the system's risk by design, and Treasury central-clearing mandates will route more activity through them. In a volatility spike, procyclical margin calls can amplify stress - they are a systemic single point of failure.",
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=14",
       "spark": [
-        5,
         4,
         5,
         5,
@@ -1711,11 +1710,12 @@
         5,
         6,
         5,
+        5,
         5
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-11-17",
+        "since": "2026-11-18",
         "change": 0
       }
     }
@@ -3729,7 +3729,7 @@
     "live_total": 19,
     "fell_back": 0,
     "agent_last": "2026-11-23",
-    "agent_days_ago": 1,
+    "agent_days_ago": 2,
     "agent_flags": 8,
     "offline": false,
     "carried": [],
@@ -3744,8 +3744,8 @@
   "aggregates_trend": {
     "overall": {
       "prev": 7.8,
-      "since": "2026-11-17",
-      "change": -0.1,
+      "since": "2026-11-18",
+      "change": 0.0,
       "crosses_methodology": false,
       "ref_version": "3.0",
       "version": "3.0"
@@ -3778,8 +3778,8 @@
     "flags": []
   },
   "overall_breakdown": {
-    "overall": 7.7,
-    "breadth_mean": 5.64,
+    "overall": 7.8,
+    "breadth_mean": 5.67,
     "tail_mean": 7.0,
     "tail_k": 7,
     "n_high_stories": 9,
@@ -4220,8 +4220,8 @@
       {
         "id": "vix",
         "label": "VIX",
-        "value": 26.62,
-        "as_of": "2026-11-23",
+        "value": 26.36,
+        "as_of": "2026-11-24",
         "unit": "",
         "note": "Expected US stock-market volatility - the most-watched fear gauge. Calm markets usually sit below ~20.",
         "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -4229,8 +4229,8 @@
       {
         "id": "curve",
         "label": "10y-2y curve",
-        "value": 0.29,
-        "as_of": "2026-11-23",
+        "value": 0.28,
+        "as_of": "2026-11-24",
         "unit": "pp",
         "note": "10-year minus 2-year Treasury yield. A negative (inverted) reading has historically preceded US recessions - with long and variable lags.",
         "url": "https://fred.stlouisfed.org/series/T10Y2Y"
@@ -4238,8 +4238,8 @@
       {
         "id": "hy_oas",
         "label": "High-yield spread",
-        "value": 3.63,
-        "as_of": "2026-11-23",
+        "value": 3.72,
+        "as_of": "2026-11-24",
         "unit": "pp",
         "note": "The extra yield markets demand to lend to risky companies - the market's own price of credit stress. Calm is roughly below ~4.",
         "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -4247,8 +4247,8 @@
       {
         "id": "nfci",
         "label": "Chicago Fed NFCI",
-        "value": -0.478,
-        "as_of": "2026-11-13",
+        "value": -0.444,
+        "as_of": "2026-11-20",
         "unit": "",
         "note": "The Chicago Fed's broad financial-conditions index across money, debt, and equity markets. Negative = looser (calmer) than average.",
         "url": "https://fred.stlouisfed.org/series/NFCI"

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24T21:29:28.136055+00:00",
+  "generated": "2026-11-25T20:37:49.382814+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -126,7 +126,7 @@
     }
   },
   "sensitivity": {
-    "as_of_overall": 7.7,
+    "as_of_overall": 7.8,
     "max_story_swing": 2,
     "max_overall_swing": 0.4,
     "movers": [
@@ -141,16 +141,6 @@
         "overall_swing": 0.4
       },
       {
-        "id": "peg_deviation",
-        "label": "Largest stablecoin max peg deviation (%)",
-        "story": "Stablecoins & Treasury demand",
-        "set": 1,
-        "weight": 1.5,
-        "story_swing": 2,
-        "set_swing": 0.3,
-        "overall_swing": 0.1
-      },
-      {
         "id": "regional_bank_stress",
         "label": "Regional-bank CRE stress (0 calm / 1 isolated / 2 cluster)",
         "story": "CRE maturity wall / regional banks",
@@ -158,7 +148,27 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.3,
+        "overall_swing": 0.2
+      },
+      {
+        "id": "move",
+        "label": "MOVE index (Treasury volatility)",
+        "story": "Treasury basis trade (hidden leverage)",
+        "set": 1,
+        "weight": 1.5,
+        "story_swing": 2,
+        "set_swing": 0.3,
         "overall_swing": 0.1
+      },
+      {
+        "id": "peg_deviation",
+        "label": "Largest stablecoin max peg deviation (%)",
+        "story": "Stablecoins & Treasury demand",
+        "set": 1,
+        "weight": 1.5,
+        "story_swing": 2,
+        "set_swing": 0.3,
+        "overall_swing": 0.0
       },
       {
         "id": "taiwan_tension",
@@ -168,12 +178,12 @@
         "weight": 1.5,
         "story_swing": 1,
         "set_swing": 0.4,
-        "overall_swing": 0.1
+        "overall_swing": 0.2
       },
       {
-        "id": "usdjpy",
-        "label": "USD/JPY (yen strengthening = lower = risk)",
-        "story": "Japan fiscal / JGB / carry trade",
+        "id": "direct_lending_default",
+        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
+        "story": "Private credit's opaque expansion",
         "set": 1,
         "weight": 1.5,
         "story_swing": 1,
@@ -221,9 +231,9 @@
         "overall_swing": 0.3
       },
       {
-        "id": "move",
-        "label": "MOVE index (Treasury volatility)",
-        "story": "Treasury basis trade (hidden leverage)",
+        "id": "usdjpy",
+        "label": "USD/JPY (yen strengthening = lower = risk)",
+        "story": "Japan fiscal / JGB / carry trade",
         "set": 1,
         "weight": 1.5,
         "story_swing": 1,
@@ -231,20 +241,10 @@
         "overall_swing": 0.2
       },
       {
-        "id": "direct_lending_default",
-        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
-        "story": "Private credit's opaque expansion",
-        "set": 1,
-        "weight": 1.5,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.2
-      },
-      {
-        "id": "ig_oas",
-        "label": "US investment-grade OAS (%) - big-issuer proxy",
-        "story": "AI build-out circular financing",
-        "set": 2,
+        "id": "oil_price",
+        "label": "WTI crude oil (USD/bbl, CL=F)",
+        "story": "Sea lanes & undersea cables",
+        "set": 4,
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
