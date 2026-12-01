@@ -1,10 +1,164 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-12-01",
  "model": "claude-sonnet-4-6",
- "new_count": 2,
- "pending_count": 18,
+ "new_count": 6,
+ "pending_count": 24,
  "expired_now": 0,
  "items": {
+  "france-confirmed-in-technical-recession-s-p-cuts-dc26f4": {
+   "headline": "France confirmed in technical recession; S&P cuts sovereign outlook to Negative; OAT-Bund spread near 140 bps",
+   "summary": "INSEE revised Q3 2026 French GDP to \u22120.2% on 27 November (double the flash estimate), confirming a technical recession alongside a fiscal deficit running at 5.6% of GDP. S&P affirmed France at A+ on 27 November but moved the outlook to Negative \u2014 placing France on negative outlook at all three major agencies \u2014 while the OAT-Bund spread, which peaked at 174 bps in October, settled near 138\u2013140 bps at month-end.",
+   "as_of": "2026-11-30",
+   "sources": [
+    "https://stablecoininsider.org/france-recession/",
+    "https://roic.ai/news/french-corporates-borrow-cheaper-than-government-as-sovereign-risk-premium-persists-11-30-2026",
+    "https://admiralmarkets.com/analytics/traders-blog/france-technical-recession-insee-cac-40-oat-euro",
+    "https://www.fxbrokertrust.com/insights/france-enters-technical-recession-as-fiscal-alarm-rings-ahead-of-election"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s10_france",
+   "target_indicator": "Govt stability (0 stable / 1 fragile / 2 collapse-or-snap-election) \u2192 upgrade to 2 (snap-election risk rising); Rating action \u2192 move to 2 (Negative outlook at ALL three agencies); OAT-Bund 10y spread \u2192 ~140 bps (peak 174 bps in Oct)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "France's confirmation of a technical recession \u2014 with GDP contracting in Q1, flat in Q2 (since revised to a marginal decline), and down 0.2% in Q3 \u2014 directly worsens all three existing s10_france indicators simultaneously. The fiscal deficit is now 5.6% of GDP, the 2026 growth target of 0.5% is virtually unreachable, and S&P's negative outlook move puts a formal downgrade squarely on the table ahead of the 2027 presidential election. The OAT-Bund spread's peak of 174 bps (highest since 2011) and its refusal to tighten below ~138 bps signal persistent market concern. This feeds directly into s10 and also has secondary read-throughs to s21_clearinghouses (OATs are ~25% of euro repo collateral) and s14_pensions (French pension funds hold large OAT positions).",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "france-confirmed-in-technical-recession-s-p-cuts-dc26f4"
+  },
+  "china-manufacturing-pmi-contracts-for-fourth-con-5d3cd6": {
+   "headline": "China manufacturing PMI contracts for fourth consecutive month in November (49.4); factory-gate prices tumble further",
+   "summary": "China's official NBS Manufacturing PMI edged up only marginally to 49.4 in November from 49.3 in October \u2014 a fourth straight month in contraction \u2014 with new orders stalling and factory-gate prices falling further, confirming persistent deflationary pressure in the goods sector. The non-manufacturing PMI also slipped to 49.7, leaving the composite PMI exactly at the 50.0 boundary.",
+   "as_of": "2026-11-30",
+   "sources": [
+    "https://ucapital.com/en/news/macro/china-factory-pmi-november-second-contraction-6b0ce711c884248cf7cff361",
+    "https://tldrdailynews.com/news/business/economy/china-manufacturing-pmi-stays-in-contraction-for-fourth-month-urdb2jwo5u",
+    "https://www.archyde.com/china-november-manufacturing-pmi-edges-up-to-49-4-stays-in-contraction-high-tech-expands-22nd-month/"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s5_china_deflation",
+   "target_indicator": "China PPI YoY (%) \u2014 large swing either way is worse; the fourth straight month of manufacturing contraction with falling factory-gate prices signals intensifying goods-deflation export pressure. New tariff/anti-dumping actions indicator also relevant: EU imposed temporary limits on hybrid vehicle imports and US is proposing tariffs on 14 trading partners.",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "Four consecutive months of below-50 PMI with accelerating factory-gate price declines (PMI price sub-index 'tumbled' in November per NBS) is precisely the goods-deflation spillover dynamic that s5 tracks. Weak domestic demand and export pressure are compounding: the EU has imposed temporary limits on Chinese hybrid vehicle imports and the US is considering new tariffs. ING's economist noted 2027 growth targets are likely to soften to ~4.5%, signalling the structural nature of the slowdown. This is a material worsening of s5_china_deflation's core narrative.",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "china-manufacturing-pmi-contracts-for-fourth-con-5d3cd6"
+  },
+  "us-high-yield-oas-hits-377-bps-widest-since-may--964d3b": {
+   "headline": "US High-Yield OAS hits 377 bps \u2014 widest since May 2025 \u2014 as CCC-tier spreads reach 1,417 bps (100th percentile)",
+   "summary": "The ICE BofA U.S. High Yield OAS closed at 3.77% on 25\u201326 November, the widest official close since May 2025 and roughly 107 bps wider than September's post-FOMC-hike levels, with the CCC-and-lower sub-index at 1,417 bps \u2014 the 100th percentile of its record since late 2023. Crucially, equities and VIX partially recovered while credit spreads remained wide, signalling that the stress is concentrated in the weakest balance sheets rather than broad risk-off.",
+   "as_of": "2026-11-26",
+   "sources": [
+    "https://fattail.ai/hy-spreads-377-widest-since-may-dec-9/",
+    "https://martyau79.substack.com/p/28nov2026-traditional-markets-and",
+    "https://www.thetrading.tools/credit-spreads",
+    "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s3_private_credit",
+   "target_indicator": "US high-yield OAS (%, \u2248310bps) \u2192 update to ~369-377 bps (20-month high, up ~60-70 bps in 5 weeks); also relevant to s8_ai_capex (AI capex-vs-revenue gap concern) as the HY widening is partly driven by rate-sensitive, balance-sheet-fragile lower-tier issuers",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The existing s3_private_credit tracker uses HY OAS as its primary liquid proxy for private credit stress. A ~60-70 bps widening in five weeks to 20-month highs \u2014 with IG OAS holding near 98 bps, implying the stress is BB/B/CCC-concentrated \u2014 is a materially adverse move against the tracker's \u2248310 bps baseline. The divergence between CCC spreads (1,417 bps, 100th percentile) and IG spreads is exactly the 'hidden leverage in opaque private credit blowing up before the public market catches up' scenario the story describes. SOFR also widened to +5 bps over IORB (3.95% vs 3.90%), touching s1_basis_trade.",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "us-high-yield-oas-hits-377-bps-widest-since-may--964d3b"
+  },
+  "china-extends-nov-2025-rare-earth-export-control-23678d": {
+   "headline": "China extends Nov-2025 rare-earth export control suspension to January 2027; US Defense Production Act authorities expire 11 December 2026 without a multi-year renewal",
+   "summary": "China's MOFCOM extended the suspension of its expanded October 2025 rare-earth and processing-technology export controls (Announcements 55\u201362) through January 2027, averting an immediate reimposition of the extraterritorial '0.1% rule'. However, the April 2025 licensing regime for seven heavy rare earths (terbium, dysprosium, gadolinium, etc.) remains fully active, and on the US side the Defense Production Act authorities \u2014 the legal basis for domestic rare-earth procurement mandates \u2014 expire 11 December 2026 unless Congress passes a multi-year extension.",
+   "as_of": "2026-11-21",
+   "sources": [
+    "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027",
+    "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
+    "https://www.techtimes.com/articles/330288/20261109/china-rare-earth-export-controls-pause-ends-tuesday-law-beijing-has-published-no-extension.htm",
+    "https://rareearthinvesting.net/geopolitics/export-controls/"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s6_rare_earths",
+   "target_indicator": "Nov-2025 pause status \u2192 move from '1 expiring' to '0 extended' (suspension now runs to Jan 2027); but US domestic RE producer blacklist and license flow remain active risk nodes. New proposed sub-indicator: US Defense Production Act cliff (0 renewed / 1 stopgap / 2 lapsed) \u2014 the 11 Dec DPA expiry is a new legal cliff not currently tracked.",
+   "proposed_indicator": {
+    "label": "US DPA rare-earth authority status",
+    "type": "band",
+    "rubric": "0 = multi-year extension passed; 1 = operating on a stopgap or executive order; 2 = lapsed, procurement mandates legally void",
+    "sources": [
+     "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
+     "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027"
+    ],
+    "suggested_weight": 0.15
+   },
+   "proposed_story": null,
+   "rationale": "The China extension is positive for the Nov-2025 pause indicator, but the picture is more complex than it appears: the April 2025 licensing regime remains in force, the US entity blacklist (including MP Materials and USA Rare Earth since June 2026) is active, and the DPA cliff on 11 December is a new, untracked legal deadline that could strip US domestic rare-earth producers of federal procurement mandates precisely as a December BoJ hike and other macro shocks compound. This is a 'gap' in the existing indicator set that warrants a new sub-indicator.",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "china-extends-nov-2025-rare-earth-export-control-23678d"
+  },
+  "boj-on-track-for-25-bps-december-hike-to-1-50-30-ec6d48": {
+   "headline": "BoJ on track for 25 bps December hike to 1.50%; 30-year JGB yield near 4.0% with yen carry-trade reversal risk elevated",
+   "summary": "Markets are pricing an 85\u201399% probability of a Bank of Japan hike to 1.50% at the December 18\u201319 meeting, with BoJ Governor Ueda on 19 November warning that underlying inflation risks overshooting 2% and BoJ board member Tamura calling for a move toward neutral 'soon'. The 10-year JGB yield trades near 2.65\u20132.87% (recovering from a brief dip after a November equity shock), while the 30-year has held above 4.0%, raising carry-trade unwind risk as the rate differential with the US narrows.",
+   "as_of": "2026-11-30",
+   "sources": [
+    "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-30-november-2026",
+    "https://finansignal.com/finance/japan-10-year-yield-30-year-high",
+    "https://rallies.ai/news/japanese-yield-curve-steepens-as-markets-reprice-boj-rate-outlook-293d9fa9ec62ebec",
+    "https://tradingeconomics.com/japan/government-bond-yield"
+   ],
+   "materiality": "medium",
+   "classification": "existing_indicator",
+   "target_story": "s2_japan",
+   "target_indicator": "30-year JGB yield (%) \u2192 ~4.0% (up from ~3.9% range; 30-year briefly hit 4.03% intraday Nov 19); Takaichi plan financing clarity \u2192 '1 unclear' (December FY27 budget draft and JGB issuance plan not yet released, limiting visibility on fiscal financing needs at higher rates); USD/JPY \u2014 yen strengthening risk as hike approaches",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "A near-certain BoJ December hike to 1.50% \u2014 with the terminal rate now converging around 1.75% and the 30-year JGB above 4% \u2014 is precisely the carry-trade unwind trigger the s2_japan story monitors. The December FY27 budget and JGB issuance plan have not yet been released (expected mid-December), so fiscal financing clarity remains opaque. Japanese investors hold ~EUR 137bn of French OATs, creating a cross-story contagion channel: a yen-strengthening/repatriation trade would simultaneously pressure both s2_japan and s10_france.",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "boj-on-track-for-25-bps-december-hike-to-1-50-30-ec6d48"
+  },
+  "france-confirmed-in-technical-recession-gdp-cont-0e62a6": {
+   "headline": "France confirmed in technical recession \u2014 GDP contraction raises new_risk of eurozone fiscal fragmentation contagion via repo collateral channel",
+   "summary": "Beyond the s10_france indicators already captured, France's recession confirmation introduces a systemic contagion pathway not explicitly tracked: OATs and BTPs together constitute approximately 50% of euro-area repo collateral, meaning a disorderly OAT spread widening (above 175\u2013200 bps) could impair repo market functioning, force ECB QT reversal, and transmit stress to s21_clearinghouses. The ECB has signalled it would only intervene if moves became 'disorderly', leaving a gap between current spread levels (~140 bps) and the intervention threshold.",
+   "as_of": "2026-11-30",
+   "sources": [
+    "https://www.allianz-trade.com/en_global/news-insights/economic-insights/Toasted-not-burnt-France-bond-and-the-road-2027-election.html",
+    "https://ubp.com/en/news-insights/newsroom/ubp-weekly-view-strong-us-data-back-a-december-rate-hike-as-equities-rebound",
+    "https://www.lombardodier.com/insights/2026/october/europe-faces-policy.html"
+   ],
+   "materiality": "medium",
+   "classification": "story_gap",
+   "target_story": "s10_france",
+   "target_indicator": null,
+   "proposed_indicator": {
+    "label": "Euro repo collateral stress (OAT/BTP share of ECB-eligible repo)",
+    "type": "band",
+    "rubric": "0 = OAT-Bund spread <120 bps, repo functions normally; 1 = spread 120\u2013174 bps, haircuts rising or ECB watching closely; 2 = spread \u2265175 bps or ECB forced to pause QT / activate TPI (Transmission Protection Instrument)",
+    "sources": [
+     "https://www.allianz-trade.com/en_global/news-insights/economic-insights/Toasted-not-burnt-France-bond-and-the-road-2027-election.html",
+     "https://ubp.com/en/news-insights/newsroom/ubp-weekly-view-strong-us-data-back-a-december-rate-hike-as-equities-rebound"
+    ],
+    "suggested_weight": 0.2
+   },
+   "proposed_story": null,
+   "rationale": "The existing s10_france story captures OAT-Bund spread, government stability, and rating actions, but does not have an indicator for the repo-collateral systemic contagion channel. Allianz Trade explicitly models 175\u2013200 bps as the threshold at which ECB would need to intervene and QT reversal would be forced. Since OATs and BTPs make up ~50% of euro repo collateral, this is a distinct financial-plumbing risk that bridges s10_france and s21_clearinghouses and deserves its own tracked indicator. Current spread of ~140 bps is in band-1 territory on the proposed rubric.",
+   "status": "pending",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "sightings": 1,
+   "id": "france-confirmed-in-technical-recession-gdp-cont-0e62a6"
+  },
   "boj-officials-signal-rate-hikes-every-few-months-17d037": {
    "headline": "BOJ officials signal rate hikes every few months; 30yr JGB yields at 3.88%, 10yr at 2.61% \u2014 carry trade unwind risk acute",
    "summary": "Japan's 30-year JGB yield reached 4.01\u20134.03% in mid-November (10-year at 2.87% as of Nov 19), with the BOJ policy rate at 1.25% and market pricing for a December hike fluctuating between 65% and 80% amid global equity volatility. The FY27 budget draft and JGB issuance plan \u2014 key Takaichi fiscal-plan tests \u2014 are due in December, with MUFG flagging fiscal policy uncertainty as the dominant driver of JGB yields through year-end.",
@@ -96,159 +250,6 @@
    "last_seen": "2026-11-23",
    "sightings": 2,
    "id": "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44"
-  },
-  "iran-war-creates-structural-diesel-shortage-even-2c6b08": {
-   "headline": "Iran War Creates Structural Diesel Shortage Even as Crude Moves to Surplus",
-   "summary": "Reuters correspondent Ron Bousso (Nov 23) reports that the Iran war's destruction of Gulf refinery capacity has created a 'stubborn diesel shortage' persisting even as crude inventories rebuild and the IEA projects a Q4 crude surplus of 1.7 mb/d. No existing s20_sea_lanes indicator tracks the crude/refined-product split, which now carries independent inflation and industrial-activity risk.",
-   "as_of": "2026-11-23",
-   "sources": [
-    "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
-    "https://theprint.in/economy/global-oil-supply-fell-by-16-1-mn-barrels-per-day-at-peak-of-hormuz-disruption-iea-energy-outlook-2026/3103621/"
-   ],
-   "materiality": "medium",
-   "classification": "story_gap",
-   "target_story": "s20_sea_lanes",
-   "target_indicator": null,
-   "proposed_indicator": {
-    "label": "Crude-to-diesel spread divergence (war-induced refinery loss proxy)",
-    "type": "band",
-    "rubric": "0 = crack spread within \u00b1$5 of pre-war norm; 1 = diesel crack $5\u2013$15 above crude recovery trend; 2 = diesel crack >$15 above crude recovery trend, signalling structural refinery-capacity loss",
-    "sources": [
-     "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
-     "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/"
-    ],
-    "suggested_weight": 0.15
-   },
-   "proposed_story": null,
-   "rationale": "The crude/diesel bifurcation is a second-order shock from the Hormuz crisis. Diesel prices feed directly into agricultural, industrial, and logistics inflation globally, particularly for emerging-market importers. The existing s20 WTI indicator would show a falling crude price and signal 'easing' when the actual risk (diesel scarcity, persistent core inflation) is rising. A refined-product crack-spread indicator closes this gap.",
-   "status": "pending",
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
-   "sightings": 1,
-   "id": "iran-war-creates-structural-diesel-shortage-even-2c6b08"
-  },
-  "france-oat-bund-spread-at-156-bp-ahead-of-s-p-ra-6984d8": {
-   "headline": "France OAT-Bund Spread at 156 bp Ahead of S&P Rating Review Due Nov 27",
-   "summary": "The OAT-Bund 10-year spread was 156.3 bp as of Nov 17 \u2014 having peaked at 176 bp on Oct 23, wider than Italy and Greece \u2014 with S&P's sovereign rating review for France scheduled for Nov 27 and France's public debt projected at 121.7% of GDP. The ECB's November 2026 Financial Stability Review explicitly flags euro-area sovereign repricing risk and warns the ECB may face a difficult choice between backstop operations and a spreading confidence crisis.",
-   "as_of": "2026-11-17",
-   "sources": [
-    "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
-    "https://admiralmarkets.com/analytics/traders-blog/oat-bund-spread-france-euro",
-    "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-    "https://www.tftc.io/france-oat-bund-spread-wider-italy-greece-debt-121-percent-gdp"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s10_france",
-   "target_indicator": "Rating action (0 stable / 1 negative outlook / 2 downgrade)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The S&P review on Nov 27 \u2014 4 days away \u2014 is a live binary catalyst for the s10_france rating-action indicator to move from 1 to 2. At 156 bp spread with debt above 121% of GDP and a fragmented parliament still unable to pass the full \u20ac54B budget, the probability of a downgrade or negative-outlook revision is non-trivial. The ECB FSR flagging euro-area sovereign fragility amplifies the contagion pathway. This is both an indicator-state update AND an imminent event flag.",
-   "status": "pending",
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
-   "sightings": 1,
-   "id": "france-oat-bund-spread-at-156-bp-ahead-of-s-p-ra-6984d8"
-  },
-  "synchronized-global-sovereign-bond-rout-us-10y-a-b800bb": {
-   "headline": "Synchronized global sovereign bond rout: US 10y at 4.80%, UK 30y at 5.82% (highest since 1998), German 10y at 2011 highs",
-   "summary": "France's 10-year OAT\u2013Bund spread reached 155bp on Nov 16 2026, up from ~86bp in September, as parliamentary budget negotiations stall and earlier social unrest added 13\u201315bp in a single session. France's 10-year OAT yield is 4.93%, public debt has risen above 119% of GDP, and the ECB has signalled reluctance to intervene with targeted purchases while focused on fresh inflation.",
-   "as_of": "2026-11-16",
-   "sources": [
-    "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
-    "https://www.capmad.com/post/frances-oat-selloff-forces-governments-to-face-the-political-cost-of-debt",
-    "https://am.jpmorgan.com/au/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/france-update-our-take-on-equity-bond-and-policy-implications/",
-    "https://www.cnbc.com/2026/09/24/france-budget-debt-deficit-government.html"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s10_france",
-   "target_indicator": "OAT-Bund 10y spread (%)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "At 155bp the spread is at its widest since the early-2000s eurozone sovereign crisis and materially above any prior tracker reading. This is now a France-specific premium layered on top of a global rates repricing, not a general eurozone spread event (Italian/Spanish spreads are not moving similarly). Budget passage remains uncertain; a government collapse would likely push the spread toward 200bp and trigger rating action. The 'Govt stability' indicator should sit at 1 (fragile) to 2 (collapse risk). The ECB's reluctance to intervene with targeted bond purchases while fighting inflation is an amplifying factor.",
-   "status": "pending",
-   "first_seen": "2026-09-11",
-   "last_seen": "2026-11-16",
-   "sightings": 12,
-   "id": "synchronized-global-sovereign-bond-rout-us-10y-a-b800bb"
-  },
-  "fed-december-hike-now-near-certain-us-cpi-2-8-10-e8254a": {
-   "headline": "Fed December hike now near-certain; US CPI 2.8%, 10-year Treasury near 4.86% \u2014 tightening cycle resumes",
-   "summary": "US inflation came in at 2.8% (Nov 2026), ISM Manufacturing jumped to 55.5, and the Fed (now led by Chair Kevin Warsh) is widely expected to hike by 25bp in December with ~72\u201380% market probability. The US 10-year Treasury yield settled near 4.86% after strong October jobs data, putting renewed upward pressure on global sovereign yields and the dollar.",
-   "as_of": "2026-11-13",
-   "sources": [
-    "https://www.fxcm.com/markets/insights/global-macro-and-markets-briefing-9-november-2026/",
-    "https://www.fxcm.com/au/insights/global-macro-and-markets-briefing-16-november-2026/",
-    "https://tanaysuthar.substack.com/p/global-macro-weekly-15th-november",
-    "https://financefeeds.com/global-fx-market-summary-fed-hikes-ecb-divergence-and-energy-risks-drive-market-shifts-13-november-2026/"
-   ],
-   "materiality": "medium",
-   "classification": "story_gap",
-   "target_story": "s4_dev_debt",
-   "target_indicator": null,
-   "proposed_indicator": {
-    "label": "Fed funds rate / next-hike probability (%)",
-    "type": "value",
-    "rubric": "Track market-implied probability of the next Fed hike (OIS-derived) and the current effective Fed funds rate. A resuming tightening cycle with >50% Dec-hike probability and 10y UST above 4.75% = elevated stress for EM borrowers and dollar-denominated debt; flag at >70% probability.",
-    "sources": [
-     "https://www.fxcm.com/markets/insights/global-macro-and-markets-briefing-9-november-2026/",
-     "https://www.fxcm.com/au/insights/global-macro-and-markets-briefing-16-november-2026/"
-    ],
-    "suggested_weight": 0.15
-   },
-   "proposed_story": null,
-   "rationale": "A resuming Fed tightening cycle (not a pause or cut) is a material state-change versus prior tracker assumptions. The existing s4_dev_debt story already tracks US 10y real yield and the broad dollar index, but neither captures the forward policy signal (hike probability) that is now the primary driver of EM capital outflows, dollar strength, and sovereign spread widening across developing-world debt. Adding a Fed-hike probability indicator to s4 fills this gap. It also cross-pressures s2_japan (USD/JPY and JGB/UST spread), s10_france (ECB divergence), and s11_consumer_debt (US household rate exposure).",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-16",
-   "sightings": 1,
-   "id": "fed-december-hike-now-near-certain-us-cpi-2-8-10-e8254a"
-  },
-  "strait-of-hormuz-partial-reopening-in-early-june-3cc554": {
-   "headline": "Strait of Hormuz: partial reopening in early June after ~3-month near-total blockade, but mines uncleared and flows well below pre-war levels (as of late June 2026)",
-   "summary": "The 2026 Iran-war Hormuz disruption remains the dominant macro shock in energy markets, with the IEA characterising it as the largest oil-supply disruption in history (~12 Mbpd net shortfall). On November 9, oil fell ~4% as Trump signalled diplomatic restraint on Iran, but a drone strike suspending production at Iraq's Khor Mor gas field and a Houthi missile hitting an Aramco building in Riyadh underscore that physical supply-chain fragility persists.",
-   "as_of": "2026-11-09",
-   "sources": [
-    "https://www.everhint.com/commodities-futures-november-09-2026-morning-update-last-24-hours-pacific-time/",
-    "https://cepr.org/voxeu/columns/energy-markets-under-chokepoint-stress-2026-hormuz-shock",
-    "https://www.utilities-me.com/news/iea-details-middle-east-energy-shock",
-    "https://www.axios.com/2026/11/06/iran-war-renewables-iea-report"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s20_sea_lanes",
-   "target_indicator": "Hormuz/Red Sea status",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The Hormuz/Red Sea status indicator in s20_sea_lanes should be maintained at '2 closed/contested'. The Nov-9 Khor Mor gas-field drone strike is a fresh incremental supply disruption (Iraq gas, not just Hormuz crude) and the Aramco symbolic strike keeps escalation risk alive even as Trump's diplomatic signalling temporarily depressed prices. WTI/Brent price and the Hormuz status indicator both require updates. The energy shock also feeds directly into s18_food_fertilizer (Qatar LNG force-majeure affects nitrogen-fertilizer feedstock) and s4_dev_debt (EM energy-import bills surging).",
-   "status": "pending",
-   "first_seen": "2026-07-01",
-   "last_seen": "2026-11-09",
-   "id": "strait-of-hormuz-partial-reopening-in-early-june-3cc554",
-   "sightings": 16
-  },
-  "china-japan-rare-earth-dual-use-controls-expand--f24a9c": {
-   "headline": "China\u2013Japan Rare-Earth / Dual-Use Controls Expand to Trigger GDP-Level Supply Chain Risk; November 2026 Broader Suspension Expiry Looms",
-   "summary": "China's Ministry of Commerce on Nov 9 formally extended the suspension of October-2025 rare-earth export controls\u2014covering 7 heavy rare earths, superhard materials, magnet/recycling technology, and the extraterritorial 0.1% rule\u2014for two additional months, alongside a parallel pause on a 24% tariff surcharge on US goods. The extension preserves the Busan/Oct-2025 trade truce ahead of an expected Trump-Xi APEC summit in Shenzhen, but leaves the April-2025 licensing regime for dysprosium, terbium, and five other heavy rare earths intact.",
-   "as_of": "2026-11-09",
-   "sources": [
-    "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/",
-    "https://www.usnews.com/news/world/articles/2026-11-09/china-extends-suspension-of-new-rare-earth-controls-until-january",
-    "https://www.theepochtimes.com/china/china-extends-pause-on-us-tariffs-rare-earth-curbs-for-another-2-months-6122442"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s6_rare_earths",
-   "target_indicator": "Nov-2025 pause status",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The Nov-10 pause-expiry date was the single most watched trigger in s6_rare_earths. The 2-month roll (not a full settlement) updates the 'Nov-2025 pause status' indicator from '1 expiring' back to '0 extended', but the April-2025 licensing regime remains live and the Jan-10 cliff now becomes the next critical date. The US defense ban on Chinese-origin rare earths also takes effect Jan 1, 2027, meaning two countdowns now converge inside 60 days. Materially updates the rubric for the pause-status indicator.",
-   "status": "pending",
-   "first_seen": "2026-07-04",
-   "last_seen": "2026-11-09",
-   "sightings": 6,
-   "id": "china-japan-rare-earth-dual-use-controls-expand--f24a9c"
   }
  },
  "shown": 10
