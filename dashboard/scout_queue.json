@@ -1,10 +1,163 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "model": "claude-sonnet-4-6",
- "new_count": 6,
- "pending_count": 18,
+ "new_count": 4,
+ "pending_count": 22,
  "expired_now": 0,
  "items": {
+  "boj-officials-signal-rate-hikes-every-few-months-17d037": {
+   "headline": "BOJ officials signal rate hikes every few months; 30yr JGB yields at 3.88%, 10yr at 2.61% \u2014 carry trade unwind risk acute",
+   "summary": "Governor Ueda confirmed in a November 30 Nagoya speech that the BOJ will 'continue to raise the policy rate' from 1.25%; OIS markets price ~93% probability of a December hike to 1.5%, with consensus seeing 1.75\u20132.0% by mid-2027. The 30-year JGB yield stands at ~3.89% and USD/JPY is ~160\u2013161, keeping yen-funded carry trade vulnerability elevated ahead of the meeting.",
+   "as_of": "2026-12-07",
+   "sources": [
+    "https://finscans.com/news/2026/12/07/bank-of-japan-plans-15-rate-hike-at-december-17-18-meeting",
+    "https://tokyobrief.com/email/issue-2026-12-03",
+    "https://fattail.ai/boj-december-meeting-2026-hike-path-yen-yields/",
+    "https://apaccapitalbrief.com/dispatches/boj-rate-hike-jgb-yield-curve-tse-pbr-governance-2026"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s2_japan",
+   "target_indicator": "30-year JGB yield (%)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The near-certain Dec 18 BOJ hike to 1.5% \u2014 with further hikes to 1.75% flagged for Q1 2027 \u2014 directly updates multiple s2 indicators: 30y JGB yield now at ~3.89% (up 85bp YoY), USD/JPY at ~161 (yen weakening = higher risk reading), and financing clarity for Japan's fiscal position remains unclear under rising rate pressure. The pace of normalization is faster than the market priced 60 days ago and raises carry-trade unwind risk in January.",
+   "status": "pending",
+   "first_seen": "2026-06-30",
+   "last_seen": "2026-12-08",
+   "id": "boj-officials-signal-rate-hikes-every-few-months-17d037",
+   "sightings": 47
+  },
+  "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb": {
+   "headline": "Iran mines Strait of Hormuz at scale: six tankers struck on Nov 15\u201316, UKMTO confirms attack",
+   "summary": "IMF PortWatch recorded only 3 commercial transits through the Strait of Hormuz on November 29 against a pre-war baseline of 85/day; Iran's IRGC set five tankers ablaze on December 4\u20135 and threatened to destroy all regional energy infrastructure if Iranian facilities are struck. Hormuz throughput is running at roughly 52\u201353% of pre-war levels in barrels, but commercial shipping is effectively shut.",
+   "as_of": "2026-12-06",
+   "sources": [
+    "https://straits.live/briefs/2026-12-06",
+    "https://aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   ],
+   "materiality": "high",
+   "classification": "existing_indicator",
+   "target_story": "s20_sea_lanes",
+   "target_indicator": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "Hormuz status should be hard-coded at '2 closed' \u2014 IMF PortWatch confirms near-total cessation of commercial transits (3/day vs 85 baseline). The IRGC tanker attacks and Iran's threat to destroy Gulf energy infrastructure represent a step-change escalation from 'contested' to 'effectively closed'. WTI/Brent are partially offset by US supply surge (Brent ~$91) but the structural shipping disruption is now 9+ months old and intensifying. This directly updates the binary Hormuz/Red Sea indicator.",
+   "status": "pending",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-08",
+   "sightings": 3,
+   "id": "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb"
+  },
+  "china-rare-earth-truce-expires-january-10-2027-o-81947b": {
+   "headline": "China Rare-Earth Truce Expires January 10, 2027 \u2014 Only a 2-Month Extension, Not a Year; DPA Authorities Lapse December 11",
+   "summary": "MOFCOM Announcement No. 58 (Nov 9, 2026) extended the pause on China's October 2025 rare-earth package controls only until January 10, 2027 \u2014 a two-month rollover, not the annual extension markets hoped for \u2014 while April 2025 controls on seven heavy rare earths (terbium, dysprosium, etc.) remain permanently in force. Separately, US Defense Production Act authorities for domestic rare-earth mining expire December 11, 2026 unless Congress acts, removing a key domestic-supply backstop precisely as the truce window closes.",
+   "as_of": "2026-12-07",
+   "sources": [
+    "https://carraglobe.com/china-rare-earth-export-controls-2026/",
+    "https://www.canadianminingreport.com/blog/china-rare-earth-export-controls-why-the-january-10-2027-pause-deadline-matters-as-much-as-the-pentagon-s-january-1-rule",
+    "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
+    "https://rare-earth-mining.com/rare-earth-market-outlook-december-2026/"
+   ],
+   "materiality": "high",
+   "classification": "story_gap",
+   "target_story": "s6_rare_earths",
+   "target_indicator": null,
+   "proposed_indicator": {
+    "label": "DPA / domestic-supply backstop status (0 active / 1 expiring / 2 lapsed)",
+    "type": "band",
+    "rubric": "0 = Defense Production Act rare-earth authorities in force and funded; 1 = authorities expiring within 30 days or pending Congressional reauthorization; 2 = authorities lapsed with no replacement, leaving domestic RE producers without federal offtake / loan guarantees",
+    "sources": [
+     "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
+     "https://www.canadianminingreport.com/blog/china-rare-earth-export-controls-why-the-january-10-2027-pause-deadline-matters-as-much-as-the-pentagon-s-january-1-rule"
+    ],
+    "suggested_weight": 0.15
+   },
+   "proposed_story": null,
+   "rationale": "The existing s6 tracker captures the Nov-2025 pause status and license flow, but has no indicator for the US domestic-supply policy backstop. The DPA expiry on December 11 \u2014 coinciding with the January 10 truce cliff \u2014 creates a compound vulnerability: China's licensing regime could snap back while US domestic producers simultaneously lose federal support. This is a material gap: the s6 'Nov-2025 pause status' indicator currently reads '0 extended' but should be reclassified to '1 expiring' given the Jan 10 hard stop, and a new DPA indicator at '1 expiring' captures the domestic side.",
+   "status": "pending",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "sightings": 1,
+   "id": "china-rare-earth-truce-expires-january-10-2027-o-81947b"
+  },
+  "nvidia-flags-material-weakness-delays-sec-10-q-c-2c14d8": {
+   "headline": "Nvidia Flags Material Weakness, Delays SEC 10-Q; CEO Probe Includes Possible Export-Control Violations to China; Shares -8%",
+   "summary": "Nvidia filed an NT 10-Q on December 4, 2026, disclosing material weaknesses in internal controls tied to a board investigation of CEO Jensen Huang's relationship with a former executive linked to Chinese intelligence (Megaspeed International), and possible illegal diversion of AI chips to China; PwC's prior audit opinion on ICFR can no longer be relied upon. Shares fell ~8%, wiping ~$280bn in market cap, and Oracle's 5-year CDS spread hit a record 384bp on AI-sector contagion fears.",
+   "as_of": "2026-12-04",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+    "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+    "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/"
+   ],
+   "materiality": "high",
+   "classification": "story_gap",
+   "target_story": "s8_ai_capex",
+   "target_indicator": null,
+   "proposed_indicator": {
+    "label": "AI-sector governance / fraud risk (0 clean / 1 investigation / 2 criminal or restatement)",
+    "type": "band",
+    "rubric": "0 = no material governance flags at systemically important AI hardware or infrastructure firms; 1 = active board/regulator investigation, material weakness disclosed, or delayed filings at a top-5 AI capex player; 2 = criminal charges, financial restatement, or loss of key export licenses at such a firm triggering credit contagion",
+    "sources": [
+     "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    "suggested_weight": 0.2
+   },
+   "proposed_story": null,
+   "rationale": "s8_ai_capex tracks capex-vs-revenue gap and GPU-backed debt refinancing stress, but has no indicator for governance / fraud risk at the single most systemically important AI hardware company. Nvidia's material weakness, CEO probe implicating possible export-control breaches to China, and the cascading CDS widening at Oracle (384bp record) represent a new vector: loss of confidence in Nvidia's disclosure integrity could impair its ability to raise debt for capex, freeze GPU-backed lending facilities, and slow AI infrastructure investment \u2014 directly amplifying the existing s8 risk story.",
+   "status": "pending",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "sightings": 1,
+   "id": "nvidia-flags-material-weakness-delays-sec-10-q-c-2c14d8"
+  },
+  "hormuz-closure-threatens-global-fertilizer-suppl-72c0b4": {
+   "headline": "Hormuz Closure Threatens Global Fertilizer Supply Chain; IEA Flags 'Largest Supply Disruption in Oil Market History'",
+   "summary": "Wikipedia's economic-impact article on the 2026 Iran war notes that 'the Strait of Hormuz is central to the global fertiliser trade,' and the IEA has called the ongoing disruption the largest supply disruption in oil-market history; Hormuz is a critical conduit for ammonia (from Qatar/Saudi) and phosphate shipping, with throughput now at ~52% of pre-war levels.",
+   "as_of": "2026-12-06",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war",
+    "https://straits.live/briefs/2026-12-06",
+    "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+   ],
+   "materiality": "medium",
+   "classification": "existing_indicator",
+   "target_story": "s18_food_fertilizer",
+   "target_indicator": "Hormuz/Gulf disruption to fertilizer inputs (0 clear / 1 disrupted / 2 cut)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The s18 tracker already has a Hormuz/Gulf disruption indicator, and the current state of near-closure (3 commercial transits/day vs. 85 baseline, with IRGC tanker attacks ongoing) warrants upgrading this indicator from whatever its current reading is to '2 cut.' Qatar's LNG and ammonia exports \u2014 critical fertilizer precursors \u2014 transit Hormuz; a 9-month disruption of this magnitude is unambiguously 'cut' territory. This indicator should be linked to the same underlying data stream as s20 Hormuz status.",
+   "status": "pending",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "sightings": 1,
+   "id": "hormuz-closure-threatens-global-fertilizer-suppl-72c0b4"
+  },
+  "fed-fomc-decision-dec-9-us-10y-at-5-0-119bn-trea-59772b": {
+   "headline": "Fed FOMC Decision Dec 9 + US 10y at ~5.0% + $119bn Treasury Coupon Supply: Convergent Stress Test for Basis Trade",
+   "summary": "The week of December 7\u201311 combines an FOMC rate decision (December 9), November CPI (December 10), and $119 billion in Treasury coupon supply \u2014 the single densest macro calendar of the year according to market commentary \u2014 with the US 10-year yield holding near 5.0% and Fed net liquidity having declined ~$15bn week-over-week ahead of year-end balance-sheet constraints. A sub-auction or CPI surprise could spike MOVE and stress the Treasury basis trade.",
+   "as_of": "2026-12-07",
+   "sources": [
+    "https://martyau79.substack.com/p/05dec2026-traditional-markets-and",
+    "https://intelligenceoriginal.com/2026/12/07/investment-daily-digest-7-december-2026/"
+   ],
+   "materiality": "medium",
+   "classification": "existing_indicator",
+   "target_story": "s1_basis_trade",
+   "target_indicator": "MOVE index (Treasury volatility)",
+   "proposed_indicator": null,
+   "proposed_story": null,
+   "rationale": "The convergence of $119bn in Treasury coupon supply, a live FOMC decision, and a CPI print in a single week \u2014 with the 10y at ~5.0% and Fed net liquidity already tightening into year-end \u2014 is the specific macro configuration most likely to spike the MOVE index and stress Treasury market functioning. This is the near-term trigger scenario for s1_basis_trade: a weak auction or hawkish surprise compresses basis and could force leveraged fund de-risking. The MOVE indicator should be on elevated watch; s1's SEC central clearing indicator also warrants a check given the timing.",
+   "status": "pending",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "sightings": 1,
+   "id": "fed-fomc-decision-dec-9-us-10y-at-5-0-119bn-trea-59772b"
+  },
   "france-confirmed-in-technical-recession-s-p-cuts-dc26f4": {
    "headline": "France confirmed in technical recession; S&P cuts sovereign outlook to Negative; OAT-Bund spread near 140 bps",
    "summary": "INSEE revised Q3 2026 French GDP to \u22120.2% on 27 November (double the flash estimate), confirming a technical recession alongside a fiscal deficit running at 5.6% of GDP. S&P affirmed France at A+ on 27 November but moved the outlook to Negative \u2014 placing France on negative outlook at all three major agencies \u2014 while the OAT-Bund spread, which peaked at 174 bps in October, settled near 138\u2013140 bps at month-end.",
@@ -104,152 +257,6 @@
    "last_seen": "2026-12-01",
    "sightings": 1,
    "id": "china-extends-nov-2025-rare-earth-export-control-23678d"
-  },
-  "boj-on-track-for-25-bps-december-hike-to-1-50-30-ec6d48": {
-   "headline": "BoJ on track for 25 bps December hike to 1.50%; 30-year JGB yield near 4.0% with yen carry-trade reversal risk elevated",
-   "summary": "Markets are pricing an 85\u201399% probability of a Bank of Japan hike to 1.50% at the December 18\u201319 meeting, with BoJ Governor Ueda on 19 November warning that underlying inflation risks overshooting 2% and BoJ board member Tamura calling for a move toward neutral 'soon'. The 10-year JGB yield trades near 2.65\u20132.87% (recovering from a brief dip after a November equity shock), while the 30-year has held above 4.0%, raising carry-trade unwind risk as the rate differential with the US narrows.",
-   "as_of": "2026-11-30",
-   "sources": [
-    "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-30-november-2026",
-    "https://finansignal.com/finance/japan-10-year-yield-30-year-high",
-    "https://rallies.ai/news/japanese-yield-curve-steepens-as-markets-reprice-boj-rate-outlook-293d9fa9ec62ebec",
-    "https://tradingeconomics.com/japan/government-bond-yield"
-   ],
-   "materiality": "medium",
-   "classification": "existing_indicator",
-   "target_story": "s2_japan",
-   "target_indicator": "30-year JGB yield (%) \u2192 ~4.0% (up from ~3.9% range; 30-year briefly hit 4.03% intraday Nov 19); Takaichi plan financing clarity \u2192 '1 unclear' (December FY27 budget draft and JGB issuance plan not yet released, limiting visibility on fiscal financing needs at higher rates); USD/JPY \u2014 yen strengthening risk as hike approaches",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "A near-certain BoJ December hike to 1.50% \u2014 with the terminal rate now converging around 1.75% and the 30-year JGB above 4% \u2014 is precisely the carry-trade unwind trigger the s2_japan story monitors. The December FY27 budget and JGB issuance plan have not yet been released (expected mid-December), so fiscal financing clarity remains opaque. Japanese investors hold ~EUR 137bn of French OATs, creating a cross-story contagion channel: a yen-strengthening/repatriation trade would simultaneously pressure both s2_japan and s10_france.",
-   "status": "pending",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "sightings": 1,
-   "id": "boj-on-track-for-25-bps-december-hike-to-1-50-30-ec6d48"
-  },
-  "france-confirmed-in-technical-recession-gdp-cont-0e62a6": {
-   "headline": "France confirmed in technical recession \u2014 GDP contraction raises new_risk of eurozone fiscal fragmentation contagion via repo collateral channel",
-   "summary": "Beyond the s10_france indicators already captured, France's recession confirmation introduces a systemic contagion pathway not explicitly tracked: OATs and BTPs together constitute approximately 50% of euro-area repo collateral, meaning a disorderly OAT spread widening (above 175\u2013200 bps) could impair repo market functioning, force ECB QT reversal, and transmit stress to s21_clearinghouses. The ECB has signalled it would only intervene if moves became 'disorderly', leaving a gap between current spread levels (~140 bps) and the intervention threshold.",
-   "as_of": "2026-11-30",
-   "sources": [
-    "https://www.allianz-trade.com/en_global/news-insights/economic-insights/Toasted-not-burnt-France-bond-and-the-road-2027-election.html",
-    "https://ubp.com/en/news-insights/newsroom/ubp-weekly-view-strong-us-data-back-a-december-rate-hike-as-equities-rebound",
-    "https://www.lombardodier.com/insights/2026/october/europe-faces-policy.html"
-   ],
-   "materiality": "medium",
-   "classification": "story_gap",
-   "target_story": "s10_france",
-   "target_indicator": null,
-   "proposed_indicator": {
-    "label": "Euro repo collateral stress (OAT/BTP share of ECB-eligible repo)",
-    "type": "band",
-    "rubric": "0 = OAT-Bund spread <120 bps, repo functions normally; 1 = spread 120\u2013174 bps, haircuts rising or ECB watching closely; 2 = spread \u2265175 bps or ECB forced to pause QT / activate TPI (Transmission Protection Instrument)",
-    "sources": [
-     "https://www.allianz-trade.com/en_global/news-insights/economic-insights/Toasted-not-burnt-France-bond-and-the-road-2027-election.html",
-     "https://ubp.com/en/news-insights/newsroom/ubp-weekly-view-strong-us-data-back-a-december-rate-hike-as-equities-rebound"
-    ],
-    "suggested_weight": 0.2
-   },
-   "proposed_story": null,
-   "rationale": "The existing s10_france story captures OAT-Bund spread, government stability, and rating actions, but does not have an indicator for the repo-collateral systemic contagion channel. Allianz Trade explicitly models 175\u2013200 bps as the threshold at which ECB would need to intervene and QT reversal would be forced. Since OATs and BTPs make up ~50% of euro repo collateral, this is a distinct financial-plumbing risk that bridges s10_france and s21_clearinghouses and deserves its own tracked indicator. Current spread of ~140 bps is in band-1 territory on the proposed rubric.",
-   "status": "pending",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "sightings": 1,
-   "id": "france-confirmed-in-technical-recession-gdp-cont-0e62a6"
-  },
-  "boj-officials-signal-rate-hikes-every-few-months-17d037": {
-   "headline": "BOJ officials signal rate hikes every few months; 30yr JGB yields at 3.88%, 10yr at 2.61% \u2014 carry trade unwind risk acute",
-   "summary": "Japan's 30-year JGB yield reached 4.01\u20134.03% in mid-November (10-year at 2.87% as of Nov 19), with the BOJ policy rate at 1.25% and market pricing for a December hike fluctuating between 65% and 80% amid global equity volatility. The FY27 budget draft and JGB issuance plan \u2014 key Takaichi fiscal-plan tests \u2014 are due in December, with MUFG flagging fiscal policy uncertainty as the dominant driver of JGB yields through year-end.",
-   "as_of": "2026-11-23",
-   "sources": [
-    "https://theindustryspread.com/japan-jgb-hike-already-in-the-yield/",
-    "https://tradingeconomics.com/japan/30-year-bond-yield",
-    "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-9-november-2026",
-    "https://tradingeconomics.com/japan/interest-rate"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s2_japan",
-   "target_indicator": "30-year JGB yield (%)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The 30-year JGB at 4.01\u20134.03% is a multi-decade high and an independent stress point for life insurers, pension funds, and JGB holders globally. The BOJ's hike-probability volatility (65\u201380% for December) combined with an upcoming Takaichi fiscal plan release creates a material near-term event risk. This directly updates the s2_japan 30-year JGB yield indicator and elevates the Takaichi plan financing clarity indicator from 'ok' toward 'unclear,' given MUFG's explicit warning that fiscal policy uncertainty is now the dominant yield driver.",
-   "status": "pending",
-   "first_seen": "2026-06-30",
-   "last_seen": "2026-11-23",
-   "id": "boj-officials-signal-rate-hikes-every-few-months-17d037",
-   "sightings": 46
-  },
-  "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb": {
-   "headline": "Iran mines Strait of Hormuz at scale: six tankers struck on Nov 15\u201316, UKMTO confirms attack",
-   "summary": "Oil flows through the Strait of Hormuz fell to ~9.5 mb/d in the 10 days through Nov 19 (vs. 12.2 mb/d in October), with Iran averaging ~1 tanker attack per day and two supertankers struck by naval mines this week. The IEA's World Energy Outlook 2026 (Nov 19) confirms this is 'the largest supply disruption in the history of the global oil market,' though a Q4 crude surplus is now forming.",
-   "as_of": "2026-11-23",
-   "sources": [
-    "https://boereport.com/2026/11/23/oils-iran-war-recovery-masks-a-stubborn-diesel-shortage-bousso/",
-    "https://www.cnbc.com/2026/11/20/oil-wti-brent-hormuz.html",
-    "https://houseofsaud.com/hormuz-oil-volumes-fall-november-2026/",
-    "https://www.foreignpolicyjournal.com/2026/11/23/iea-declares-first-oil-supply-surplus-since-iran-war-began-sending-crude-prices-down-nearly-4/"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s20_sea_lanes",
-   "target_indicator": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "Hormuz status is captured by s20_sea_lanes. The active IEA designation as the largest-ever oil supply shock, combined with ~1 attack/day in November and a fresh mine-strike on two supertankers as of Nov 20, keeps this indicator at '1 contested' but trending toward '2' given IEA Director Birol stating confidence in shipping 'has been shattered.' The diverging crude (surplus) vs. diesel (shortage) dynamic is a nuance not captured by existing indicators \u2014 see item 2 below for the story_gap filing.",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "sightings": 2,
-   "id": "iran-mines-strait-of-hormuz-at-scale-six-tankers-d26bdb"
-  },
-  "china-us-extend-rare-earth-export-control-suspen-7b2ee0": {
-   "headline": "China\u2013US extend rare-earth export-control suspension to Jan 10 2027, but heavy-RE prices already up 242%",
-   "summary": "China's MOFCOM issued Announcement 2026/58 on Nov 9, extending the suspension of six 2025 rare-earth and battery export control rules \u2014 including the extraterritorial '0.1% rule' \u2014 through Jan 10, 2027, as part of a two-month US-China trade truce in which the US also extended tariff exclusions on 178 Chinese products and suspended port fees on Chinese vessels. The April 2025 licensing regime for seven heavy rare earths (dysprosium, terbium, etc.) remains in force.",
-   "as_of": "2026-11-09",
-   "sources": [
-    "https://www.thompsonhinesmartrade.com/2026/11/china-extends-suspension-of-rare-earth-export-controls/",
-    "https://casrai.org/news/china-mofcom-extends-rare-earth-export-control-suspension-2027",
-    "https://hscodematch.com/news/china-keeps-rare-earth-export-controls-suspended-until-jan-10-2027/",
-    "https://globaltradealert.org/state-act/94713-china-government-announces-export-controls-on-rare-earth-related-items-and-technology-for-foreign-entities/"
-   ],
-   "materiality": "high",
-   "classification": "existing_indicator",
-   "target_story": "s6_rare_earths",
-   "target_indicator": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "This is the pivotal biannual checkpoint for s6_rare_earths. The pause status indicator moves to '0 extended' (through Jan 10, 2027), but the materiality is high because (a) the extension is only 2 months, not a durable resolution; (b) the April 2025 licensing regime for seven heavy rare earths remains fully in force; (c) the Jan 10, 2027 expiry creates the next hard deadline during a period of continued US-China tension. The tracker should note the short extension window and log the Jan 10 expiry as a future event flag.",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "sightings": 2,
-   "id": "china-us-extend-rare-earth-export-control-suspen-7b2ee0"
-  },
-  "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44": {
-   "headline": "AI capex\u2013revenue gap widens: Alphabet Q3 EPS misses by ~12%, AI equity sell-off signals circular-financing stress",
-   "summary": "The ECB's November 2026 Financial Stability Review (published ~Nov 18) explicitly names 'ambitious earnings expectations for AI firms' as a vulnerability that 'leaves financial markets vulnerable to abrupt adjustments,' alongside fiscal imbalances and geoeconomic tensions \u2014 marking the first time the ECB has elevated AI valuations to a primary systemic risk in its FSR. This comes as Amundi and S&P Global separately note a rotation out of AI stocks and growing scrutiny of AI capex-vs-revenue gaps.",
-   "as_of": "2026-11-18",
-   "sources": [
-    "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
-    "https://eaccny.com/news/chapternews/ecb-financial-stability-review-november-2026/",
-    "https://research-center.amundi.com/article/global-investment-views-november-2026",
-    "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026"
-   ],
-   "materiality": "medium",
-   "classification": "existing_indicator",
-   "target_story": "s8_ai_capex",
-   "target_indicator": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
-   "proposed_indicator": null,
-   "proposed_story": null,
-   "rationale": "The ECB FSR elevating AI valuations to a top-3 systemic risk is a significant institutional signal that the s8_ai_capex story has moved from an investor-community concern to a formal financial-stability watchdog concern. Combined with the FXCM report of a 4.97% NAS100 weekly decline on AI valuation questions and Amundi's explicit 'rotation out of AI-related stocks' call, the AI capex-vs-revenue gap indicator should be moved from '1 wide' to '2 widening fast.' The ECB specifically flags correlated valuation losses in non-bank bond portfolios as the transmission mechanism.",
-   "status": "pending",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-11-23",
-   "sightings": 2,
-   "id": "ai-capex-revenue-gap-widens-alphabet-q3-eps-miss-a13e44"
   }
  },
  "shown": 10
