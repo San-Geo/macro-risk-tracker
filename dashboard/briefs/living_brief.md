@@ -1,24 +1,25 @@
 # Global Macro Intelligence — Living Brief
 
-*Data as of 2026-12-08 (run 2026-12-08 00:50 UTC). Rebuilt automatically on every tracker run from the live scores. For the full curated write-ups, see the current edition.*
+*Data as of 2026-12-08 (run 2026-12-08 22:36 UTC). Rebuilt automatically on every tracker run from the live scores. For the full curated write-ups, see the current edition.*
 
-**Overall risk 7.7/10 (High)** — Funding & Leverage 5.6, Credit, Consumers & Valuations 5.4, Sovereigns & the Monetary Order 4.9, Geoeconomics & Trade Weapons 6.6, Physical & Resource Limits 5.4.
+**Overall risk 7.7/10 (High)** — Funding & Leverage 5.7, Credit, Consumers & Valuations 5.4, Sovereigns & the Monetary Order 4.9, Geoeconomics & Trade Weapons 6.6, Physical & Resource Limits 5.4.
 
 **9 stories are at High or above:** Private credit's opaque expansion (8); AI build-out circular financing (7); AI power & the grid bottleneck (7); China's price spillover (deflation or cost-push) (7); Critical minerals as a weapon (7); Developing-world debt crisis (7); Food & fertilizer fragility (7); Japan fiscal / JGB / carry trade (7); Sea lanes & undersea cables (7).
 
 ## Today's note
 
-# EOD Macro Risk Brief | 2026-12-08
+# EOD Macro-Risk Brief | 2026-12-08
 
-**Overall risk remains High, with two Elevated stories improving on clearing and CRE delinquency data.**
+**Headline:** Macro risk remains High with 9 stories at High or above, no intraday moves.
 
-**Changed stories:**
+**Changes:** None. No stories shifted bands since the previous run.
 
-• **Treasury basis trade (hidden leverage)** moved within Elevated (6→5). SEC central clearing on track improved from slipping to on schedule: cash deadline Dec 31 2026 and repo deadline Jun 30 2027 remain unchanged with no second extension sought; exemptive relief issued Oct 30 2026 resolved prior inter-affiliate barriers. Practical risk: reduced near-term leverage unwind pressure.
+**Highest-risk watch:** Private credit's opaque expansion (level 8, High) — the most elevated single story in the tracker, reflecting structural opacity in an expanding asset class.
 
-• **CRE maturity wall / regional banks** moved within Elevated (6→5). CMBS office delinquency rate fell 46 basis points to 11.87% in November 2026 as cures outweighed new delinquencies. Practical risk: slower distress pace eases immediate regional bank solvency concerns, though office remains most distressed category.
+---
 
-**Watch closest:** Private credit's opaque expansion remains High—opacity and circular funding structures carry persistent systemic reach unaffected by today's localized improvements.
+**Story breakdown at High or above:**
+Japan fiscal / JGB / carry trade · Private credit's opaque expansion · Developing-world debt crisis · China's price spillover (deflation or cost-push) · Critical minerals as a weapon · AI build-out circular financing · AI power & the grid bottleneck · Food & fertilizer fragility · Sea lanes & undersea cables.
 
 ## Set 1 — Funding & Leverage
 
@@ -27,35 +28,35 @@
 
 Hedge funds run a highly leveraged arbitrage between Treasury cash bonds and futures. It is a major source of liquidity, but a spike in funding costs or Treasury volatility can force rapid unwinds, as briefly happened in March 2020 and again in 2025.
 
-*Indicators:* SOFR minus EFFR (%) = 0.02 (as of 2026-12-04); MOVE index (Treasury volatility) = 94.2 (as of 2026-12-07); SEC central clearing on track (0 ok / 1 slipping / 2 delayed) = 0 (as of 2026-12-07)
+*Indicators:* SOFR minus EFFR (%) = 0.02 (as of 2026-12-07); MOVE index (Treasury volatility) = 93.5 (as of 2026-12-08); SEC central clearing on track (0 ok / 1 slipping / 2 delayed) = 0 (as of 2026-12-07)
 
 ### Japan fiscal / JGB / carry trade — 7/10 (High)
 *unchanged since 2026-12-01*
 
 Decades of near-zero rates made Japan the funding leg of a vast global carry trade. As the BoJ normalizes and JGB yields rise, fiscal financing gets harder and carry unwinds can transmit stress worldwide - the August 2024 mini-crash was a preview.
 
-*Indicators:* USD/JPY (yen strengthening = lower = risk) = 160.3 (as of 2026-12-08); 30-year JGB yield (%) = 4.02 (as of 2026-12-07); Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly) = 0 (as of 2026-12-07)
+*Indicators:* USD/JPY (yen strengthening = lower = risk) = 160.7 (as of 2026-12-08); 30-year JGB yield (%) = 4.02 (as of 2026-12-07); Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly) = 0 (as of 2026-12-07)
 
 ### Private credit's opaque expansion — 8/10 (High)
 *unchanged since 2026-12-01*
 
 Lending has migrated from banks to lightly regulated private-credit funds, where assets are marked infrequently and leverage is opaque. Defaults are rising from a low base; the risk is that losses surface suddenly rather than being visible in real time.
 
-*Indicators:* US high-yield OAS (%, ≈310bps) = 3.55 (as of 2026-12-04); Direct-lending default rate (%, Fitch incl. distressed exchanges) = 6.20 (as of TTM ended October 2026, published November 2026); Large-fund redemption gates (0 none / 1 isolated / 2 widespread) = 2 (as of 2026-12-04)
+*Indicators:* US high-yield OAS (%, ≈310bps) = 3.63 (as of 2026-12-07); Direct-lending default rate (%, Fitch incl. distressed exchanges) = 6.20 (as of TTM ended October 2026, published November 2026); Large-fund redemption gates (0 none / 1 isolated / 2 widespread) = 2 (as of 2026-12-04)
 
 ### Stablecoins & Treasury demand — 4/10 (Moderate)
 *unchanged since 2026-12-01*
 
 Dollar stablecoins have become sizeable holders of short-term Treasuries, linking crypto plumbing to the funding market. A large redemption wave could force rapid T-bill selling; the GENIUS Act's implementation is the key regulatory variable.
 
-*Indicators:* Largest stablecoin max peg deviation (%) = 0.06 (as of 2026-12-08); Total USD stablecoin supply ($bn) = 281.4 (as of 2026-12-08); GENIUS implementation friction (0 smooth / 1 gaps / 2 problems) = 1 (as of 2026-12-07)
+*Indicators:* Largest stablecoin max peg deviation (%) = 0.08 (as of 2026-12-08); Total USD stablecoin supply ($bn) = 282 (as of 2026-12-08); GENIUS implementation friction (0 smooth / 1 gaps / 2 problems) = 1 (as of 2026-12-07)
 
 ### Clearinghouses (financial chokepoint) — 5/10 (Elevated)
 *unchanged since 2026-12-01*
 
 Central counterparties now concentrate the system's risk by design, and Treasury central-clearing mandates will route more activity through them. In a volatility spike, procyclical margin calls can amplify stress - they are a systemic single point of failure.
 
-*Indicators:* Equity volatility (VIX) = 23.3 (as of 2026-12-07); Treasury volatility (MOVE) = 94.2 (as of 2026-12-07); Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems) = 0 (as of 2026-12-04)
+*Indicators:* Equity volatility (VIX) = 21.8 (as of 2026-12-08); Treasury volatility (MOVE) = 93.5 (as of 2026-12-08); Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems) = 0 (as of 2026-12-04)
 
 ## Set 2 — Credit, Consumers & Valuations
 
@@ -64,7 +65,7 @@ Central counterparties now concentrate the system's risk by design, and Treasury
 
 AI infrastructure spending vastly exceeds current AI revenue, increasingly financed with debt and circular vendor arrangements. If monetization disappoints or GPU-backed financing strains, the capex cycle could reverse sharply.
 
-*Indicators:* US investment-grade OAS (%) - big-issuer proxy = 0.94 (as of 2026-12-04); AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast) = 1 (as of 2026-10-29); GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute) = 1 (as of 2026-12-07)
+*Indicators:* US investment-grade OAS (%) - big-issuer proxy = 0.96 (as of 2026-12-07); AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast) = 1 (as of 2026-10-29); GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute) = 1 (as of 2026-12-07)
 
 ### CRE maturity wall / regional banks — 5/10 (Elevated)
 *▼ 1 since 2026-12-01 (was 6)*
@@ -94,7 +95,7 @@ Insurers are retreating from climate-exposed markets through non-renewals and ex
 
 A strong dollar, high real rates, and heavy foreign-currency debt loads leave many developing economies vulnerable to a sudden stop. A cluster of sovereign defaults or new IMF programs would signal the slow-burn crisis turning acute.
 
-*Indicators:* Broad US dollar index (FRED DTWEXBGS) = 124.6 (as of 2026-12-04); US 10y real yield (TIPS, %) = 2.90 (as of 2026-12-04); New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster) = 2 (as of 2026-12-08)
+*Indicators:* Broad US dollar index (FRED DTWEXBGS) = 124.6 (as of 2026-12-04); US 10y real yield (TIPS, %) = 2.89 (as of 2026-12-07); New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster) = 2 (as of 2026-12-08)
 
 ### France / eurozone fragility — 5/10 (Elevated)
 *unchanged since 2026-12-01*
@@ -108,7 +109,7 @@ France combines a wide deficit, a fragmented parliament, and recurring budget st
 
 Central banks are accumulating gold and building non-dollar settlement arrangements at the margin. It is a slow erosion rather than a sudden shift, but reserve 'weaponization' events can accelerate diversification away from the dollar.
 
-*Indicators:* Gold price (USD/oz) = 3,798.5 (as of 2026-12-08); USD share of FX reserves (%, IMF COFER) = 56.7 (as of 2026-Q2 (end-June 2026)); Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action) = 1 (as of 2026-12-06)
+*Indicators:* Gold price (USD/oz) = 3,783.6 (as of 2026-12-08); USD share of FX reserves (%, IMF COFER) = 56.7 (as of 2026-Q2 (end-June 2026)); Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action) = 1 (as of 2026-12-06)
 
 ### Pensions / demographics — 4/10 (Moderate)
 *unchanged since 2026-12-01*
@@ -145,7 +146,7 @@ ASML is the sole maker of EUV lithography machines, with Zeiss the sole optics s
 
 A few maritime chokepoints and undersea cables carry most global trade and data. The 2026 Hormuz/Red Sea disruptions showed how quickly closures spike energy and shipping costs; cable cuts are a parallel, under-watched vulnerability.
 
-*Indicators:* Hormuz/Red Sea status (0 open / 1 contested / 2 closed) = 2 (as of 2026-11-29); WTI crude oil (USD/bbl, CL=F) = 81.2 (as of 2026-12-08); Undersea cable incidents (0 none / 1 threatened / 2 cut) = 1 (as of 2026-12-08)
+*Indicators:* Hormuz/Red Sea status (0 open / 1 contested / 2 closed) = 2 (as of 2026-12-06); WTI crude oil (USD/bbl, CL=F) = 82.3 (as of 2026-12-08); Undersea cable incidents (0 none / 1 threatened / 2 cut) = 1 (as of 2026-12-08)
 
 ## Set 5 — Physical & Resource Limits
 
@@ -161,7 +162,7 @@ Data-center electricity demand is colliding with multi-year grid interconnection
 
 Electrification and AI infrastructure point to structural copper deficits as demand outruns new mine supply, which takes a decade to build. Price is the live signal; mine disruptions and inventory draws would confirm tightening.
 
-*Indicators:* Copper price (USD/lb, COMEX HG=F) = 5.57 (as of 2026-12-08); Major mine disruptions (0 none / 1 some / 2 cluster) = 2 (as of 2026-11-03); Deficit timing (0 surplus / 1 balanced / 2 deficit) = 0 (as of 2026-10-14)
+*Indicators:* Copper price (USD/lb, COMEX HG=F) = 5.58 (as of 2026-12-08); Major mine disruptions (0 none / 1 some / 2 cluster) = 2 (as of 2026-11-03); Deficit timing (0 surplus / 1 balanced / 2 deficit) = 0 (as of 2026-10-14)
 
 ### Water - the underpriced input — 4/10 (Moderate)
 *unchanged since 2026-12-01*
@@ -175,4 +176,4 @@ Water is systematically underpriced yet essential to chip fabrication, agricultu
 
 Food security depends on concentrated fertilizer supply chains - potash, phosphate, and gas-derived nitrogen - exposed to export curbs and shipping chokepoints. Curbs or input shocks feed through to prices with a lag.
 
-*Indicators:* Food-price trend (0 falling / 1 elevated / 2 spiking) = 1 (as of 2026-11-30); China fertilizer export curbs (0 lifted / 1 in place / 2 tightened) = 1 (as of 2026-11-25); Hormuz/Gulf disruption to fertilizer inputs (0 clear / 1 disrupted / 2 cut) = 2 (as of 2026-11-29)
+*Indicators:* Food-price trend (0 falling / 1 elevated / 2 spiking) = 1 (as of 2026-11-30); China fertilizer export curbs (0 lifted / 1 in place / 2 tightened) = 1 (as of 2026-11-25); Hormuz/Gulf disruption to fertilizer inputs (0 clear / 1 disrupted / 2 cut) = 2 (as of 2026-12-06)
