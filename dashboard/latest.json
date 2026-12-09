@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 22:36 UTC",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 12:47 UTC",
   "aggregates": {
-    "1": 5.7,
-    "3": 4.9,
+    "1": 5.6,
+    "3": 5.1,
     "4": 6.6,
     "2": 5.4,
     "5": 5.4,
     "overall": 7.7
   },
-  "narrative": "# EOD Macro-Risk Brief | 2026-12-08\n\n**Headline:** Macro risk remains High with 9 stories at High or above, no intraday moves.\n\n**Changes:** None. No stories shifted bands since the previous run.\n\n**Highest-risk watch:** Private credit's opaque expansion (level 8, High) \u2014 the most elevated single story in the tracker, reflecting structural opacity in an expanding asset class.\n\n---\n\n**Story breakdown at High or above:**\nJapan fiscal / JGB / carry trade \u00b7 Private credit's opaque expansion \u00b7 Developing-world debt crisis \u00b7 China's price spillover (deflation or cost-push) \u00b7 Critical minerals as a weapon \u00b7 AI build-out circular financing \u00b7 AI power & the grid bottleneck \u00b7 Food & fertilizer fragility \u00b7 Sea lanes & undersea cables.",
+  "narrative": "**HEADLINE**\nMacro risk remains High with nine stories at High or above, driven by structural vulnerabilities in credit, geopolitics, and infrastructure with no changes today.\n\n**STORY CHANGES**\nNo stories moved bands today.\n\n**HIGHEST-RISK WATCH**\nPrivate credit's opaque expansion (level 8, High) poses the greatest immediate tail risk given its scale and limited transparency into underlying asset quality and leverage dynamics.",
   "stories": [
     {
       "id": "s1_basis_trade",
@@ -38,7 +38,7 @@
         {
           "id": "move",
           "label": "MOVE index (Treasury volatility)",
-          "value": 93.5121,
+          "value": 93.51,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -88,7 +88,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": -1
       }
     },
@@ -104,7 +104,7 @@
         {
           "id": "usdjpy",
           "label": "USD/JPY (yen strengthening = lower = risk)",
-          "value": 160.656,
+          "value": 161.24,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -113,13 +113,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/JPY=X",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
           "id": "jgb30",
           "label": "30-year JGB yield (%)",
-          "value": 4.019,
+          "value": 3.959,
           "band": 2,
           "baseline_band": 0,
           "weight": 1.0,
@@ -128,7 +128,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-          "as_of": "2026-12-07",
+          "as_of": "2026-12-08",
           "provenance": "MOF"
         },
         {
@@ -169,7 +169,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -178,7 +178,7 @@
       "name": "Private credit's opaque expansion",
       "set": 1,
       "base_level": 5,
-      "raw_level": 8.0,
+      "raw_level": 7.5,
       "level": 8,
       "band": "High",
       "indicators": [
@@ -186,13 +186,15 @@
           "id": "hy_oas",
           "label": "US high-yield OAS (%, \u2248310bps)",
           "value": 3.63,
-          "band": 1,
+          "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
-          "delta": 0.5,
+          "delta": 0.0,
           "source": "fred:BAMLH0A0HYM2",
           "cadence": "daily",
           "stale": false,
+          "band_raw": 1,
+          "buffer_held": true,
           "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
           "as_of": "2026-12-07",
           "provenance": "FRED"
@@ -250,7 +252,7 @@
       ],
       "trend": {
         "prev": 8,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -312,7 +314,7 @@
       "summary": "A strong dollar, high real rates, and heavy foreign-currency debt loads leave many developing economies vulnerable to a sudden stop. A cluster of sovereign defaults or new IMF programs would signal the slow-burn crisis turning acute.",
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=29",
       "spark": [
-        7,
+        6,
         7,
         7,
         7,
@@ -331,7 +333,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -362,7 +364,7 @@
         {
           "id": "usdcny",
           "label": "USD/CNY (yuan depreciation = higher = risk)",
-          "value": 6.6738,
+          "value": 6.6737,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -371,7 +373,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CNY=X",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
@@ -412,7 +414,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -508,7 +510,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -524,7 +526,7 @@
         {
           "id": "peg_deviation",
           "label": "Largest stablecoin max peg deviation (%)",
-          "value": 0.08,
+          "value": 0.07,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -533,13 +535,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "DefiLlama"
         },
         {
           "id": "stablecoin_supply",
           "label": "Total USD stablecoin supply ($bn)",
-          "value": 282.0,
+          "value": 282.4,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -548,7 +550,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "DefiLlama"
         },
         {
@@ -589,7 +591,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -670,7 +672,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -736,7 +738,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": -1
       }
     },
@@ -745,8 +747,8 @@
       "name": "France / eurozone fragility",
       "set": 3,
       "base_level": 4,
-      "raw_level": 5.0,
-      "level": 5,
+      "raw_level": 5.5,
+      "level": 6,
       "band": "Elevated",
       "indicators": [
         {
@@ -755,15 +757,15 @@
           "value": 1.25,
           "band": 2,
           "baseline_band": 1,
-          "weight": 1.0,
-          "delta": 0.5,
+          "weight": 2.0,
+          "delta": 1.0,
           "source": "fred_spread:IRLTLT01FRM156N:IRLTLT01DEM156N",
           "cadence": "monthly",
           "stale": false,
           "source_url": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026",
           "as_of": "2026-12-07",
           "provenance": "Agent",
-          "age_days": 68,
+          "age_days": 69,
           "stale_for_cadence": true,
           "hybrid_note": "newer than the monthly official figure"
         },
@@ -801,26 +803,26 @@
       "summary": "France combines a wide deficit, a fragmented parliament, and recurring budget standoffs, widening its spread over Germany. Political instability or a rating downgrade would test eurozone cohesion at its second-largest economy.",
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=31",
       "spark": [
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5,
-        5
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
       ],
       "trend": {
-        "prev": 5,
-        "since": "2026-12-01",
+        "prev": 6,
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -901,7 +903,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -917,7 +919,7 @@
         {
           "id": "gold",
           "label": "Gold price (USD/oz)",
-          "value": 3783.6001,
+          "value": 3799.0,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -926,7 +928,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/GC=F",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
@@ -943,7 +945,7 @@
           "source_url": "https://data.imf.org/en/datasets/IMF.STA:COFER",
           "as_of": "2026-Q2 (end-June 2026)",
           "provenance": "Agent",
-          "age_days": 163,
+          "age_days": 164,
           "stale_for_cadence": true
         },
         {
@@ -984,7 +986,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1026,7 +1028,7 @@
           "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
           "as_of": "2026-07-01",
           "provenance": "FRED",
-          "age_days": 160,
+          "age_days": 161,
           "stale_for_cadence": true
         },
         {
@@ -1067,7 +1069,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1148,7 +1150,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1175,7 +1177,7 @@
           "source_url": "https://emp.lbl.gov/queues",
           "as_of": "2025-12-31",
           "provenance": "Agent",
-          "age_days": 345,
+          "age_days": 346,
           "stale_for_cadence": true
         },
         {
@@ -1231,7 +1233,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1247,7 +1249,7 @@
         {
           "id": "copper_price",
           "label": "Copper price (USD/lb, COMEX HG=F)",
-          "value": 5.581,
+          "value": 5.622,
           "band": 1,
           "baseline_band": 1,
           "weight": 0.5,
@@ -1256,7 +1258,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/HG=F",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
@@ -1293,8 +1295,8 @@
       "summary": "Electrification and AI infrastructure point to structural copper deficits as demand outruns new mine supply, which takes a decade to build. Price is the live signal; mine disruptions and inventory draws would confirm tightening.",
       "brief_url": "briefs/Global_Macro_Intelligence_Brief_2026.pdf#page=52",
       "spark": [
-        4,
-        4,
+        5,
+        5,
         4,
         4,
         4,
@@ -1312,7 +1314,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1393,7 +1395,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1475,7 +1477,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1556,7 +1558,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1588,7 +1590,7 @@
         {
           "id": "oil_price",
           "label": "WTI crude oil (USD/bbl, CL=F)",
-          "value": 82.28,
+          "value": 82.38,
           "band": 1,
           "baseline_band": 1,
           "weight": 1.0,
@@ -1597,7 +1599,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CL=F",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
@@ -1638,7 +1640,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     },
@@ -1654,7 +1656,7 @@
         {
           "id": "vix",
           "label": "Equity volatility (VIX)",
-          "value": 21.83,
+          "value": 22.61,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -1663,13 +1665,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^VIX",
-          "as_of": "2026-12-08",
+          "as_of": "2026-12-09",
           "provenance": "Market"
         },
         {
           "id": "move_ccp",
           "label": "Treasury volatility (MOVE)",
-          "value": 93.5121,
+          "value": 93.51,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -1704,14 +1706,14 @@
         5,
         5,
         5,
-        6,
         5,
         5,
         5,
         5,
         5,
         5,
-        4,
+        5,
+        5,
         5,
         5,
         5,
@@ -1719,7 +1721,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-01",
+        "since": "2026-12-02",
         "change": 0
       }
     }
@@ -1738,6 +1740,7 @@
       "cmbs_office_delinq",
       "funded_ratio",
       "oat_bund",
+      "redemption_gates",
       "regional_bank_stress"
     ],
     "items": [
@@ -1794,6 +1797,46 @@
           "authoritative source",
           "recent evidence",
           "number verified at source"
+        ]
+      },
+      {
+        "id": "redemption_gates",
+        "label": "Large-fund redemption gates (0 none / 1 isolated / 2 widespread)",
+        "story": "Private credit's opaque expansion",
+        "set": 1,
+        "value": 2,
+        "confidence": "high",
+        "applied": true,
+        "note": "applied",
+        "rationale": "Five named funds with combined AUM exceeding $230B have had their quarterly repurchase caps actively binding through Q3 2026 and into Q4 2026 with no evidence of normalization, far exceeding the rubric threshold of >=3 largest funds or combined AUM >$100B for a value of 2 (WIDESPREAD).",
+        "sources": [
+          "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117",
+          "https://www.ubs.com/us/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/private-credit.html",
+          "https://www.researchsquare.com/article/rs-10704359/v1"
+        ],
+        "as_of": "2026-12-04",
+        "out_of_range": false,
+        "fact": "Per Wells Fargo Securities (newsminimalist.com, ~Dec 4 2026): Q4 tender offers expiring for the 5 largest private credit funds (Blackstone BCRED, Blue Owl OCIC, Apollo ADS, HPS HLEND, Ares ASIF), with 'higher-than-normal redemption requests throughout this year'; UBS December 2026 Private Credit note confirms 'most BDCs elected to limit repurchases to 5% and are expected to work through their redemption queues in the coming quarters'; Research Square academic paper (covering 2024-2026 SEC filings) finds 'caps bound at seven of ten funds' tracked; Q3 2026 SEC filings show BCRED (~$79B, ~10% requests), Apollo ADS (~$26B, ~33.9% requests), HPS HLEND (~$25B, ~43.7% requests), Blue Owl OCIC (~$36B, 16.8% requests), Blue Owl OTIC (~$6B, 39% requests) all prorated at 5% cap.",
+        "dissent": [],
+        "domain": "Funding & Leverage",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": {
+          "verdict": "unreachable",
+          "url": "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117"
+        },
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "glance",
+        "why": [
+          "contradicted by a consistency check"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -2120,44 +2163,6 @@
           "authoritative source",
           "recent evidence",
           "number verified at source"
-        ]
-      },
-      {
-        "id": "redemption_gates",
-        "label": "Large-fund redemption gates (0 none / 1 isolated / 2 widespread)",
-        "story": "Private credit's opaque expansion",
-        "set": 1,
-        "value": 2,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Five named funds with combined AUM exceeding $230B have had their quarterly repurchase caps actively binding through Q3 2026 and into Q4 2026 with no evidence of normalization, far exceeding the rubric threshold of >=3 largest funds or combined AUM >$100B for a value of 2 (WIDESPREAD).",
-        "sources": [
-          "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117",
-          "https://www.ubs.com/us/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/private-credit.html",
-          "https://www.researchsquare.com/article/rs-10704359/v1"
-        ],
-        "as_of": "2026-12-04",
-        "out_of_range": false,
-        "fact": "Per Wells Fargo Securities (newsminimalist.com, ~Dec 4 2026): Q4 tender offers expiring for the 5 largest private credit funds (Blackstone BCRED, Blue Owl OCIC, Apollo ADS, HPS HLEND, Ares ASIF), with 'higher-than-normal redemption requests throughout this year'; UBS December 2026 Private Credit note confirms 'most BDCs elected to limit repurchases to 5% and are expected to work through their redemption queues in the coming quarters'; Research Square academic paper (covering 2024-2026 SEC filings) finds 'caps bound at seven of ten funds' tracked; Q3 2026 SEC filings show BCRED (~$79B, ~10% requests), Apollo ADS (~$26B, ~33.9% requests), HPS HLEND (~$25B, ~43.7% requests), Blue Owl OCIC (~$36B, 16.8% requests), Blue Owl OTIC (~$6B, 39% requests) all prorated at 5% cap.",
-        "dissent": [],
-        "domain": "Funding & Leverage",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "recent evidence"
         ]
       },
       {
@@ -3718,8 +3723,8 @@
     "live_total": 19,
     "fell_back": 0,
     "agent_last": "2026-12-08",
-    "agent_days_ago": 0,
-    "agent_flags": 6,
+    "agent_days_ago": 1,
+    "agent_flags": 7,
     "offline": false,
     "carried": [],
     "held": [],
@@ -3732,12 +3737,12 @@
   },
   "aggregates_trend": {
     "overall": {
-      "prev": 7.6,
-      "since": "2026-12-01",
-      "change": 0.1,
+      "prev": 7.7,
+      "since": "2026-12-02",
+      "change": 0.0,
       "crosses_methodology": false,
-      "ref_version": "3.0",
-      "version": "3.0"
+      "ref_version": "3.1",
+      "version": "3.1"
     }
   },
   "sets": {
@@ -3764,18 +3769,41 @@
   },
   "consistency": {
     "checked": 6,
-    "flags": []
+    "flags": [
+      {
+        "id": "gates_spreads",
+        "name": "Redemption gates widespread, but HY spreads benign",
+        "message": "Large-fund redemption gates are rated WIDESPREAD (2) but high-yield spreads are benign. Broad gating usually coincides with visible credit stress; confirm the gates are systemic, not a couple of isolated funds.",
+        "severity": "medium",
+        "indicators": [
+          {
+            "id": "redemption_gates",
+            "label": "Large-fund redemption gates (0 none / 1 isolated / 2 widespread)",
+            "story": "Private credit's opaque expansion",
+            "band": 2,
+            "value": 2
+          },
+          {
+            "id": "hy_oas",
+            "label": "US high-yield OAS (%, \u2248310bps)",
+            "story": "Private credit's opaque expansion",
+            "band": 0,
+            "value": 3.63
+          }
+        ]
+      }
+    ]
   },
   "overall_breakdown": {
     "overall": 7.7,
     "breadth_mean": 5.6,
-    "tail_mean": 6.96,
+    "tail_mean": 6.89,
     "tail_k": 7,
     "n_high_stories": 9,
     "soft_high": 6.75,
     "correlated_premium": 1.43
   },
-  "method_version": "3.0",
+  "method_version": "3.1",
   "plain": {
     "sets": {
       "1": {

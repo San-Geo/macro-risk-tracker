@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:36:37.794364+00:00",
+  "generated": "2026-12-09T12:47:52.123008+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -128,8 +128,18 @@
   "sensitivity": {
     "as_of_overall": 7.7,
     "max_story_swing": 2,
-    "max_overall_swing": 0.5,
+    "max_overall_swing": 0.4,
     "movers": [
+      {
+        "id": "oat_bund",
+        "label": "OAT-Bund 10y spread (%)",
+        "story": "France / eurozone fragility",
+        "set": 3,
+        "weight": 2.0,
+        "story_swing": 2,
+        "set_swing": 0.5,
+        "overall_swing": 0.0
+      },
       {
         "id": "license_flow",
         "label": "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen)",
@@ -138,7 +148,7 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.4,
-        "overall_swing": 0.5
+        "overall_swing": 0.4
       },
       {
         "id": "move",
@@ -158,7 +168,7 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.3,
-        "overall_swing": 0.0
+        "overall_swing": 0.1
       },
       {
         "id": "taiwan_tension",
@@ -169,36 +179,6 @@
         "story_swing": 1,
         "set_swing": 0.4,
         "overall_swing": 0.1
-      },
-      {
-        "id": "china_ppi",
-        "label": "China PPI YoY (%) - large swing either way is worse",
-        "story": "China's price spillover (deflation or cost-push)",
-        "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.4
-      },
-      {
-        "id": "trade_actions",
-        "label": "New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating)",
-        "story": "China's price spillover (deflation or cost-push)",
-        "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.4
-      },
-      {
-        "id": "hormuz_redsea_status",
-        "label": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
-        "story": "Sea lanes & undersea cables",
-        "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.4
       },
       {
         "id": "direct_lending_default",
@@ -221,30 +201,50 @@
         "overall_swing": 0.3
       },
       {
+        "id": "real10",
+        "label": "US 10y real yield (TIPS, %)",
+        "story": "Developing-world debt crisis",
+        "set": 3,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.3
+      },
+      {
+        "id": "new_imf_programs",
+        "label": "New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster)",
+        "story": "Developing-world debt crisis",
+        "set": 3,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.3
+      },
+      {
+        "id": "china_ppi",
+        "label": "China PPI YoY (%) - large swing either way is worse",
+        "story": "China's price spillover (deflation or cost-push)",
+        "set": 4,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.3
+      },
+      {
+        "id": "trade_actions",
+        "label": "New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating)",
+        "story": "China's price spillover (deflation or cost-push)",
+        "set": 4,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.3
+      },
+      {
         "id": "truce_status",
         "label": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
         "story": "Critical minerals as a weapon",
         "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.3
-      },
-      {
-        "id": "re_blacklist",
-        "label": "US domestic RE producer blacklist (0 none / 1 entity-specific ban / 2 sector-wide ban)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.3
-      },
-      {
-        "id": "ai_revenue_gap",
-        "label": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
-        "story": "AI build-out circular financing",
-        "set": 2,
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
