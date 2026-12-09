@@ -55,6 +55,21 @@ for p in sorted(glob.glob(os.path.join(ROOT, "data", "*.csv"))) + [
     except Exception as e:
         bad.append(f"{os.path.relpath(p, ROOT)}: {e}")
 
+# scoring settings (methodology 3.1): sensible ranges, so a typo cannot quietly re-score history
+sp = os.path.join(ROOT, "config", "scoring.yaml")
+if os.path.exists(sp):
+    try:
+        with open(sp) as f:
+            sc = yaml.safe_load(f) or {}
+        b = float(sc.get("buffer") or 0)
+        if not 0 <= b <= 0.4:
+            bad.append(f"config/scoring.yaml: buffer {b} is outside 0-0.4")
+        ct = sc.get("ceiling_target")
+        if ct not in (None, "") and not 6 <= float(ct) <= 9.5:
+            bad.append(f"config/scoring.yaml: ceiling_target {ct} is outside 6-9.5 (or null for off)")
+    except (TypeError, ValueError) as e:
+        bad.append(f"config/scoring.yaml: {e}")
+
 if bad:
     for b in bad:
         print(f"::error title=Malformed file::{b}")

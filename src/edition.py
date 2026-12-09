@@ -102,13 +102,57 @@ def band(level):
     return score.band_name(int(level))
 
 
+HIST = os.path.join(ROOT, "data", "history.csv")
+
+
+def rescored_levels():
+    """{date: {story: raw}} for the days data/history.csv holds under TODAY's scoring rules
+    (src/rescore.py keeps them current). Empty if none."""
+    out = {}
+    if not os.path.exists(HIST):
+        return out
+    with open(HIST, newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("method_version") == score.METHODOLOGY_VERSION and r.get("raw_level") not in (None, ""):
+                out.setdefault(r["date"], {})[r["story_id"]] = float(r["raw_level"])
+    return out
+
+
 def daily_records():
+    """Each published day from the archive, with its story scores replaced by the
+    current-method scores where history.csv has them - so 'then' and 'now' are always
+    measured with the same rules, even after a methodology change."""
     out = {}
     for p in sorted(glob.glob(os.path.join(archive.DAILY_DIR, "*.jsonl"))):
         for r in archive._read_jsonl(p):
             if r.get("date"):
                 out[r["date"]] = r
+    for d, raws in rescored_levels().items():
+        rec = dict(out.get(d) or {"date": d})
+        rec["levels"] = {sid: {"raw": raw, "level": score.round_half_up(raw)} for sid, raw in raws.items()}
+        rec["current_method"] = True
+        out[d] = rec
     return out
+
+
+def first_current_method_date(recs):
+    ds = [d for d, r in recs.items() if r.get("current_method")]
+    return min(ds) if ds else None
+
+
+def then_state(ed, recs):
+    """(levels, overall, record) for the edition's data date under today's rules.
+    Days before the first re-scorable day (2026-07-03) have no stored indicator values.
+    For them the published scores already match today's rules unless upside scaling is
+    on (the buffer needs no history on a first day), so the edition's own levels are
+    used; with upside scaling on, the edition is measured from the first re-scored day."""
+    first = first_current_method_date(recs)
+    if first and (ed["data_as_of"] >= first or score.load_params().get("ceiling_target")):
+        rec = record_on_or_before(recs, max(ed["data_as_of"], first))
+        return levels_of(rec), overall_of(rec), rec
+    rec = record_on_or_before(recs, ed["data_as_of"])
+    lv = {k: int(v) for k, v in (ed.get("tracker_levels") or levels_of(rec)).items()}
+    return lv, ed.get("tracker_overall") or overall_of(rec), rec
 
 
 def record_on_or_before(recs, date):
@@ -160,11 +204,9 @@ def drift(ed, today=None):
         return None
     today = today or max(recs)
     now_rec = record_on_or_before(recs, today)
-    then_rec = record_on_or_before(recs, ed["data_as_of"])
-    then = {k: int(v) for k, v in (ed.get("tracker_levels") or levels_of(then_rec)).items()}
+    then, ov_then, then_rec = then_state(ed, recs)
     now = levels_of(now_rec)
     common = set(then) & set(now)
-    ov_then = ed.get("tracker_overall") or overall_of(then_rec)
     ov_now = overall_of(now_rec)
     ib_then, ib_now = indicator_bands(ed["data_as_of"]), indicator_bands(now_rec["date"])
     moved = sorted(k for k in common if then[k] != now[k])
@@ -284,7 +326,7 @@ def latest_agent_evidence():
 
 def story_pack(s, ed, now_rec, then_rec, ib_then, ib_now, evidence, episodes, recs):
     sid = s["id"]
-    lv_then = int((ed.get("tracker_levels") or levels_of(then_rec)).get(sid, s["base_level"]))
+    lv_then = int(then_state(ed, recs)[0].get(sid, s["base_level"]))
     lv_now = levels_of(now_rec).get(sid, s["base_level"])
     path = []
     for d in sorted(recs):

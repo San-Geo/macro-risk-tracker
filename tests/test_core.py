@@ -401,5 +401,103 @@ class Dec2026Fixes(unittest.TestCase):
             self.assertEqual([m["status"] for m in ledger.load_ledger()["misses"]], ["confirmed", "confirmed"])
 
 
+class Method31(unittest.TestCase):
+    """Methodology 3.1: buffer on daily feeds, optional upside scaling, re-scored history."""
+    VIX = {"id": "vix", "direction": "higher_worse", "good": 20, "warn": 30, "source": "market:^VIX"}
+
+    def test_buffer_holds_near_threshold_and_passes_clear_moves(self):
+        b = lambda v, p: score.buffered_band(self.VIX, v, p, 0.15)
+        self.assertEqual(b(21.0, 0), 0)     # just over 20: held
+        self.assertEqual(b(21.6, 0), 1)     # clearly over: moves
+        self.assertEqual(b(19.0, 1), 1)     # just under 20: held
+        self.assertEqual(b(18.4, 1), 0)
+        self.assertEqual(b(50, 0), 2)       # big jumps go straight through
+        self.assertEqual(b(10, 2), 0)
+        self.assertEqual(b(25, None), 1)    # no history: plain band
+
+    def test_buffer_only_on_feeds(self):
+        agent_ind = dict(self.VIX, source="manual")
+        self.assertEqual(score.buffered_band(agent_ind, 21.0, 0, 0.15), 1)
+
+    def test_two_sided_buffer(self):
+        ind = {"direction": "two_sided", "good": 1, "warn": 2, "center": 0, "source": "fred:X"}
+        self.assertEqual(score.buffered_band(ind, -1.1, 0, 0.15), 0)
+        self.assertEqual(score.buffered_band(ind, -1.2, 0, 0.15), 1)
+        self.assertEqual(score.buffered_band(ind, 0.9, 1, 0.15), 1)
+
+    def test_upside_scale(self):
+        st = {"base_level": 5, "indicators": [{"weight": 1, "baseline_band": 0},
+                                              {"weight": 1, "baseline_band": 1}]}
+        self.assertEqual(score.upside_scale(st, None), 1.0)
+        self.assertAlmostEqual(score.upside_scale(st, 8.5), 3.5 / 1.5)
+        self.assertEqual(score.upside_scale(st, 6.0), 1.0)      # never scales down
+
+    def test_scale_applies_to_upward_moves_only(self):
+        st = {"id": "x", "name": "x", "set": 1, "base_level": 5, "indicators": [
+            dict(self.VIX, weight=1, baseline_band=1, cadence="daily", label="v")]}
+        p = {"buffer": 0.0, "ceiling_target": 8.5}
+        up = score.score_story(st, {"vix": 40}, params=p)
+        down = score.score_story(st, {"vix": 10}, params=p)
+        self.assertEqual(up["raw_level"], 8.5)
+        self.assertEqual(down["raw_level"], 4.5)
+
+    def _copy_history(self):
+        d = tempfile.mkdtemp()
+        import shutil
+        for f in ("history.csv", "indicator_history.csv"):
+            shutil.copy(os.path.join(ROOT, "data", f), d)
+        return d
+
+    def _config(self):
+        import yaml
+        with open(os.path.join(ROOT, "config", "stories.yaml")) as f:
+            return yaml.safe_load(f)
+
+    def test_rescore_without_buffer_reproduces_stored_scores(self):
+        import csv, rescore
+        d = self._copy_history()
+        hp = os.path.join(d, "history.csv")
+        with open(hp) as f:
+            before = {(r["date"], r["story_id"]): r["raw_level"] for r in csv.DictReader(f)}
+        rescore.rescore(self._config(), hp, os.path.join(d, "indicator_history.csv"),
+                        state_path=os.path.join(d, "s.json"), params={"buffer": 0.0, "ceiling_target": None})
+        with open(hp) as f:
+            after = {(r["date"], r["story_id"]): r["raw_level"] for r in csv.DictReader(f)}
+        self.assertEqual(set(before), set(after))
+        bad = [k for k in before if abs(float(before[k]) - float(after[k])) > 1e-6]
+        self.assertEqual(bad, [])
+
+    def test_rescore_is_idempotent_and_cuts_flip_flops(self):
+        import csv, rescore
+        d = self._copy_history()
+        hp, ip, sp = (os.path.join(d, x) for x in ("history.csv", "indicator_history.csv", "s.json"))
+        p = {"buffer": 0.15, "ceiling_target": None}
+        self.assertIsNotNone(rescore.rescore(self._config(), hp, ip, state_path=sp, params=p))
+        with open(hp) as f:
+            snap = f.read()
+        self.assertIsNone(rescore.rescore(self._config(), hp, ip, state_path=sp, params=p))
+        with open(hp) as f:
+            self.assertEqual(f.read(), snap)
+        with open(hp) as f:
+            lv = [r["level"] for r in csv.DictReader(f)
+                  if r["story_id"] == "s21_clearinghouses" and r["date"] >= "2026-07-03"]
+        changes = sum(1 for a, b in zip(lv, lv[1:]) if a != b)
+        self.assertLessEqual(changes, 10)     # 25 without the buffer
+
+    def test_prev_bands_are_the_replay_bands(self):
+        import csv, rescore
+        d = self._copy_history()
+        hp, ip = os.path.join(d, "history.csv"), os.path.join(d, "indicator_history.csv")
+        rescore.rescore(self._config(), hp, ip, state_path=os.path.join(d, "s.json"),
+                        params={"buffer": 0.15, "ceiling_target": None})
+        with open(ip) as f:
+            rows = list(csv.DictReader(f))
+        last = max(r["date"] for r in rows)
+        pb = rescore.prev_bands_from(ip, "2099-01-01")
+        for r in rows:
+            if r["date"] == last and r["value"] not in ("", None):
+                self.assertEqual(pb[r["indicator_id"]], int(r["band"]))
+
+
 if __name__ == "__main__":
     unittest.main()

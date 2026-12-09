@@ -167,13 +167,24 @@ def build_workbook(config, result, narrative, date, history_path, path):
                 band_f = f"=IF(ABS(D{r}-({c}))<=F{r},0,IF(ABS(D{r}-({c}))<=G{r},1,2))"
             else:
                 band_f = f"=IF(D{r}>=F{r},0,IF(D{r}>=G{r},1,2))"
-            ind.cell(r, 9, band_f).font = Font(name=ARIAL)
+            note = indic.get("note", "")
+            if d.get("buffer_held"):
+                # methodology 3.1: the buffer kept yesterday's band - the plain formula
+                # would show the band without it, so the held band is written as a value
+                ind.cell(r, 9, d["band"]).font = Font(name=ARIAL, italic=True)
+                note = (f"Band held at {d['band']} by the buffer (reading alone gives "
+                        f"{d.get('band_raw')}). " + note).strip()
+            else:
+                ind.cell(r, 9, band_f).font = Font(name=ARIAL)
             ind.cell(r, 10, indic["weight"]).font = Font(name=ARIAL)
-            ind.cell(r, 11, f"=J{r}*(I{r}-H{r})/2").font = Font(name=ARIAL)
+            k = sc.get("upside_scale") or 1
+            delta_f = (f"=J{r}*(I{r}-H{r})/2*IF(I{r}>H{r},{k},1)" if k > 1
+                       else f"=J{r}*(I{r}-H{r})/2")
+            ind.cell(r, 11, delta_f).font = Font(name=ARIAL)
             ind.cell(r, 12, indic["source"]).font = Font(name=ARIAL, size=9)
             ind.cell(r, 13, indic["cadence"]).font = Font(name=ARIAL)
             ind.cell(r, 14, "live" if not d["stale"] else "baseline").font = Font(name=ARIAL)
-            ind.cell(r, 15, indic.get("note", "")).font = Font(name=ARIAL, size=9)
+            ind.cell(r, 15, note).font = Font(name=ARIAL, size=9)
             for c in range(1, 16):
                 ind.cell(r, c).border = BORDER
             r += 1

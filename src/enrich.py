@@ -72,9 +72,14 @@ def attach_trends(result, history_path, today_date, window_days=7, spark_n=16):
         result["aggregates_trend"] = {
             "overall": {"prev": round(refagg[1], 1), "since": refagg[0],
                         "change": round(result["aggregates"]["overall"] - refagg[1], 1),
-                        # 2.0 and 3.0 share the same unrounded story scores, and past
-                        # overalls are recomputed above with today's aggregator - comparable.
-                        "crosses_methodology": ref_ver != cur_ver and {ref_ver, cur_ver} != {"2.0", "3.0"},
+                        # 2.0, 3.0 and 3.1 share the same unrounded story scores (3.1 rows are
+                        # re-scored; days before 2026-07-03 cannot be and simply carry no buffer -
+                        # a difference of at most a borderline band or two), and past overalls are
+                        # recomputed above with today's aggregator - comparable. Upside scaling
+                        # changes the scores themselves, so it is not.
+                        "crosses_methodology": ref_ver != cur_ver and not (
+                            {ref_ver, cur_ver} <= {"2.0", "3.0", "3.1"}
+                            and not score.load_params().get("ceiling_target")),
                         "ref_version": ref_ver, "version": cur_ver}}
     return result
 

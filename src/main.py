@@ -237,7 +237,24 @@ def main():
         except Exception as e:
             print(f"  (citation check skipped: {e})")
 
-    result = score.score_all(config, values)
+    # Methodology 3.1: re-score the stored history if the scoring rules changed (no-op
+    # otherwise), then score today with the buffer, which needs each feed's last band.
+    _ih_path = os.path.join(ROOT, "data", "indicator_history.csv")
+    try:
+        import rescore
+        _rs = rescore.rescore(config, os.path.join(ROOT, "data", "history.csv"), _ih_path)
+        if _rs:
+            print(f"::notice title=History re-scored::scoring rules now {_rs['signature']}; "
+                  f"{_rs['days']} stored days re-scored ({_rs['story_levels_changed']} story levels and "
+                  f"{_rs['indicator_bands_changed']} indicator bands changed). The archive is unchanged.")
+        prev_bands = rescore.prev_bands_from(_ih_path, args.date)
+    except Exception as e:
+        print(f"::warning title=Re-scoring skipped::{e}")
+        prev_bands = {}
+    result = score.score_all(config, values, prev_bands=prev_bands)
+    _held = [i["id"] for s_ in result["stories"] for i in s_["indicators"] if i.get("buffer_held")]
+    if _held:
+        print(f"  buffer held the previous band for: {', '.join(_held)}")
     result["date"] = args.date
     if pw_readings:
         result["measured"] = {"source": "IMF PortWatch", "url": "https://portwatch.imf.org",
@@ -468,6 +485,11 @@ def main():
     if os.path.exists(latest_path):
         with open(latest_path) as f:
             prev = json.load(f)
+        try:   # yesterday under today's scoring rules (a no-op unless the rules changed)
+            import rescore
+            prev = rescore.rescored_prev(prev, os.path.join(ROOT, "data", "history.csv"))
+        except Exception as e:
+            print(f"  (re-scored comparison skipped: {e})")
 
     note, changes = narrative.make_narrative(result, prev, use_ai=not args.no_ai)
     result["narrative"] = note

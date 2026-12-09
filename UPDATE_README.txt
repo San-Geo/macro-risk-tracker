@@ -1,26 +1,38 @@
-TRACKER FIXES - 2026-12-09
-==========================
-Upload the folders in this zip (src, config, tests, dashboard) at the repo root.
-No workflow changes. Includes the 22 Oct fixes, which were never uploaded.
+TRACKER UPDATE - SCORING METHOD 3.1 (2026-12-09)
+================================================
+Upload the folders in this zip (src, config, tests, dashboard) and METHODOLOGY.md at the
+repo root. No workflow changes. Nothing to do by hand afterwards.
 
-FROM 22 OCTOBER (still needed)
-1) Agent safeguard against old data releases now applies only to published statistics,
-   not event counts (it hid three new IMF programmes for a week in October).
-2) Long grader calls get 7 minutes and are not repeated 4x on a timeout.
-3) Daily note must say when a reading moved only because an old event aged out.
+WHAT CHANGES
+1) Buffer on daily market/data readings (config/scoring.yaml, buffer: 0.15).
+   A reading must clear its threshold by a small margin before its band changes, so a
+   value hovering at a line no longer flips the score day to day. Example: VIX must pass
+   21.5 (not 20) to move up, and fall below 18.5 to move back. Big jumps move at once.
+   AI-agent ratings are not buffered (they already have the reversal guard).
+   On Jul-Dec 2026: story level changes 67 -> 44; changes undone within a week 30 -> 9;
+   Clearinghouses 20 -> 3. 29 of 37 lasting moves still showed the same day, 8 came
+   1-7 days later (median 2), none was missed.
+   The page marks a held reading with a grey "buffer" tag; hover for the reason.
 
-NEW
-4) Run dates follow the New York trading day. GitHub now starts runs 5-13 hours late,
-   often after midnight UTC, so Monday 30 Nov was stored as 1 Dec and Monday 7 Dec was
-   overwritten by Tuesday's run.
-5) Auto-grader: (a) reads its answer even when the reply has narration with braces before
-   it - the cause of s15_ai_power-2026-06-30 failing 3 times; (b) when the independent
-   checker (ASI1) comes back empty-handed ("no evidence could be sourced"), a fresh second
-   read is used instead of parking the episode as a disagreement. Episodes parked for that
-   reason or failed are retried once automatically at Monday's run.
-6) Possible misses: one open question per story (11 -> 5); the same story is not
-   re-checked (and paid for) while your answer is pending; a decision on a story also
-   settles its earlier repeats. Monday runs print a "Waiting for you" notice.
-7) Edition writer: a story flagged by the second agent is sent back once to fix, source or
-   cut each problem; a draft older than 30 days is reported as stale in the status line.
-8) Tests: 41 (was 36).
+2) Upside scaling - built, but OFF (ceiling_target: null). See the note in
+   config/scoring.yaml for what each setting would have done. Turning it on is a one-line
+   change in that file; the history re-scores itself on the next run.
+
+3) History re-scores itself whenever the scoring rules change.
+   The FIRST run after upload re-scores 2026-07-03 onward in data/history.csv and
+   data/indicator_history.csv (about a second). Expect a notice in the run log:
+   "History re-scored ... 33 story levels and 89 indicator bands changed".
+   data/archive/ is NOT touched - it keeps every day exactly as published.
+   New file data/scoring_state.json records which rules the history is on.
+   The first run compares today with yesterday re-scored, so the rule change itself
+   does not trigger alerts. Today's board: no story changes level; Private credit's
+   unrounded score goes 8.0 -> 7.5 (still 8) because the high-yield spread (3.63) is
+   just past its line and is held.
+
+4) Excel file: a held band is written as a value (italic) with a note saying so;
+   if scaling is ever turned on, the delta formula includes it. Checked: the workbook's
+   own formulas give the same levels as the engine in both cases.
+
+5) Edition schedule check and trend lines measure "then" and "now" with the same rules.
+
+6) Tests: 49 (was 41). check_files also rejects an out-of-range scoring.yaml.

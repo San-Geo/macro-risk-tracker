@@ -1,6 +1,6 @@
 # Methodology
 
-**Version 1.5 — 2026.** This document explains exactly how the Global Macro Risk Tracker turns
+**Version 1.6 — 2026 (scoring method 3.1).** This document explains exactly how the Global Macro Risk Tracker turns
 data and current events into a 1–10 risk level for each story, what the numbers mean, and — just
 as importantly — what they do *not* mean. It is meant to be read by a skeptical professional.
 
@@ -22,8 +22,24 @@ Every level is produced by fixed arithmetic — no AI sets a number directly.
 1. **Indicator band.** Each indicator maps to a band: **0 = benign, 1 = watch, 2 = stress**, using
    a direction and two thresholds (`good`, `warn`). For a "higher-is-worse" indicator, value ≤ good
    → 0, ≤ warn → 1, else 2 (reversed for "lower-is-worse").
+   **Buffer (method 3.1).** Indicators read from daily market and data feeds (sources `market:`,
+   `fred:`, `fred_spread:`, `mof_jgb:`, `llama:`) change band only when the reading clears the
+   threshold by a margin of `buffer × |warn − good|` (buffer = 0.15 in `config/scoring.yaml`).
+   VIX (good 20, warn 30) must pass 21.5 to move from 0 to 1 and fall below 18.5 to move back;
+   a jump straight past both thresholds still moves at once. Agent ratings are not buffered (they
+   have their own reversal guard, section 4). Why: thresholds sit where markets often hover.
+   Re-scoring July–December 2026, the buffer cut story level changes from 67 to 44 and changes
+   reversed within a week from 30 to 9 (Clearinghouses: 20 to 3). Of 37 lasting moves, 29 still
+   registered the same day and 8 one to seven days later (median two); none was missed.
 2. **Delta.** Each indicator nudges its story by `delta = weight × (band − baseline_band) / 2`. An
    indicator sitting at its baseline contributes zero; weight sets how much a move matters.
+   *Optional upside scaling (off).* With `ceiling_target` set in `config/scoring.yaml`, a story
+   whose indicators could not lift it to that score at full stress has its upward deltas multiplied
+   by `(ceiling_target − base_level) / Σ weight × (2 − baseline_band)/2`; downward deltas are
+   unchanged. Seven stories cannot reach High today (France, copper, gold, pensions, water,
+   lithography, clearinghouses). Simulated on July–December 2026 at 8.5, scaling lets copper, water
+   and commercial property reach High, but also reads AI power as Severe for 77 days on slow
+   structural readings, so it stays off until the owner chooses.
 3. **Story score and level.** `score = clamp( base_level + Σ deltas , 1, 10 )`, kept unrounded.
    The displayed level is that score rounded **half up** (6.5 → 7). Before scoring method 3.0 the
    code used Python's round-half-to-even, which sent 6.5 to 6 but 7.5 to 8; because weights come in
@@ -36,6 +52,12 @@ Every level is produced by fixed arithmetic — no AI sets a number directly.
    1.5 and `H` counts stories at High smoothly (0 at a score of 6.0 or below, 1 at 7.0 or above,
    proportional between). One indicator step can no longer jump the overall by a fixed amount.
    Comparisons with earlier days use the same rule, so the rounding change never shows as a move.
+6. **One set of rules for the whole history.** When the scoring rules change (method version or
+   `config/scoring.yaml`), the next run re-scores every stored day from 2026-07-03 from the stored
+   indicator values, in date order (`src/rescore.py`). Trends, alerts, the ledger, the backtest
+   and the edition schedule then compare like with like, and the rule change itself is never
+   reported as a move. `data/archive/` is not touched: it keeps each day exactly as published.
+   Days before 2026-07-03 have no stored indicator values and keep their published scores.
 
 A key invariant, enforced by the CI self-test: each indicator's `baseline_band` must equal the band
 its `baseline_value` maps to. This guarantees the day-zero levels reproduce the published reports.
@@ -194,6 +216,10 @@ the first run of each month (`dashboard/briefs/archive/`). Nothing in the archiv
 past editions, snapshots and evidence remain comparable with today's.
 
 ## Changelog
+
+- **1.6** - Scoring method 3.1: a buffer on daily feed indicators so a reading hovering at a
+  threshold no longer flips the score day to day; optional upside scaling (off); stored history
+  re-scored automatically whenever the rules change, with the archive kept as published.
 
 - **1.5** - Editions on a data-driven schedule, written as drafts by an agent and published by the
   owner; 2026 Edition revision 1 (factual corrections); permanent archive of daily scores, notes and

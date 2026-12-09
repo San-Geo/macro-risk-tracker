@@ -1,0 +1,34 @@
+# =====================================================================
+# Scoring settings (methodology 3.1). Read by src/score.py. Changing either value
+# re-scores the stored history automatically on the next run (src/rescore.py), so
+# trend lines, alerts and the edition schedule always compare like with like.
+# The archive (data/archive/) keeps every day exactly as it was published.
+# =====================================================================
+
+# BUFFER on indicators read from daily market/data feeds (sources market:, fred:,
+# fred_spread:, mof_jgb:, llama:). A band changes only when the reading clears the
+# threshold by this fraction of the gap between the 'good' and 'warn' thresholds -
+# e.g. VIX good 20 / warn 30: 0.15 x 10 = 1.5 points, so the VIX must pass 21.5 to move up
+# and fall below 18.5 to move back. Agent ratings (0/1/2 judgments) are not buffered.
+# Why: thresholds sit where markets often hover. Re-scoring Jul-Dec 2026:
+#   buffer 0    : 67 story level changes, 30 reversed within a week
+#                 (Clearinghouses alone: 25 changes, 20 quick reversals - VIX and MOVE)
+#   buffer 0.15 : 44 changes, 9 quick reversals (Clearinghouses 7 and 3).
+#                 Of 37 lasting moves, 29 registered the same day and 8 one to seven
+#                 days later (median 2); none was missed.
+# 0 turns the buffer off.
+buffer: 0.15
+
+# UPSIDE SCALING (off). With a number here, every story whose indicators could not
+# lift it to this raw level at full stress has its upward moves scaled up so that they
+# can (downward moves unchanged). 8.5 = every story can reach Severe (8.5 rounds to 9);
+# 7.0 = every story can at least reach High.
+# Simulated on Jul-Dec 2026 history (with the buffer):
+#   off  : overall now 7.7 | France, copper, water, CRE never High
+#   7.0  : overall 7.8     | water High 20 days; others never
+#   7.5  : overall 7.9     | water 68 days, copper 10, France 1
+#   8.5  : overall 8.2     | copper 99, water 83, CRE 53, France 1 - but AI power reads
+#                            SEVERE for 77 days, water 20 and sea lanes 4, largely on
+#                            slow structural readings
+# Leave off until the owner chooses; France's gap is better fixed in its own indicators.
+ceiling_target: null
