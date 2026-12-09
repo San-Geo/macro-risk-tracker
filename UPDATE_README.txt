@@ -1,33 +1,26 @@
-EDITIONS + ARCHIVE + 2026 EDITION REVISION 1 - 2026-10-16
-==========================================================
-1. Upload the zip's folders (src, config, tests, dashboard, data) and METHODOLOGY.md at the
-   repo root. This also includes the living-brief fix from the previous bundle.
-2. Create ONE new workflow file: Add file > Create new file, name it
-   .github/workflows/edition.yml and paste the contents of edition.yml (sent separately).
-   daily.yml is unchanged.
-3. Optional: add a repository variable EDITION_MODEL to choose the model (default
-   claude-sonnet-4-6). It uses the same ANTHROPIC_API_KEY secret.
+TRACKER FIXES - 2026-12-09
+==========================
+Upload the folders in this zip (src, config, tests, dashboard) at the repo root.
+No workflow changes. Includes the 22 Oct fixes, which were never uploaded.
 
-WHAT YOU GET
-- 2026 Edition, revision 1: 13 factual corrections, 6 new cross-story connections, cleaned
-  sources, and a revision history at the back. Threat levels and story pages are unchanged,
-  so every "full write-up" link still lands on the right page. The first printing is kept
-  in dashboard/briefs/editions/2026/.
-- Archive (data/archive/): daily scores and notes since 28 Jun, plus every weekly agent
-  pass (facts, sources, reasoning) since 29 Jun, backfilled from git history. Monthly
-  frozen copies of the living brief: dashboard/briefs/archive/ (linked from the
-  dashboard as "Past editions & snapshots").
-- Editions on a data-driven schedule (config/editions.yaml, METHODOLOGY section 10):
-  checked daily for free; the "edition" workflow writes a DRAFT on the 2nd of each month
-  only when one is due. You publish it from Actions > edition > Run workflow >
-  action = publish, edition_id = (shown in the run summary). Nothing auto-publishes.
+FROM 22 OCTOBER (still needed)
+1) Agent safeguard against old data releases now applies only to published statistics,
+   not event counts (it hid three new IMF programmes for a week in October).
+2) Long grader calls get 7 minutes and are not repeated 4x on a timeout.
+3) Daily note must say when a reading moved only because an old event aged out.
 
-A NEW EDITION IS ALREADY DUE (quarterly: 4 stories changed band since June and the overall
-rose 1.1). Suggested timing: after Monday's agent run (19 Oct), so France's spread reading
-is current. Then: Actions > edition > Run workflow > action = write. Expect roughly
-$3-6 of API use (hard cap $12). Or just let the 2 Nov scheduled run do it.
-
-CHECK AFTER THE NEXT DAILY RUN
-- The log of "Run tracker" shows "archive: {...}" and "next edition: due now ...".
-- The dashboard's Brief line shows "2026 Edition (21 stories · rev. 1)" and a
-  "Past editions & snapshots" link.
+NEW
+4) Run dates follow the New York trading day. GitHub now starts runs 5-13 hours late,
+   often after midnight UTC, so Monday 30 Nov was stored as 1 Dec and Monday 7 Dec was
+   overwritten by Tuesday's run.
+5) Auto-grader: (a) reads its answer even when the reply has narration with braces before
+   it - the cause of s15_ai_power-2026-06-30 failing 3 times; (b) when the independent
+   checker (ASI1) comes back empty-handed ("no evidence could be sourced"), a fresh second
+   read is used instead of parking the episode as a disagreement. Episodes parked for that
+   reason or failed are retried once automatically at Monday's run.
+6) Possible misses: one open question per story (11 -> 5); the same story is not
+   re-checked (and paid for) while your answer is pending; a decision on a story also
+   settles its earlier repeats. Monday runs print a "Waiting for you" notice.
+7) Edition writer: a story flagged by the second agent is sent back once to fix, source or
+   cut each problem; a draft older than 30 days is reported as stale in the status line.
+8) Tests: 41 (was 36).

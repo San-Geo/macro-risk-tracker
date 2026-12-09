@@ -197,6 +197,11 @@ def apply_owner_grades(csv_path):
                 elif m.get("status") != g or (row.get("note") or "").strip() != (m.get("owner_note") or ""):
                     m["status"], m["owner_note"] = g, (row.get("note") or "").strip()
                     changed = True
+                # a decision on a story's open question also settles the repeats merged into it
+                for x in led.get("misses", []):
+                    if x.get("merged_into") == eid and x.get("status") != g:
+                        x["status"], x["owner_note"] = g, f"decided with {eid}"
+                        changed = True
                 continue
             note = (row.get("note") or "").strip() or None
             timing = (row.get("timing") or "").strip().lower() or None

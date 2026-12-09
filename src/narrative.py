@@ -141,8 +141,15 @@ def diff_changes(today, yesterday):
     a June blacklist blamed for an October move.)"""
     prev_stories = {s["id"]: s for s in (yesterday or {}).get("stories", [])}
     # the agent's own load-bearing fact, so the brief can say WHAT happened
-    facts = {it["id"]: (it.get("fact") or "")[:260]
-             for it in ((today.get("agent_review") or {}).get("items") or [])}
+    # The agent's change_reason travels with its fact: a reading can move because the world
+    # changed, or because an old event aged out of a rubric's time window (live case
+    # 2026-10-19: France's rating indicator fell when last year's downgrades passed 12 months
+    # old, and the note called it "stabilization").
+    facts = {}
+    for it in ((today.get("agent_review") or {}).get("items") or []):
+        f = (it.get("fact") or "")[:260]
+        cr = (it.get("change_reason") or "").strip()
+        facts[it["id"]] = (f + (f" [why it changed: {cr[:200]}]" if cr else "")).strip()
     changes = []
     for s in today["stories"]:
         ps = prev_stories.get(s["id"])
@@ -217,7 +224,10 @@ def claude_narrative(today, changes, api_key):
         "set of indicators that changed band since the previous run, with old and new values. "
         "Explain each move using ONLY its drivers (and each driver's 'evidence' text, when present). Do not cite any other indicator, event or "
         "number as a cause, and do not add background events that are not in the drivers. If a "
-        "story has no drivers, say the move came from a scoring-rule change.\n\n"
+        "story has no drivers, say the move came from a scoring-rule change. If a driver moved "
+        "because an earlier event fell outside the indicator's time window or because of a "
+        "correction (see 'why it changed'), say exactly that - never describe it as an "
+        "improvement or stabilization in conditions.\n\n"
         "BAND WORDS ARE FIXED BY THE ENGINE. When you describe the overall score, use EXACTLY "
         "the word given in 'overall_band' - never substitute your own judgement (e.g. if "
         "overall_band is 'High', do not call the score 'elevated'). For each story, use that "

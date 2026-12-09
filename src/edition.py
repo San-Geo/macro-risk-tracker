@@ -55,6 +55,8 @@ IND_HIST = os.path.join(ROOT, "data", "indicator_history.csv")
 LEDGER = os.path.join(ROOT, "data", "resolution_ledger.json")
 API_URL = "https://api.anthropic.com/v1/messages"
 
+STALE_DRAFT_DAYS = 30
+
 SECTION_HEADS = ["### What is happening", "### Why it is under-covered", "### The debate",
                  "### Historical parallel", "### What to watch", "### Sources"]
 
@@ -228,7 +230,13 @@ def check(today=None, write=True):
         due, cadence, why = decide(d, cfg)
         drafts = [e for e in reg["editions"] if e.get("status") == "draft"]
         if drafts:
-            summary = f"draft {drafts[-1]['id']} is waiting for review"
+            dr = drafts[-1]
+            age = (datetime.date.fromisoformat((today or datetime.date.today().isoformat())[:10])
+                   - datetime.date.fromisoformat((dr.get("created") or dr["data_as_of"])[:10])).days
+            summary = f"draft {dr['id']} has been waiting for review for {age} days"
+            if age > STALE_DRAFT_DAYS:
+                summary += (f" - its data (to {dr['data_as_of']}) is now stale; publish it as it stands, "
+                            f"or discard it and write a fresh one (action = discard, then write-now)")
         elif due:
             summary = f"due now ({cadence}: {'; '.join(why)})"
         else:
@@ -378,6 +386,9 @@ def call_second(prompt, key, budget, fake=False):
 
 
 def fake_reply(prompt):
+    if "PROBLEMS TO FIX" in prompt:
+        m = re.search(r"STORY START\n(.*?)\nSTORY END", prompt, re.S)
+        return (m.group(1) if m else "").replace("**Why this level:**", "**Why this level:** (corrected)", 1)
     if "RETURN JSON EDITS" in prompt:
         return json.dumps({"since": "Placeholder: nothing material changed in the tracker data.",
                            "why_level": "", "edits": []})
@@ -479,6 +490,26 @@ DATA PACK: {json.dumps(pack, ensure_ascii=False)}
 PREVIOUS TEXT START
 {prev_md}
 PREVIOUS TEXT END"""
+
+
+def revise_prompt(pack, md, issues, asof, searches):
+    return f"""An independent fact-checker found problems in this story of the Global Macro
+Intelligence Brief (educational; data to {asof}). Fix every point: correct it from the DATA PACK,
+find and cite a source (up to {searches} web searches), or remove the claim. Change nothing else;
+keep the structure, headings, tags and tone exactly.
+
+{RULES.format(asof=asof)}
+
+PROBLEMS TO FIX:
+{chr(10).join('- ' + x for x in issues)}
+
+DATA PACK: {json.dumps(pack, ensure_ascii=False)}
+
+STORY START
+{md}
+STORY END
+
+Return ONLY the corrected Markdown story."""
 
 
 def crosscheck_prompt(pack, md):
@@ -669,18 +700,38 @@ def write(force=False, fake=False, today=None):
             if failed:
                 issues.append(f"{failed} suggested edit(s) did not match the text and were skipped")
             note = f"{applied} edit(s) applied"
-        issues += guard(md)
+        g_before = guard(md)
+        issues += g_before
         cc = call_second(crosscheck_prompt(pack, md), key, budget, fake) if budget.ok() else ""
         try:
             cj = json.loads(cc[cc.find("{"): cc.rfind("}") + 1]) if cc else {}
         except Exception:
             cj = {"ok": None, "issues": ["cross-check reply unreadable"]}
-        issues += [f"cross-check: {x}" for x in (cj.get("issues") or [])]
+        cc_issues = [str(x) for x in (cj.get("issues") or [])]
+        revised = False
+        # One correction round: the November 2026 draft left 23 flagged problems in place
+        # (unsourced legacy claims, a 'record losses' line contradicting the data) for the
+        # owner to fix by hand. Now the writer gets the list once and must fix, source or
+        # cut each point; the result is re-guarded and kept only if it is clean.
+        fixable = [x for x in cc_issues if "unavailable" not in x and "unreadable" not in x]
+        if fixable and budget.ok() and w.get("revise_flagged", True):
+            fixed, _ = call_claude(revise_prompt(pack, md, fixable, asof, w["revise_searches"]),
+                                   key, model, w["max_tokens_rewrite"], w["revise_searches"], budget, fake)
+            fixed = fixed.strip()
+            fixed = fixed[fixed.find("**WHO THIS HITS:**"):] if "**WHO THIS HITS:**" in fixed else fixed
+            if fixed and not guard(fixed):
+                md, revised = fixed, True
+                issues = [x for x in issues if x not in g_before]    # the new text passes the guards
+                cc_issues = [f"(sent back and corrected - not re-checked) {x}" for x in cc_issues]
+            else:
+                issues.append("correction round output failed the checks; original text kept")
+        issues += [f"cross-check: {x}" for x in cc_issues]
         m = re.search(r"\*\*Since the last edition:\*\*\s*(.*?)\n", md)
         sinces[sid] = m.group(1).strip() if m else ""
         with open(os.path.join(out_dir, "sections", sid + ".md"), "w") as f:
             f.write(md.strip() + "\n")
-        review[sid] = {"mode": pack["mode"], "note": note, "issues": issues,
+        review[sid] = {"mode": pack["mode"], "note": note, "issues": issues, "revised": revised,
+                       "crosscheck": {"ok": cj.get("ok"), "n_issues": len(cj.get("issues") or [])},
                        "level": [pack["level_then"], pack["level_now"]]}
         print(f"  {numbers[sid]:>2}. {sid:22s} {pack['mode']:8s} {pack['level_then']}->{pack['level_now']} "
               f"issues={len(issues)}  spend≈${budget.usd:.2f}")
@@ -719,7 +770,8 @@ def write(force=False, fake=False, today=None):
              "cost_usd": round(budget.usd, 2), "api_calls": budget.calls,
              "rewritten": sum(1 for v in review.values() if v["mode"] == "rewrite"),
              "refreshed": sum(1 for v in review.values() if v["mode"] == "refresh"),
-             "flags": sum(len(v["issues"]) for v in review.values())}
+             "flags": sum(1 for v in review.values() for x in v["issues"] if "(sent back and corrected" not in x),
+             "corrected": sum(1 for v in review.values() if v.get("revised"))}
     save_json(os.path.join(out_dir, "review.json"), {"edition": eid, "stories": review})
     reg["editions"] = [e for e in reg["editions"] if e["id"] != eid] + [entry]
     save_json(REGISTRY, reg)

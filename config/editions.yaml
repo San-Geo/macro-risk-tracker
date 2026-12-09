@@ -46,6 +46,10 @@ writer:
   max_tokens_rewrite: 6000
   max_tokens_refresh: 2500
   max_tokens_synthesis: 6000
+  # Correction round: a story the second agent flags is sent back once with the list of
+  # problems (fix, source or cut each). Adds ~$0.10 per flagged story.
+  revise_flagged: true
+  revise_searches: 2
   # Hard stop: the run aborts (keeping what it has) if the estimated spend passes this.
   max_usd: 12
   # Price assumptions used for the estimate (USD per million tokens; per 1,000 searches).

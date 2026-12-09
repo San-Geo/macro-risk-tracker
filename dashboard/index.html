@@ -789,14 +789,14 @@ function ledgerPanel(){
           <b>${e.story}</b> <span class="asof">High ${e.opened} \u2192 ${e.last_seen} (${days(e.opened,e.last_seen)} days, peak ${e.peak_level}/10) \u00B7 closed ${e.closed}</span>${brief}<div style="margin-top:4px">${gradeBlock(e)}</div></div>`;}).join('');
     }
   }
-  const misses=(led&&led.misses)||[];
+  const misses=((led&&led.misses)||[]).filter(m=>m.status!=='merged');
   if(misses.length){
     const ms={needs_owner:['#8a8f98','possible miss \u2014 owner reviewing'],confirmed:['#C0392B','confirmed miss'],rejected:['#2E7D32','not a miss']};
     body+=`<div class="asof" style="margin:12px 0 4px"><b>Misses</b> \u2014 stories <i>below</i> High whose risk materialized anyway (checked monthly against the same rubric; the owner confirms each one):</div>`;
     body+=misses.slice().reverse().map(m=>{const st=ms[m.status]||ms.needs_owner;
       const ev=(m.tests||[]).map(t=>{const u=safeUrl(t.source);return u?`<a href="${u}" target="_blank" rel="noopener" class="htip" data-tip="${escT(t.evidence)}">${escT(t.id)}</a>`:escT(t.id);}).join(' ');
       return `<div style="border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin-bottom:8px">
-        <b>${escT(m.story)}</b> <span class="asof">at ${m.level}/10 \u00B7 window ${escT((m.window||[]).join(' \u2192 '))}</span>
+        <b>${escT(m.story)}</b> <span class="asof">at ${m.level}/10 \u00B7 window ${escT((m.window||[]).join(' \u2192 '))}${(m.also_flagged||[]).length?` \u00B7 also flagged ${escT(m.also_flagged.join(', '))}`:''}</span>
         <div style="margin-top:4px"><span class="pill" style="background:${st[0]}">${st[1]}</span> <span class="asof">${escT(m.note||'')}${ev?' \u00B7 tests met: '+ev:''}${m.owner_note?' \u00B7 owner: '+escT(m.owner_note):''}</span>
         ${m.status==='needs_owner'?` <code class="epid" style="font-size:11px;user-select:all">${escT(m.id)}</code>`:''}</div></div>`;}).join('');
   }

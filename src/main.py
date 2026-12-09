@@ -98,6 +98,23 @@ def load_manual():
     return vals
 
 
+def trading_date(now_utc=None):
+    """The market day a run belongs to: the date in New York, rolled back to Friday on a
+    weekend. GitHub now starts the 11:37 UTC run 5-13 hours late, often after midnight
+    UTC, so the UTC date mislabelled runs: Monday 2026-12-07's run finished 00:50 UTC on
+    the 8th, was stored as the 8th, and was then overwritten by Tuesday's run (Monday
+    2026-11-30 likewise became 12-01). New York time keeps a late run on its own day."""
+    now_utc = now_utc or datetime.datetime.now(datetime.timezone.utc)
+    try:
+        from zoneinfo import ZoneInfo
+        d = now_utc.astimezone(ZoneInfo("America/New_York")).date()
+    except Exception:   # no tz database: fixed UTC-5 is right within an hour all year
+        d = (now_utc - datetime.timedelta(hours=5)).date()
+    while d.weekday() >= 5:
+        d -= datetime.timedelta(days=1)
+    return d.isoformat()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="skip network fetch")
@@ -108,7 +125,7 @@ def main():
     ap.add_argument("--scout", action="store_true",
                     help="run the overnight-event scout (proposes new indicators/stories)")
     ap.add_argument("--test-alert", action="store_true", help="send a test alert and exit")
-    ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--date", default=os.environ.get("TRACKER_DATE") or trading_date())
     args = ap.parse_args()
 
     if args.test_alert:
@@ -462,6 +479,15 @@ def main():
         # Owner grades (grades.csv) always win; bad rows warn but never break the run.
         for m in ledger.apply_owner_grades(os.path.join(ROOT, "grades.csv")):
             print(f"::warning title=grades.csv::{m}")
+        try:   # one open miss question per story (free, deterministic)
+            import grader
+            _led = ledger.load_ledger()
+            _before = sum(1 for m_ in _led.get("misses", []) if m_.get("status") == "needs_owner")
+            grader.merge_pending_misses(_led.get("misses", []))
+            if sum(1 for m_ in _led.get("misses", []) if m_.get("status") == "needs_owner") != _before:
+                ledger.save_ledger(_led)
+        except Exception as e:
+            print(f"  (miss merge skipped: {e})")
         try:
             with open(os.path.join(ROOT, "config", "grading.yaml")) as f:
                 _gr = yaml.safe_load(f)
@@ -501,6 +527,14 @@ def main():
         n_open = sum(1 for e in led["episodes"] if e.get("status") == "open")
         n_ungraded = sum(1 for e in led["episodes"] if e.get("status") == "closed" and not e.get("grade"))
         print(f"  resolution ledger: {n_open} episode(s) open, {n_ungraded} awaiting grade")
+        # Owner to-do, once a week (Mondays): things only the owner can settle.
+        if datetime.date.fromisoformat(args.date).weekday() == 0:
+            _own = [e["id"] for e in led["episodes"] if (e.get("auto_grade") or {}).get("status") == "needs_owner"
+                    and not e.get("grade")]
+            _miss = [m_["id"] for m_ in led.get("misses", []) if m_.get("status") == "needs_owner"]
+            if _own or _miss:
+                print(f"::notice title=Waiting for you::{len(_own)} episode grade(s) and {len(_miss)} possible "
+                      f"miss(es) - add rows to grades.csv (IDs are on the dashboard's Track record).")
         result["data_health"]["ledger_ok"] = True
     except Exception as e:
         # LOUD on purpose: shows as a red annotation on the run summary and as a

@@ -37,6 +37,10 @@ RUBRIC_PATH = os.path.join(ROOT, "config", "grading.yaml")
 GRADER_MODEL = os.environ.get("GRADER_MODEL") or agent.AGENT_MODEL
 MAX_PER_RUN = int(os.environ.get("GRADER_MAX_PER_RUN", "4") or 4)
 MAX_ATTEMPTS = 3
+# Bumped when grading logic changes in a way that should give parked or failed episodes
+# another try (v2, 2026-12: robust reply parsing; an empty-handed second read no longer
+# counts as disagreement - it is re-checked with a fresh read instead).
+GRADER_VERSION = 2
 CONF_RANK = {"low": 0, "medium": 1, "high": 2}
 
 
@@ -65,9 +69,10 @@ def is_due(ep, rubric, today):
     if ep.get("status") != "closed" or ep.get("grade"):
         return False
     ag = ep.get("auto_grade") or {}
-    if ag.get("status") == "needs_owner":
+    older = int(ag.get("grader_version", 1)) < GRADER_VERSION
+    if ag.get("status") == "needs_owner" and not (older and _empty_check(ag.get("check"))):
         return False
-    if ag.get("status") == "error" and ag.get("attempts", 0) >= MAX_ATTEMPTS:
+    if ag.get("status") == "error" and ag.get("attempts", 0) >= MAX_ATTEMPTS and not older:
         return False
     return today >= window_end(ep, rubric)
 
@@ -110,17 +115,59 @@ def build_prompt(ep, rubric, story_cfg, today):
     )
 
 
+def _json_objects(text):
+    """Every balanced {...} block in text (string-aware), last first. A web-search reply
+    often narrates before the answer ('Let me check {x}...'), so the old 'first { to last }'
+    grab could swallow prose and fail - the reason s15_ai_power-2026-06-30 failed 3 times."""
+    out, depth, start, in_str, esc = [], 0, None, False, False
+    for i, ch in enumerate(text):
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+            continue
+        if ch == '"' and depth:
+            in_str = True
+        elif ch == "{":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == "}" and depth:
+            depth -= 1
+            if depth == 0 and start is not None:
+                out.append(text[start:i + 1])
+    return list(reversed(out))
+
+
 def _parse(text):
     text = (text or "").strip()
     text = re.sub(r"^```(json)?|```$", "", text, flags=re.MULTILINE).strip()
+    text = text.replace("\u201c", '"').replace("\u201d", '"')
     m = re.search(r"\{.*\}", text, flags=re.DOTALL)
-    block = m.group(0) if m else text
-    for cand in (block, re.sub(r",\s*([}\]])", r"\1", block)):
-        try:
-            return json.loads(cand)
-        except Exception:
-            continue
-    raise ValueError("grader reply was not valid JSON")
+    cands = _json_objects(text) + ([m.group(0)] if m else []) + [text]
+    for block in cands:
+        for cand in (block, re.sub(r",\s*([}\]])", r"\1", block)):
+            try:
+                obj = json.loads(cand)
+            except Exception:
+                continue
+            if isinstance(obj, dict) and "tests" in obj:
+                return obj
+    stop = getattr(agent, "LAST_STOP_REASON", None)
+    hint = " (reply was cut off at max_tokens)" if stop == "max_tokens" else ""
+    raise ValueError(f"grader reply was not valid JSON{hint}: {text[:160]!r}")
+
+
+def _empty_check(check):
+    """A second read that met no test at all and is low confidence found nothing - it
+    could not research the window. That is 'unverified', not a contrary verdict."""
+    if not isinstance(check, dict):
+        return False
+    return (check.get("grade") == "faded" and check.get("confidence") == "low"
+            and not any(t.get("met") for t in check.get("tests") or []))
 
 
 def evaluate(raw, ep, rubric):
@@ -180,7 +227,9 @@ def _read(ep, rubric, today, provider, key, model):
     if provider == "asi1":
         text = agent._call_asi1(prompt, model or "asi1", key, max_tokens=3000)
     else:
-        text = agent._call_anthropic(prompt, model or GRADER_MODEL, key, max_uses=8, max_tokens=4000)
+        # 6000: narration between 8 searches counts as output; only tokens used are billed
+        text = agent._call_anthropic(prompt, model or GRADER_MODEL, key, max_uses=8, max_tokens=6000,
+                                     timeout=420, timeout_retries=1)  # 8 searches can exceed 2 min
     out = evaluate(_parse(text), ep, rubric)
     out["by"] = (model or GRADER_MODEL) if provider == "anthropic" else (model or "asi1")
     out["provider"] = provider
@@ -200,10 +249,19 @@ def grade_episode(ep, rubric, api_key, today):
     xprovider, xkey, xmodel = agent.resolve_crosscheck(api_key)
     primary = _read(ep, rubric, today, "anthropic", api_key, GRADER_MODEL)
     check = _read(ep, rubric, today, xprovider, xkey, xmodel)
+    fallback = False
+    if xprovider != "anthropic" and _empty_check(check) and not _empty_check(primary):
+        # The independent checker came back empty-handed (live: ASI1 on both disputed
+        # episodes in Oct-Nov 2026 said no evidence could be sourced, while the primary cited
+        # Federal Register, FAO and IFDC pages). Re-check with a fresh, separate read.
+        check = _read(ep, rubric, today, "anthropic", api_key, GRADER_MODEL)
+        check["note_fallback"] = "independent checker found no evidence; re-checked by a fresh read"
+        fallback = True
     ok, why = decide(primary, check)
     record = {"status": "applied" if ok else "needs_owner", "reason": why,
               "rubric_version": str(rubric.get("version", "")),
-              "independent": xprovider != "anthropic",
+              "grader_version": GRADER_VERSION, "check_fallback": fallback,
+              "independent": xprovider != "anthropic" and not fallback,
               "graded_on": today.isoformat(), "primary": primary, "check": check}
     if ok:
         ep["grade"] = primary["grade"]
@@ -236,8 +294,10 @@ def run(api_key, date_str):
                   f"({r['check']['confidence']}) by {r['check']['by']}")
         except Exception as e:
             prev = ep.get("auto_grade") or {}
+            same = int(prev.get("grader_version", 1)) == GRADER_VERSION
             ep["auto_grade"] = {"status": "error", "error": str(e)[:240],
-                                "attempts": prev.get("attempts", 0) + 1,
+                                "attempts": (prev.get("attempts", 0) if same else 0) + 1,
+                                "grader_version": GRADER_VERSION,
                                 "graded_on": today.isoformat()}
             summary["error"] += 1
             print(f"  grading {ep['id']}: error ({e})")
@@ -281,6 +341,28 @@ def _miss_prompt(story_id, story_name, level, rubric, start, end, today):
     )
 
 
+REASK_AFTER_DAYS = 62
+
+
+def merge_pending_misses(misses):
+    """One open question per story: older unanswered misses for the same story are merged
+    into the newest (status 'merged', kept for the record, hidden on the dashboard)."""
+    newest = {}
+    for m in misses:
+        if m.get("status") == "needs_owner":
+            cur = newest.get(m["story_id"])
+            if cur is None or m.get("found", "") > cur.get("found", ""):
+                newest[m["story_id"]] = m
+    for m in misses:
+        keep = newest.get(m.get("story_id"))
+        if m.get("status") == "needs_owner" and keep is not None and m is not keep:
+            m["status"], m["merged_into"] = "merged", keep["id"]
+            keep.setdefault("also_flagged", [])
+            if m.get("found") and m["found"] not in keep["also_flagged"]:
+                keep["also_flagged"].append(m["found"])
+                keep["also_flagged"].sort()
+
+
 def run_miss_check(api_key, date_str, stories, force=False):
     """stories: [{'id','name','level'}] from today's board. Never raises."""
     if os.environ.get("GRADER_MISS_CHECK", "1") in ("0", "false", "no"):
@@ -295,16 +377,28 @@ def run_miss_check(api_key, date_str, stories, force=False):
             return {"skipped": "already checked this month"}
         start = (today - datetime.timedelta(days=MISS_WINDOW_DAYS)).isoformat()
         misses = led.setdefault("misses", [])
+        merge_pending_misses(misses)
         known = {m["id"] for m in misses}
-        summary = {"checked": 0, "possible_misses": 0, "errors": 0}
+        open_q = {m["story_id"]: m for m in misses if m.get("status") == "needs_owner"}
+        summary = {"checked": 0, "possible_misses": 0, "errors": 0, "skipped_open": 0}
         for s in stories:
             if s["level"] >= ledger.OPEN_LEVEL or s["id"] not in rubric["stories"]:
+                continue
+            q = open_q.get(s["id"])
+            if q and (today - datetime.date.fromisoformat(q.get("found", date_str))).days <= REASK_AFTER_DAYS:
+                # the owner has not answered last time's question for this story yet: asking
+                # again costs API credits and only adds a duplicate (11 piled up by Dec 2026)
+                q.setdefault("still_below_high_on", [])
+                if date_str not in q["still_below_high_on"]:
+                    q["still_below_high_on"].append(date_str)
+                summary["skipped_open"] += 1
                 continue
             summary["checked"] += 1
             try:
                 text = agent._call_anthropic(_miss_prompt(s["id"], s["name"], s["level"], rubric, start,
                                                           date_str, date_str),
-                                             GRADER_MODEL, api_key, max_uses=5, max_tokens=3000)
+                                             GRADER_MODEL, api_key, max_uses=5, max_tokens=3000,
+                                             timeout=300, timeout_retries=1)
                 raw = _parse(text)
                 fake_ep = {"story_id": s["id"], "opened": start, "closed": date_str}
                 ev = evaluate(raw, fake_ep, {**rubric, "window_days_after_close": 0,

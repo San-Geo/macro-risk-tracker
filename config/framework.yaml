@@ -234,6 +234,7 @@ indicators:
     - https://www.coxautoinc.com/market-insights/
   bnpl_delinq:
     type: band
+    vintage_guard: true   # rated from a dated release: an older release must not overwrite a newer one
     query: buy now pay later BNPL delinquency trend 2026 Affirm Klarna
     rubric: 'Use a reported BNPL delinquency series (Affirm 30+ DPD, LendingTree survey, Fed brief). 0
       = STABLE: delinquency flat or down YoY. 1 = RISING: late-payment/delinquency up YoY but provider
@@ -352,6 +353,7 @@ indicators:
     - https://www.reuters.com/markets/commodities
   copper_deficit_timing:
     type: band
+    vintage_guard: true   # rated from a dated release: an older release must not overwrite a newer one
     query: copper market balance surplus deficit ICSG forecast 2026
     rubric: 'Use the latest ICSG (or MS/JPM/ING consensus) refined-copper balance forecast for the current
       year. 0 = SURPLUS: official forecast a surplus. 1 = BALANCED: forecast within +/-100kt of balance.

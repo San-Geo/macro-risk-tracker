@@ -266,8 +266,12 @@ def _build_prompt(spec, date, domain, kind, prior=None):
     )
 
 
-def _post_json(req, timeout=120):
+def _post_json(req, timeout=120, timeout_retries=3):
+    """POST with retries. A timed-out request may still have been processed (and billed)
+    server-side, so long research calls pass timeout_retries=1 rather than repeating
+    the same expensive work four times."""
     last = None
+    n_timeouts = 0
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -288,6 +292,10 @@ def _post_json(req, timeout=120):
             raise RuntimeError(f"HTTP {e.code}: {detail[:240] or e.reason}") from None
         except (urllib.error.URLError, TimeoutError) as e:
             last = e
+            if isinstance(e, TimeoutError) or "timed out" in str(e):
+                n_timeouts += 1
+                if n_timeouts > timeout_retries:
+                    raise
             if attempt < 3:
                 time.sleep(2 ** attempt + 1)
                 continue
@@ -297,7 +305,10 @@ def _post_json(req, timeout=120):
     raise RuntimeError("no response from API")
 
 
-def _call_anthropic(prompt, model, api_key, max_uses=4, max_tokens=None):
+LAST_STOP_REASON = None   # read by grader.py to explain an unreadable reply
+
+
+def _call_anthropic(prompt, model, api_key, max_uses=4, max_tokens=None, timeout=120, timeout_retries=3):
     body = json.dumps({
         "model": model or AGENT_MODEL,
         "max_tokens": max_tokens or int(os.environ.get("AGENT_MAX_TOKENS", "3000") or 3000),
@@ -308,7 +319,9 @@ def _call_anthropic(prompt, model, api_key, max_uses=4, max_tokens=None):
         API_URL, data=body,
         headers={"content-type": "application/json", "x-api-key": api_key,
                  "anthropic-version": "2023-06-01"})
-    data = _post_json(req)
+    data = _post_json(req, timeout=timeout, timeout_retries=timeout_retries)
+    global LAST_STOP_REASON
+    LAST_STOP_REASON = data.get("stop_reason")
     if data.get("stop_reason") == "max_tokens":
         # billed only for tokens actually produced, so headroom costs nothing unless used
         print("  (agent reply hit max_tokens - truncated; field salvage will recover what it can)")
@@ -548,7 +561,16 @@ def run_agent(framework, api_key, date, overrides=None, only_ids=None, pause=0.5
         # applied read and the value differs, the board must not move on stale vintage
         # (live bug: subprime auto moved 6.11 [Mar data] -> 6.80 [Feb data]). Keep the
         # newer-vintage prior and flag for a human glance.
-        if (prior and prior.get("value") is not None and a.get("value") is not None
+        # Applies to published STATISTICS (type "value": a release has a vintage). It does
+        # NOT apply to band ratings that count events in a trailing window: their as_of is
+        # the date of the latest event found, so a better-researched read can legitimately
+        # carry an earlier date (live case 2026-10-19: three new IMF programmes - Rwanda,
+        # Mauritania, Bolivia - were rejected because the newest was dated 2 Oct while the
+        # prior "none found" read was dated 12 Oct). Band ratings keep the stale-upgrade
+        # guard below. A band indicator can opt in with `vintage_guard: true`.
+        vintage_applies = (str(framework[ind_id].get("type", "band")) == "value"
+                           or bool(framework[ind_id].get("vintage_guard")))
+        if (vintage_applies and prior and prior.get("value") is not None and a.get("value") is not None
                 and a.get("value") != prior.get("value")):
             new_k, old_k = _as_of_key(a.get("as_of")), _as_of_key(prior.get("as_of"))
             if new_k and old_k and new_k < old_k:

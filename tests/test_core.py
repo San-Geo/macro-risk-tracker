@@ -297,5 +297,109 @@ class Editions(unittest.TestCase):
         self.assertIn("https://boj.or.jp", md)
 
 
+class VintageGuard(unittest.TestCase):
+    """Live case 2026-10-19: a band rating counting events in a trailing window was held
+    at 0 because the newest event found (2 Oct) predated the prior "none found" read (12 Oct)."""
+
+    def run_one(self, spec, prior, new):
+        saved = {k: getattr(agent, k) for k in ("load_log", "assess_one", "load_weights", "load_ind_sets",
+                                                 "load_domains", "_change_history", "LOG_PATH",
+                                                 "resolve_crosscheck")}
+        try:
+            agent.load_log = lambda: {"assessments": {"x": prior}}
+            agent.assess_one = lambda *a, **k: dict(new)
+            agent.load_weights = lambda: {}
+            agent.load_ind_sets = lambda: {}
+            agent.load_domains = lambda: {}
+            agent._change_history = lambda *a, **k: {}
+            agent.resolve_crosscheck = lambda key: ("anthropic", key, None)
+            agent.LOG_PATH = os.path.join(tempfile.mkdtemp(), "log.json")
+            values, _ = agent.run_agent({"x": spec}, "k", "2026-10-19")
+            return values.get("x")
+        finally:
+            for k, v in saved.items():
+                setattr(agent, k, v)
+
+    PRIOR = {"value": 0, "as_of": "2026-10-12", "applied": True}
+    NEW = {"value": 2, "as_of": "2026-10-02", "confidence": "high", "rationale": "3 programmes", "sources": []}
+
+    def test_event_count_band_not_blocked(self):
+        self.assertEqual(self.run_one({"type": "band"}, self.PRIOR, self.NEW), 2)
+
+    def test_statistic_still_guarded(self):
+        prior = {"value": 6.11, "as_of": "2026-03", "applied": True}
+        new = {"value": 6.8, "as_of": "2026-02", "confidence": "high", "rationale": "", "sources": []}
+        self.assertEqual(self.run_one({"type": "value", "min": 0, "max": 50}, prior, new), 6.11)
+
+    def test_band_can_opt_in(self):
+        self.assertEqual(self.run_one({"type": "band", "vintage_guard": True}, self.PRIOR, self.NEW), 0)
+
+
+class Timeouts(unittest.TestCase):
+    def test_long_call_not_repeated_on_timeout(self):
+        import urllib.request
+        calls = []
+
+        def boom(*a, **k):
+            calls.append(1)
+            raise TimeoutError("The read operation timed out")
+        saved, sleep = urllib.request.urlopen, agent.time.sleep
+        urllib.request.urlopen, agent.time.sleep = boom, (lambda s: None)
+        try:
+            with self.assertRaises(TimeoutError):
+                agent._post_json(urllib.request.Request("https://example.org"), timeout=1, timeout_retries=1)
+        finally:
+            urllib.request.urlopen, agent.time.sleep = saved, sleep
+        self.assertEqual(len(calls), 2)     # one try + one retry, not four
+
+
+class Dec2026Fixes(unittest.TestCase):
+    def test_late_run_keeps_its_market_day(self):
+        import main
+        U = datetime.timezone.utc
+        f = lambda t: main.trading_date(datetime.datetime.fromisoformat(t).replace(tzinfo=U))  # noqa: E731
+        self.assertEqual(f("2026-12-08T00:50"), "2026-12-07")   # Monday run finishing after UTC midnight
+        self.assertEqual(f("2026-12-08T22:36"), "2026-12-08")
+        self.assertEqual(f("2026-12-05T02:00"), "2026-12-04")   # Friday run late into Saturday UTC
+
+    def test_grader_reads_json_after_narration(self):
+        t = ('Let me search for {evidence} first.\n{"tests": [{"id": "M1", "met": false}], '
+             '"confidence": "medium", "note": "a {braced} note"}')
+        self.assertEqual(grader._parse(t)["confidence"], "medium")
+
+    def test_empty_second_read_is_not_disagreement(self):
+        empty = {"grade": "faded", "confidence": "low", "tests": [{"id": "M1", "met": False}]}
+        real = {"grade": "faded", "confidence": "medium", "tests": [{"id": "M1", "met": False}]}
+        self.assertTrue(grader._empty_check(empty))
+        self.assertFalse(grader._empty_check(real))
+        rub = {"window_days_after_close": 30}
+        ep = {"status": "closed", "closed": "2026-09-18", "opened": "2026-09-07", "story_id": "s",
+              "auto_grade": {"status": "needs_owner", "check": empty}}
+        self.assertTrue(grader.is_due(ep, rub, datetime.date(2026, 12, 9)))        # older version: retried
+        ep["auto_grade"]["grader_version"] = grader.GRADER_VERSION
+        self.assertFalse(grader.is_due(ep, rub, datetime.date(2026, 12, 9)))       # but only once
+
+    def test_one_open_miss_per_story(self):
+        ms = [{"id": "miss-a-1", "story_id": "a", "found": "2026-10-19", "status": "needs_owner"},
+              {"id": "miss-a-2", "story_id": "a", "found": "2026-11-02", "status": "needs_owner"},
+              {"id": "miss-b-1", "story_id": "b", "found": "2026-11-02", "status": "rejected"}]
+        grader.merge_pending_misses(ms)
+        self.assertEqual([m["status"] for m in ms], ["merged", "needs_owner", "rejected"])
+        self.assertEqual(ms[1]["also_flagged"], ["2026-10-19"])
+
+    def test_owner_decision_settles_merged_repeats(self):
+        with tempfile.TemporaryDirectory() as d:
+            ledger.LEDGER_PATH = os.path.join(d, "l.json")
+            ledger.DASH_LEDGER = os.path.join(d, "dl.json")
+            ledger.save_ledger({"episodes": [], "misses": [
+                {"id": "miss-a-1", "story_id": "a", "status": "merged", "merged_into": "miss-a-2"},
+                {"id": "miss-a-2", "story_id": "a", "status": "needs_owner"}]})
+            csvp = os.path.join(d, "g.csv")
+            with open(csvp, "w") as f:
+                f.write("episode_id,grade,note,timing\nmiss-a-2,confirmed,yes,\n")
+            ledger.apply_owner_grades(csvp)
+            self.assertEqual([m["status"] for m in ledger.load_ledger()["misses"]], ["confirmed", "confirmed"])
+
+
 if __name__ == "__main__":
     unittest.main()
