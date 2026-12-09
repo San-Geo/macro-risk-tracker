@@ -385,7 +385,12 @@ stories:
         warn: 0.85
         baseline_value: 0.72
         baseline_band: 1
-        weight: 1.0
+        # 2.0 since 2026-12-09 (was 1.0). It is the story's only measured reading and the
+        # market's own price of French fiscal risk; the lead market gauges of the other
+        # sovereign/rates stories carry 1.5 (USD/JPY, MOVE). At 1.0 France could never score
+        # above 6, even with a collapsed government, a downgrade and a 2011-size spread: in
+        # Oct-Nov 2026 the spread hit ~176bp (widest since 2011) and France read 5.
+        weight: 2.0
         note: "FRED rates in percent; spread shown in percentage points (0.72% = 72bps)."
       - id: govt_stability
         label: "Govt stability (0 stable / 1 fragile / 2 collapse-or-snap-election)"

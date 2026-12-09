@@ -3,7 +3,8 @@
 data/history.csv (story levels) and the band column of data/indicator_history.csv are
 working series: trends, alerts, the ledger's closing rule, the backtest and the edition
 schedule all compare today with them. When the scoring rules change (methodology
-version, or the settings in config/scoring.yaml), this module re-scores every stored day
+version, the settings in config/scoring.yaml, or a weight, threshold or base level in
+config/stories.yaml), this module re-scores every stored day
 from the stored indicator VALUES, in date order (the buffer needs yesterday's band), so
 those comparisons stay like with like.
 
@@ -27,9 +28,25 @@ import score  # noqa: E402
 STATE_PATH = os.path.join(ROOT, "data", "scoring_state.json")
 
 
-def _signature(params):
-    return {"method": score.METHODOLOGY_VERSION, "buffer": params.get("buffer", 0.0),
-            "ceiling_target": params.get("ceiling_target")}
+def config_hash(config):
+    """Fingerprint of the parts of config/stories.yaml that change a score (base levels,
+    and each indicator's source, direction, thresholds, centre, baseline band and weight).
+    Labels, notes and rubrics are left out, so editing text never re-scores anything."""
+    import hashlib
+    keep = []
+    for s in config.get("stories", []):
+        keep.append([s["id"], s.get("base_level"), [
+            [i["id"], i.get("source"), i.get("direction"), i.get("good"), i.get("warn"),
+             i.get("center"), i.get("baseline_band"), i.get("weight")] for i in s.get("indicators", [])]])
+    return hashlib.sha256(json.dumps(keep, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def _signature(params, config=None):
+    sig = {"method": score.METHODOLOGY_VERSION, "buffer": params.get("buffer", 0.0),
+           "ceiling_target": params.get("ceiling_target")}
+    if config is not None:
+        sig["stories"] = config_hash(config)
+    return sig
 
 
 def _num(x):
@@ -88,7 +105,7 @@ def rescored_prev(prev, hist_path):
 
 def rescore(config, hist_path, ih_path, state_path=STATE_PATH, params=None, force=False):
     params = params if params is not None else score.load_params()
-    sig = _signature(params)
+    sig = _signature(params, config)
     try:
         with open(state_path) as f:
             state = json.load(f)

@@ -453,19 +453,46 @@ class Method31(unittest.TestCase):
         with open(os.path.join(ROOT, "config", "stories.yaml")) as f:
             return yaml.safe_load(f)
 
-    def test_rescore_without_buffer_reproduces_stored_scores(self):
-        import csv, rescore
+    def test_stored_history_matches_its_recorded_rules(self):
+        """data/history.csv must be exactly what a replay of the stored readings gives under
+        the rules data/scoring_state.json says it is on. Skipped until the first run after a
+        rules change has re-scored it."""
+        import csv, json, rescore
+        sp = os.path.join(ROOT, "data", "scoring_state.json")
+        if not os.path.exists(sp):
+            self.skipTest("history not yet re-scored under method 3.1")
+        with open(sp) as f:
+            sig = json.load(f)["signature"]
+        cfg = self._config()
+        params = {"buffer": sig["buffer"], "ceiling_target": sig["ceiling_target"]}
+        if sig != rescore._signature(params, cfg):
+            self.skipTest("rules changed since the last run; the next run re-scores")
         d = self._copy_history()
         hp = os.path.join(d, "history.csv")
         with open(hp) as f:
             before = {(r["date"], r["story_id"]): r["raw_level"] for r in csv.DictReader(f)}
-        rescore.rescore(self._config(), hp, os.path.join(d, "indicator_history.csv"),
-                        state_path=os.path.join(d, "s.json"), params={"buffer": 0.0, "ceiling_target": None})
+        rescore.rescore(cfg, hp, os.path.join(d, "indicator_history.csv"),
+                        state_path=os.path.join(d, "s.json"), params=params)
         with open(hp) as f:
             after = {(r["date"], r["story_id"]): r["raw_level"] for r in csv.DictReader(f)}
         self.assertEqual(set(before), set(after))
         bad = [k for k in before if abs(float(before[k]) - float(after[k])) > 1e-6]
         self.assertEqual(bad, [])
+
+    def test_weight_change_triggers_rescore_but_text_does_not(self):
+        import copy, rescore
+        cfg = self._config()
+        h = rescore.config_hash(cfg)
+        c2 = copy.deepcopy(cfg)
+        c2["stories"][0]["indicators"][0]["label"] += " (edited)"
+        self.assertEqual(rescore.config_hash(c2), h)
+        c2["stories"][0]["indicators"][0]["weight"] += 0.5
+        self.assertNotEqual(rescore.config_hash(c2), h)
+
+    def test_france_can_reach_high(self):
+        st = next(s for s in self._config()["stories"] if s["id"] == "s10_france")
+        top = st["base_level"] + sum(i["weight"] * (2 - i.get("baseline_band", 0)) / 2 for i in st["indicators"])
+        self.assertGreaterEqual(score.round_half_up(top), 7)
 
     def test_rescore_is_idempotent_and_cuts_flip_flops(self):
         import csv, rescore

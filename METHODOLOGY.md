@@ -52,8 +52,8 @@ Every level is produced by fixed arithmetic — no AI sets a number directly.
    1.5 and `H` counts stories at High smoothly (0 at a score of 6.0 or below, 1 at 7.0 or above,
    proportional between). One indicator step can no longer jump the overall by a fixed amount.
    Comparisons with earlier days use the same rule, so the rounding change never shows as a move.
-6. **One set of rules for the whole history.** When the scoring rules change (method version or
-   `config/scoring.yaml`), the next run re-scores every stored day from 2026-07-03 from the stored
+6. **One set of rules for the whole history.** When the scoring rules change (method version,
+   `config/scoring.yaml`, or a weight, threshold or base level in `config/stories.yaml`), the next run re-scores every stored day from 2026-07-03 from the stored
    indicator values, in date order (`src/rescore.py`). Trends, alerts, the ledger, the backtest
    and the edition schedule then compare like with like, and the rule change itself is never
    reported as a move. `data/archive/` is not touched: it keeps each day exactly as published.
@@ -220,6 +220,8 @@ past editions, snapshots and evidence remain comparable with today's.
 - **1.6** - Scoring method 3.1: a buffer on daily feed indicators so a reading hovering at a
   threshold no longer flips the score day to day; optional upside scaling (off); stored history
   re-scored automatically whenever the rules change, with the archive kept as published.
+  France's OAT-Bund spread weight raised from 1 to 2: at 1 the story could never score above 6,
+  and it read 5 while the spread hit its widest since 2011 (October-November 2026).
 
 - **1.5** - Editions on a data-driven schedule, written as drafts by an agent and published by the
   owner; 2026 Edition revision 1 (factual corrections); permanent archive of daily scores, notes and
