@@ -1,6 +1,6 @@
 # Global Macro Intelligence — Living Brief
 
-*Data as of 2026-12-09 (run 2026-12-09 12:47 UTC). Rebuilt automatically on every tracker run from the live scores. For the full curated write-ups, see the current edition.*
+*Data as of 2026-12-09 (run 2026-12-10 01:42 UTC). Rebuilt automatically on every tracker run from the live scores. For the full curated write-ups, see the current edition.*
 
 **Overall risk 7.7/10 (High)** — Funding & Leverage 5.6, Credit, Consumers & Valuations 5.4, Sovereigns & the Monetary Order 5.1, Geoeconomics & Trade Weapons 6.6, Physical & Resource Limits 5.4.
 
@@ -8,14 +8,10 @@
 
 ## Today's note
 
-**HEADLINE**
-Macro risk remains High with nine stories at High or above, driven by structural vulnerabilities in credit, geopolitics, and infrastructure with no changes today.
+As of 2026-12-09: overall risk 7.7/10 (High) (Set 1 5.6/10, Set 2 5.4/10, Set 3 5.1/10, Set 4 6.6/10, Set 5 5.4/10).
+No story changed level versus the previous run. Daily market indicators moved within their current bands.
 
-**STORY CHANGES**
-No stories moved bands today.
-
-**HIGHEST-RISK WATCH**
-Private credit's opaque expansion (level 8, High) poses the greatest immediate tail risk given its scale and limited transparency into underlying asset quality and leverage dynamics.
+(AI narrative unavailable: HTTP Error 400: Bad Request)
 
 ## Set 1 — Funding & Leverage
 
@@ -24,35 +20,35 @@ Private credit's opaque expansion (level 8, High) poses the greatest immediate t
 
 Hedge funds run a highly leveraged arbitrage between Treasury cash bonds and futures. It is a major source of liquidity, but a spike in funding costs or Treasury volatility can force rapid unwinds, as briefly happened in March 2020 and again in 2025.
 
-*Indicators:* SOFR minus EFFR (%) = 0.02 (as of 2026-12-07); MOVE index (Treasury volatility) = 93.5 (as of 2026-12-08); SEC central clearing on track (0 ok / 1 slipping / 2 delayed) = 0 (as of 2026-12-07)
+*Indicators:* SOFR minus EFFR (%) = 0.02 (as of 2026-12-08); MOVE index (Treasury volatility) = 88.7 (as of 2026-12-09); SEC central clearing on track (0 ok / 1 slipping / 2 delayed) = 0 (as of 2026-12-07)
 
 ### Japan fiscal / JGB / carry trade — 7/10 (High)
 *unchanged since 2026-12-02*
 
 Decades of near-zero rates made Japan the funding leg of a vast global carry trade. As the BoJ normalizes and JGB yields rise, fiscal financing gets harder and carry unwinds can transmit stress worldwide - the August 2024 mini-crash was a preview.
 
-*Indicators:* USD/JPY (yen strengthening = lower = risk) = 161.2 (as of 2026-12-09); 30-year JGB yield (%) = 3.96 (as of 2026-12-08); Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly) = 0 (as of 2026-12-07)
+*Indicators:* USD/JPY (yen strengthening = lower = risk) = 160.9 (as of 2026-12-10); 30-year JGB yield (%) = 3.95 (as of 2026-12-09); Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly) = 0 (as of 2026-12-07)
 
 ### Private credit's opaque expansion — 8/10 (High)
 *unchanged since 2026-12-02*
 
 Lending has migrated from banks to lightly regulated private-credit funds, where assets are marked infrequently and leverage is opaque. Defaults are rising from a low base; the risk is that losses surface suddenly rather than being visible in real time.
 
-*Indicators:* US high-yield OAS (%, ≈310bps) = 3.63 (as of 2026-12-07); Direct-lending default rate (%, Fitch incl. distressed exchanges) = 6.20 (as of TTM ended October 2026, published November 2026); Large-fund redemption gates (0 none / 1 isolated / 2 widespread) = 2 (as of 2026-12-04)
+*Indicators:* US high-yield OAS (%, ≈310bps) = 3.60 (as of 2026-12-08); Direct-lending default rate (%, Fitch incl. distressed exchanges) = 6.20 (as of TTM ended October 2026, published November 2026); Large-fund redemption gates (0 none / 1 isolated / 2 widespread) = 2 (as of 2026-12-04)
 
 ### Stablecoins & Treasury demand — 4/10 (Moderate)
 *unchanged since 2026-12-02*
 
 Dollar stablecoins have become sizeable holders of short-term Treasuries, linking crypto plumbing to the funding market. A large redemption wave could force rapid T-bill selling; the GENIUS Act's implementation is the key regulatory variable.
 
-*Indicators:* Largest stablecoin max peg deviation (%) = 0.07 (as of 2026-12-09); Total USD stablecoin supply ($bn) = 282.4 (as of 2026-12-09); GENIUS implementation friction (0 smooth / 1 gaps / 2 problems) = 1 (as of 2026-12-07)
+*Indicators:* Largest stablecoin max peg deviation (%) = 0.02 (as of 2026-12-10); Total USD stablecoin supply ($bn) = 282.1 (as of 2026-12-10); GENIUS implementation friction (0 smooth / 1 gaps / 2 problems) = 1 (as of 2026-12-07)
 
 ### Clearinghouses (financial chokepoint) — 5/10 (Elevated)
 *unchanged since 2026-12-02*
 
 Central counterparties now concentrate the system's risk by design, and Treasury central-clearing mandates will route more activity through them. In a volatility spike, procyclical margin calls can amplify stress - they are a systemic single point of failure.
 
-*Indicators:* Equity volatility (VIX) = 22.6 (as of 2026-12-09); Treasury volatility (MOVE) = 93.5 (as of 2026-12-08); Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems) = 0 (as of 2026-12-04)
+*Indicators:* Equity volatility (VIX) = 20.7 (as of 2026-12-09); Treasury volatility (MOVE) = 88.7 (as of 2026-12-09); Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems) = 0 (as of 2026-12-04)
 
 ## Set 2 — Credit, Consumers & Valuations
 
@@ -61,7 +57,7 @@ Central counterparties now concentrate the system's risk by design, and Treasury
 
 AI infrastructure spending vastly exceeds current AI revenue, increasingly financed with debt and circular vendor arrangements. If monetization disappoints or GPU-backed financing strains, the capex cycle could reverse sharply.
 
-*Indicators:* US investment-grade OAS (%) - big-issuer proxy = 0.96 (as of 2026-12-07); AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast) = 1 (as of 2026-10-29); GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute) = 1 (as of 2026-12-07)
+*Indicators:* US investment-grade OAS (%) - big-issuer proxy = 0.95 (as of 2026-12-08); AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast) = 1 (as of 2026-10-29); GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute) = 1 (as of 2026-12-07)
 
 ### CRE maturity wall / regional banks — 5/10 (Elevated)
 *▼ 1 since 2026-12-02 (was 6)*
@@ -91,7 +87,7 @@ Insurers are retreating from climate-exposed markets through non-renewals and ex
 
 A strong dollar, high real rates, and heavy foreign-currency debt loads leave many developing economies vulnerable to a sudden stop. A cluster of sovereign defaults or new IMF programs would signal the slow-burn crisis turning acute.
 
-*Indicators:* Broad US dollar index (FRED DTWEXBGS) = 124.6 (as of 2026-12-04); US 10y real yield (TIPS, %) = 2.89 (as of 2026-12-07); New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster) = 2 (as of 2026-12-08)
+*Indicators:* Broad US dollar index (FRED DTWEXBGS) = 124.6 (as of 2026-12-04); US 10y real yield (TIPS, %) = 2.88 (as of 2026-12-08); New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster) = 2 (as of 2026-12-08)
 
 ### France / eurozone fragility — 6/10 (Elevated)
 *unchanged since 2026-12-02*
@@ -105,7 +101,7 @@ France combines a wide deficit, a fragmented parliament, and recurring budget st
 
 Central banks are accumulating gold and building non-dollar settlement arrangements at the margin. It is a slow erosion rather than a sudden shift, but reserve 'weaponization' events can accelerate diversification away from the dollar.
 
-*Indicators:* Gold price (USD/oz) = 3799 (as of 2026-12-09); USD share of FX reserves (%, IMF COFER) = 56.7 (as of 2026-Q2 (end-June 2026)); Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action) = 1 (as of 2026-12-06)
+*Indicators:* Gold price (USD/oz) = 3,815.9 (as of 2026-12-10); USD share of FX reserves (%, IMF COFER) = 56.7 (as of 2026-Q2 (end-June 2026)); Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action) = 1 (as of 2026-12-06)
 
 ### Pensions / demographics — 4/10 (Moderate)
 *unchanged since 2026-12-02*
@@ -121,7 +117,7 @@ Aging demographics and underfunded public pensions create slow fiscal pressure, 
 
 China's factory-gate prices spill into global goods markets in BOTH directions: years of PPI deflation exported disinflation and squeezed competitors, while a sharp 2026 reversal to positive PPI (energy/commodity cost-push) now exports input-cost pressure. Either large swing is destabilising; the indicator is scored on the size of the move, not its sign.
 
-*Indicators:* China PPI YoY (%) - large swing either way is worse = 5.70 (as of 2026-10); USD/CNY (yuan depreciation = higher = risk) = 6.67 (as of 2026-12-09); New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating) = 2 (as of 2026-12-08)
+*Indicators:* China PPI YoY (%) - large swing either way is worse = 5.70 (as of 2026-10); USD/CNY (yuan depreciation = higher = risk) = 6.67 (as of 2026-12-10); New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating) = 2 (as of 2026-12-08)
 
 ### Critical minerals as a weapon — 7/10 (High)
 *unchanged since 2026-12-02*
@@ -142,7 +138,7 @@ ASML is the sole maker of EUV lithography machines, with Zeiss the sole optics s
 
 A few maritime chokepoints and undersea cables carry most global trade and data. The 2026 Hormuz/Red Sea disruptions showed how quickly closures spike energy and shipping costs; cable cuts are a parallel, under-watched vulnerability.
 
-*Indicators:* Hormuz/Red Sea status (0 open / 1 contested / 2 closed) = 2 (as of 2026-12-06); WTI crude oil (USD/bbl, CL=F) = 82.4 (as of 2026-12-09); Undersea cable incidents (0 none / 1 threatened / 2 cut) = 1 (as of 2026-12-08)
+*Indicators:* Hormuz/Red Sea status (0 open / 1 contested / 2 closed) = 2 (as of 2026-12-06); WTI crude oil (USD/bbl, CL=F) = 81.6 (as of 2026-12-10); Undersea cable incidents (0 none / 1 threatened / 2 cut) = 1 (as of 2026-12-08)
 
 ## Set 5 — Physical & Resource Limits
 
@@ -158,7 +154,7 @@ Data-center electricity demand is colliding with multi-year grid interconnection
 
 Electrification and AI infrastructure point to structural copper deficits as demand outruns new mine supply, which takes a decade to build. Price is the live signal; mine disruptions and inventory draws would confirm tightening.
 
-*Indicators:* Copper price (USD/lb, COMEX HG=F) = 5.62 (as of 2026-12-09); Major mine disruptions (0 none / 1 some / 2 cluster) = 2 (as of 2026-11-03); Deficit timing (0 surplus / 1 balanced / 2 deficit) = 0 (as of 2026-10-14)
+*Indicators:* Copper price (USD/lb, COMEX HG=F) = 5.58 (as of 2026-12-10); Major mine disruptions (0 none / 1 some / 2 cluster) = 2 (as of 2026-11-03); Deficit timing (0 surplus / 1 balanced / 2 deficit) = 0 (as of 2026-10-14)
 
 ### Water - the underpriced input — 4/10 (Moderate)
 *unchanged since 2026-12-02*

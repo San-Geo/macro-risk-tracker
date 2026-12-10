@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T12:47:52.123008+00:00",
+  "generated": "2026-12-10T01:43:00.321149+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -138,7 +138,7 @@
         "weight": 2.0,
         "story_swing": 2,
         "set_swing": 0.5,
-        "overall_swing": 0.0
+        "overall_swing": 0.1
       },
       {
         "id": "license_flow",
@@ -148,6 +148,16 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.4,
+        "overall_swing": 0.4
+      },
+      {
+        "id": "direct_lending_default",
+        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
+        "story": "Private credit's opaque expansion",
+        "set": 1,
+        "weight": 1.5,
+        "story_swing": 2,
+        "set_swing": 0.3,
         "overall_swing": 0.4
       },
       {
@@ -168,7 +178,7 @@
         "weight": 1.5,
         "story_swing": 2,
         "set_swing": 0.3,
-        "overall_swing": 0.1
+        "overall_swing": 0.0
       },
       {
         "id": "taiwan_tension",
@@ -181,26 +191,6 @@
         "overall_swing": 0.1
       },
       {
-        "id": "direct_lending_default",
-        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
-        "story": "Private credit's opaque expansion",
-        "set": 1,
-        "weight": 1.5,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.3
-      },
-      {
-        "id": "dxy",
-        "label": "Broad US dollar index (FRED DTWEXBGS)",
-        "story": "Developing-world debt crisis",
-        "set": 3,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.3
-      },
-      {
         "id": "real10",
         "label": "US 10y real yield (TIPS, %)",
         "story": "Developing-world debt crisis",
@@ -208,7 +198,7 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
       },
       {
         "id": "new_imf_programs",
@@ -218,7 +208,7 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
       },
       {
         "id": "china_ppi",
@@ -228,7 +218,7 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
       },
       {
         "id": "trade_actions",
@@ -238,7 +228,17 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
+      },
+      {
+        "id": "hormuz_redsea_status",
+        "label": "Hormuz/Red Sea status (0 open / 1 contested / 2 closed)",
+        "story": "Sea lanes & undersea cables",
+        "set": 4,
+        "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.4
       },
       {
         "id": "truce_status",
