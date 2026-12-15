@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-12 04:28 UTC",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 08:59 UTC",
   "aggregates": {
     "1": 5.6,
     "3": 5.1,
@@ -9,7 +9,7 @@
     "5": 5.4,
     "overall": 7.5
   },
-  "narrative": "As of 2026-12-11: overall risk 7.5/10 (High) (Set 1 5.6/10, Set 2 5.4/10, Set 3 5.1/10, Set 4 6.4/10, Set 5 5.4/10).\nNo story changed level versus the previous run. Daily market indicators moved within their current bands.\n\n(AI narrative unavailable: HTTP Error 400: Bad Request)",
+  "narrative": "As of 2026-12-15: overall risk 7.5/10 (High) (Set 1 5.6/10, Set 2 5.4/10, Set 3 5.1/10, Set 4 6.4/10, Set 5 5.4/10).\nNo story changed level versus the previous run. Daily market indicators moved within their current bands.\n\n(AI narrative unavailable: HTTP Error 400: Bad Request)",
   "stories": [
     {
       "id": "s1_basis_trade",
@@ -23,7 +23,7 @@
         {
           "id": "sofr_effr_spread",
           "label": "SOFR minus EFFR (%)",
-          "value": 0.01,
+          "value": -0.01,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -32,13 +32,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/SOFR",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "provenance": "FRED"
         },
         {
           "id": "move",
           "label": "MOVE index (Treasury volatility)",
-          "value": 87.5938,
+          "value": 92.36,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -47,7 +47,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-14",
           "provenance": "Market"
         },
         {
@@ -61,8 +61,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -80,16 +80,16 @@
         6,
         6,
         6,
-        6,
+        5,
         5,
         5,
         5,
         5
       ],
       "trend": {
-        "prev": 6,
-        "since": "2026-12-04",
-        "change": -1
+        "prev": 5,
+        "since": "2026-12-08",
+        "change": 0
       }
     },
     {
@@ -104,7 +104,7 @@
         {
           "id": "usdjpy",
           "label": "USD/JPY (yen strengthening = lower = risk)",
-          "value": 161.56,
+          "value": 161.827,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -113,13 +113,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/JPY=X",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
           "id": "jgb30",
           "label": "30-year JGB yield (%)",
-          "value": 3.947,
+          "value": 3.883,
           "band": 2,
           "baseline_band": 0,
           "weight": 1.0,
@@ -127,8 +127,10 @@
           "source": "mof_jgb:30",
           "cadence": "daily",
           "stale": false,
+          "band_raw": 1,
+          "buffer_held": true,
           "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-14",
           "provenance": "MOF"
         },
         {
@@ -142,8 +144,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -169,7 +171,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -185,7 +187,7 @@
         {
           "id": "hy_oas",
           "label": "US high-yield OAS (%, \u2248310bps)",
-          "value": 3.76,
+          "value": 3.8,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -196,7 +198,7 @@
           "band_raw": 1,
           "buffer_held": true,
           "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "provenance": "FRED"
         },
         {
@@ -210,8 +212,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://www.investmentexecutive.com/news/research-and-markets/u-s-private-credit-defaults-ease-in-october-fitch/",
-          "as_of": "TTM ended October 2026, published November 2026",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -225,8 +227,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117",
-          "as_of": "2026-12-04",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -252,7 +254,7 @@
       ],
       "trend": {
         "prev": 8,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -268,7 +270,7 @@
         {
           "id": "dxy",
           "label": "Broad US dollar index (FRED DTWEXBGS)",
-          "value": 124.5892,
+          "value": 125.1602,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -277,13 +279,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS",
-          "as_of": "2026-12-04",
+          "as_of": "2026-12-11",
           "provenance": "FRED"
         },
         {
           "id": "real10",
           "label": "US 10y real yield (TIPS, %)",
-          "value": 2.8,
+          "value": 2.79,
           "band": 2,
           "baseline_band": 0,
           "weight": 1.0,
@@ -294,7 +296,7 @@
           "band_raw": 1,
           "buffer_held": true,
           "source_url": "https://fred.stlouisfed.org/series/DFII10",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "provenance": "FRED"
         },
         {
@@ -308,8 +310,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.imf.org/en/news/articles/2026/10/02/pr26317-bolivia-imf-approves-36-month-eff-arrangement",
-          "as_of": "2026-12-08",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -335,7 +337,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -359,14 +361,14 @@
           "source": "manual",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://english.news.cn/20261109/cd2a60b2b8f0441dbde2b0d1de9dc45f/c.html",
-          "as_of": "2026-10",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
           "id": "usdcny",
           "label": "USD/CNY (yuan depreciation = higher = risk)",
-          "value": 6.6762,
+          "value": 6.698,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -375,7 +377,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CNY=X",
-          "as_of": "2026-12-12",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
@@ -389,8 +391,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.ustr.gov",
-          "as_of": "2026-12-08",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -416,7 +418,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -440,8 +442,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
-          "as_of": "2026-12-08",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -455,8 +457,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
-          "as_of": "2026-11-09",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -470,8 +472,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
-          "as_of": "2026-10-16",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -485,8 +487,8 @@
           "source": "manual",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://news.metal.com/newscontent/L47HKC3YQH4CK2WJLBCRTPTPKQQSUPQ6JPE74IQ-rare-earth-oxide-prices-surge-abroad-exceeding-domestic-chinese-levels-by-five-timessmm-analysis",
-          "as_of": "2026-12-03",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -512,7 +514,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -537,13 +539,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-12",
+          "as_of": "2026-12-15",
           "provenance": "DefiLlama"
         },
         {
           "id": "stablecoin_supply",
           "label": "Total USD stablecoin supply ($bn)",
-          "value": 282.4,
+          "value": 282.7,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -552,7 +554,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-12",
+          "as_of": "2026-12-15",
           "provenance": "DefiLlama"
         },
         {
@@ -566,8 +568,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -593,7 +595,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -609,7 +611,7 @@
         {
           "id": "ig_oas",
           "label": "US investment-grade OAS (%) - big-issuer proxy",
-          "value": 0.97,
+          "value": 0.99,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -618,7 +620,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "as_of": "2026-12-10",
+          "as_of": "2026-12-11",
           "provenance": "FRED"
         },
         {
@@ -632,8 +634,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://sec-api.io/insights/amazon-amzn-q3-2026-earnings-sec-filing-analysis",
-          "as_of": "2026-10-29",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -647,8 +649,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.bloomberg.com/news/articles/2026-11-04/coreweave-bonds-hit-new-lows-as-texas-data-centers-in-crosshairs",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -674,7 +676,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -698,8 +700,8 @@
           "source": "manual",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
-          "as_of": "2026-11",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -713,8 +715,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.fdic.gov/bank-failures/failed-bank-list",
-          "as_of": "2026-11-27",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -732,16 +734,16 @@
         6,
         6,
         6,
-        6,
+        5,
         5,
         5,
         5,
         5
       ],
       "trend": {
-        "prev": 6,
-        "since": "2026-12-04",
-        "change": -1
+        "prev": 5,
+        "since": "2026-12-08",
+        "change": 0
       }
     },
     {
@@ -764,10 +766,10 @@
           "source": "fred_spread:IRLTLT01FRM156N:IRLTLT01DEM156N",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent",
-          "age_days": 71,
+          "age_days": 75,
           "stale_for_cadence": true,
           "hybrid_note": "newer than the monthly official figure"
         },
@@ -782,8 +784,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.riotimesonline.com/france-budget-without-vote-49-3-lecornu/",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -797,8 +799,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://english.news.cn/20261128/9ac964a5065c4291b6f56852f2c45639/c.html",
-          "as_of": "2026-11-27",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -824,7 +826,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -848,8 +850,8 @@
           "source": "manual",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://wolfstreet.com/2026/11/19/the-state-of-americans-auto-debt-delinquencies-loan-length-amount-financed-credit-scores-balances-and-burden/",
-          "as_of": "2026-10",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -878,8 +880,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm",
-          "as_of": "2026-09-30",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -888,7 +890,7 @@
       "spark": [
         6,
         6,
-        6,
+        5,
         5,
         5,
         5,
@@ -905,7 +907,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -921,7 +923,7 @@
         {
           "id": "gold",
           "label": "Gold price (USD/oz)",
-          "value": 3753.3999,
+          "value": 3723.6001,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -930,7 +932,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/GC=F",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
@@ -944,11 +946,9 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://data.imf.org/en/datasets/IMF.STA:COFER",
-          "as_of": "2026-Q2 (end-June 2026)",
-          "provenance": "Agent",
-          "age_days": 166,
-          "stale_for_cadence": true
+          "source_url": "",
+          "as_of": "2026-12-15",
+          "provenance": "Agent"
         },
         {
           "id": "weaponization_event",
@@ -961,8 +961,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://bankinglaw.be/en/russian-assets-euroclear-immobilised/",
-          "as_of": "2026-12-06",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -988,7 +988,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1012,8 +1012,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://actuary.info/insights/naic-2026-national-homeowners-mcas-nonrenewal-premium-analysis",
-          "as_of": "2026-08-05",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1030,7 +1030,7 @@
           "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
           "as_of": "2026-07-01",
           "provenance": "FRED",
-          "age_days": 163,
+          "age_days": 167,
           "stale_for_cadence": true
         },
         {
@@ -1044,8 +1044,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.artemis.bm/news/insured-catastrophe-losses-surpass-100bn-in-2026-no-longer-enough-to-move-the-needle-bowen-gallagher-re/",
-          "as_of": "2026-11-10",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1071,7 +1071,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1095,8 +1095,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.ssa.gov/oact/tr/2026/",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1110,8 +1110,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
-          "as_of": "2026-11-18",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1125,8 +1125,8 @@
           "source": "manual",
           "cadence": "annual",
           "stale": false,
-          "source_url": "https://www.financialcontent.com/article/bizwire-2026-12-1-milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions",
-          "as_of": "2026-10-31",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1152,7 +1152,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1176,11 +1176,9 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://emp.lbl.gov/queues",
-          "as_of": "2025-12-31",
-          "provenance": "Agent",
-          "age_days": 348,
-          "stale_for_cadence": true
+          "source_url": "",
+          "as_of": "2026-12-15",
+          "provenance": "Agent"
         },
         {
           "id": "dc_moratoria",
@@ -1193,8 +1191,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.electricchoice.com/datacenters/moratoriums/",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1208,8 +1206,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf",
-          "as_of": "2026-12-08",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1235,7 +1233,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1251,7 +1249,7 @@
         {
           "id": "copper_price",
           "label": "Copper price (USD/lb, COMEX HG=F)",
-          "value": 5.4885,
+          "value": 5.3235,
           "band": 1,
           "baseline_band": 1,
           "weight": 0.5,
@@ -1260,7 +1258,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/HG=F",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
@@ -1274,8 +1272,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.sec.gov/Archives/edgar/data/0000831259/000083125926000043/fcx_261002.htm",
-          "as_of": "2026-11-03",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1289,8 +1287,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://qmines.com.au/is-copper-a-good-investment/copper-shortage/",
-          "as_of": "2026-10-14",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1316,7 +1314,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1340,8 +1338,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://droughtmonitor.unl.edu/",
-          "as_of": "2026-12-01",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1355,8 +1353,8 @@
           "source": "manual",
           "cadence": "quarterly",
           "stale": false,
-          "source_url": "https://www.usbr.gov/lc/region/g4000/weekly.pdf",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1370,8 +1368,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://dailypioneer.com/india/india-says-no-change-in-indus-waters-treaty-position-amid-pakistani-ministers-delhi-visit",
-          "as_of": "2026-11-21",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1397,7 +1395,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1421,8 +1419,8 @@
           "source": "manual",
           "cadence": "monthly",
           "stale": false,
-          "source_url": "https://www.fao.org/worldfoodsituation/foodpricesindex/",
-          "as_of": "2026-11-30",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1436,8 +1434,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.sphericalinsights.com/news/cheaper-fertilizer-worse-affordability-why-falling-world-prices-are-not-helping-farmers-2026",
-          "as_of": "2026-11-25",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1451,10 +1449,9 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://portwatch.imf.org",
-          "as_of": "2026-12-06",
-          "provenance": "PortWatch",
-          "measured_note": "Strait of Hormuz 2.7 ships/day vs 67 normal (4%). Source: International Monetary Fund, PortWatch"
+          "source_url": "",
+          "as_of": "2026-12-15",
+          "provenance": "Agent"
         }
       ],
       "summary": "Food security depends on concentrated fertilizer supply chains - potash, phosphate, and gas-derived nitrogen - exposed to export curbs and shipping chokepoints. Curbs or input shocks feed through to prices with a lag.",
@@ -1479,7 +1476,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1503,8 +1500,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59433",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1518,8 +1515,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://api.finexus.net/api/news/events/6f4296f7-e78e-4911-9d27-810f8c23d99f/html",
-          "as_of": "2026-12-07",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         },
         {
@@ -1533,8 +1530,8 @@
           "source": "manual",
           "cadence": "annual",
           "stale": false,
-          "source_url": "https://arizonaai.com/companies/tsmc",
-          "as_of": "2026-10-15",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1560,7 +1557,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1584,15 +1581,14 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://portwatch.imf.org",
-          "as_of": "2026-12-06",
-          "provenance": "PortWatch",
-          "measured_note": "Strait of Hormuz 2.7 ships/day vs 67 normal (4%); Bab el-Mandeb (Red Sea) 30 ships/day vs 66 normal (46%). Source: International Monetary Fund, PortWatch"
+          "source_url": "",
+          "as_of": "2026-12-15",
+          "provenance": "Agent"
         },
         {
           "id": "oil_price",
           "label": "WTI crude oil (USD/bbl, CL=F)",
-          "value": 76.95,
+          "value": 77.31,
           "band": 0,
           "baseline_band": 1,
           "weight": 1.0,
@@ -1601,7 +1597,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CL=F",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
@@ -1615,8 +1611,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://x.com/PTAofficialpk/status/2127651258718969978",
-          "as_of": "2026-12-08",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1642,7 +1638,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     },
@@ -1658,7 +1654,7 @@
         {
           "id": "vix",
           "label": "Equity volatility (VIX)",
-          "value": 23.25,
+          "value": 23.58,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -1667,13 +1663,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^VIX",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-15",
           "provenance": "Market"
         },
         {
           "id": "move_ccp",
           "label": "Treasury volatility (MOVE)",
-          "value": 87.5938,
+          "value": 92.36,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -1682,7 +1678,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-12-11",
+          "as_of": "2026-12-14",
           "provenance": "Market"
         },
         {
@@ -1696,8 +1692,8 @@
           "source": "manual",
           "cadence": "event",
           "stale": false,
-          "source_url": "https://www.fi-desk.com/sifma-us-treasury-central-clearing-on-track-to-meet-implementation-dates/",
-          "as_of": "2026-12-04",
+          "source_url": "",
+          "as_of": "2026-12-15",
           "provenance": "Agent"
         }
       ],
@@ -1723,13 +1719,13 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-04",
+        "since": "2026-12-08",
         "change": 0
       }
     }
   ],
   "agent_review": {
-    "generated": "2026-12-08T00:50:26.432889+00:00",
+    "generated": "2026-12-15T08:54:17.132969+00:00",
     "model": "claude-sonnet-4-6",
     "crosscheck": {
       "provider": "asi1",
@@ -1737,70 +1733,119 @@
       "independent": true
     },
     "review_flags": [
+      "ai_power_pressure",
+      "ai_revenue_gap",
+      "bnpl_delinq",
       "cable_incidents",
+      "cat_losses",
+      "china_export_curbs",
+      "china_ppi",
       "clearing_status",
       "cmbs_office_delinq",
+      "copper_deficit_timing",
+      "dc_moratoria",
+      "direct_lending_default",
+      "dollar_reserve_share",
+      "drought_chip_farm",
+      "export_controls",
+      "fab_concentration",
+      "fao_food_trend",
       "funded_ratio",
+      "genius_impl",
+      "govt_stability",
+      "gpu_refi_stress",
       "hormuz_fertilizer",
       "hormuz_redsea_status",
+      "hree_premium",
+      "insurer_exits",
+      "interconnection_months",
+      "license_flow",
+      "mine_disruptions",
+      "new_imf_programs",
       "oat_bund",
+      "pension_leverage_event",
+      "plan_financing",
+      "rating_action",
+      "re_blacklist",
       "redemption_gates",
-      "regional_bank_stress"
+      "regional_bank_stress",
+      "reservoir_stress",
+      "ss_reform_news",
+      "subprime_auto_dpd",
+      "taiwan_tension",
+      "trade_actions",
+      "treasury_clearing_rollout",
+      "truce_status",
+      "water_dispute",
+      "weaponization_event"
     ],
     "items": [
       {
-        "id": "regional_bank_stress",
-        "label": "Regional-bank CRE stress (0 calm / 1 isolated / 2 cluster)",
-        "story": "CRE maturity wall / regional banks",
-        "set": 2,
-        "value": 1,
-        "confidence": "low",
+        "id": "direct_lending_default",
+        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
+        "story": "Private credit's opaque expansion",
+        "set": 1,
+        "value": 6.2,
+        "confidence": "error",
         "applied": true,
-        "note": "low confidence; retained prior value",
-        "rationale": "Two confirmed CRE-linked failures in the trailing 6 months (Nano Banc Sep 25 and United Fidelity Nov 27), both with assets below $10B, and no coordinated interagency supervisory action \u2014 this maps squarely to ISOLATED (value 1). The $5.9B size of United Fidelity is well below the $10B single-failure threshold that would trigger CLUSTER, and no post-Nov-27 failure or emergency interagency action has been identified. [cross-check (asi1): two reads disagreed (1 vs 0); held for review]",
-        "sources": [
-          "https://www.fdic.gov/bank-failures/failed-bank-list",
-          "https://www.federalregister.gov/documents/2026/12/03/2026-24445/update-to-notice-of-financial-institutions-for-which-the-federal-deposit-insurance-corporation-has",
-          "https://dayssincelastbank.fail/"
-        ],
-        "as_of": "2026-11-27",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "FDIC failed-bank list (Federal Register, Nov 30 2026; dayssincelastbank.fail checked Dec 1 2026) shows United Fidelity Bank, fsb (Evansville IN; $5.9B assets; FDIC cert 29566) as the 7th and most recent 2026 failure, closed Nov 27 2026, with CRE/multifamily exposure as proximate cause (CRE-to-capital >740% vs 300% threshold, 89% of loans in multifamily, $2.14B nonaccruals in one quarter, FDIC loss est. $1.83B per OCC/FDIC statements). Nano Banc (Irvine CA, Sep 25 2026) is the prior CRE-linked failure in the trailing 6-month window. No new bank failure listed after Nov 27 2026 as of Dec 8 2026. No coordinated interagency emergency facility or statement targeting regional-bank CRE stress found.",
-        "dissent": [
-          {
-            "view": "Some commentary (sgtreport.com, propertychronicle.com) characterises United Fidelity as evidence of a broader systemic CRE crisis and predicts more failures imminently, implying potential CLUSTER; however, analysts at CRE Daily (Jay Parsons) and tokenpost.com note the failure is idiosyncratic \u2014 over 90% of the loan book traced to two related borrowers (Pedcor/Birge & Held) \u2014 arguing against a systemic read.",
-            "source": "https://www.credaily.com/briefs/united-fidelity-becomes-largest-us-bank-failure-since-2024/"
-          }
-        ],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": {
-          "second_value": 0,
-          "agree": false,
-          "by": "asi1",
-          "provider": "asi1",
-          "note": "two reads disagreed"
-        },
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
-          "matched": "5.9"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
         "tier": "act",
         "why": [
-          "second read disagreed",
-          "low confidence / error - prior kept"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "A",
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "genius_impl",
+        "label": "GENIUS implementation friction (0 smooth / 1 gaps / 2 problems)",
+        "story": "Stablecoins & Treasury demand",
+        "set": 1,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -1809,34 +1854,28 @@
         "story": "Private credit's opaque expansion",
         "set": 1,
         "value": 2,
-        "confidence": "high",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "Five named funds with combined AUM exceeding $230B have had their quarterly repurchase caps actively binding through Q3 2026 and into Q4 2026 with no evidence of normalization, far exceeding the rubric threshold of >=3 largest funds or combined AUM >$100B for a value of 2 (WIDESPREAD).",
-        "sources": [
-          "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117",
-          "https://www.ubs.com/us/en/assetmanagement/insights/asset-class-perspectives/real-estate/the-red-thread-alternatives/december-edition-2026/articles/private-credit.html",
-          "https://www.researchsquare.com/article/rs-10704359/v1"
-        ],
-        "as_of": "2026-12-04",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Per Wells Fargo Securities (newsminimalist.com, ~Dec 4 2026): Q4 tender offers expiring for the 5 largest private credit funds (Blackstone BCRED, Blue Owl OCIC, Apollo ADS, HPS HLEND, Ares ASIF), with 'higher-than-normal redemption requests throughout this year'; UBS December 2026 Private Credit note confirms 'most BDCs elected to limit repurchases to 5% and are expected to work through their redemption queues in the coming quarters'; Research Square academic paper (covering 2024-2026 SEC filings) finds 'caps bound at seven of ten funds' tracked; Q3 2026 SEC filings show BCRED (~$79B, ~10% requests), Apollo ADS (~$26B, ~33.9% requests), HPS HLEND (~$25B, ~43.7% requests), Blue Owl OCIC (~$36B, 16.8% requests), Blue Owl OTIC (~$6B, 39% requests) all prorated at 5% cap.",
+        "fact": "",
         "dissent": [],
-        "domain": "Funding & Leverage",
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.newsminimalist.com/articles/private-credit-funds-face-key-december-redemption-test-f7735117"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "glance",
+        "tier": "act",
         "why": [
-          "contradicted by a consistency check"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
         "evidence": "C",
         "evidence_why": [
@@ -1849,38 +1888,167 @@
         "story": "Treasury basis trade (hidden leverage)",
         "set": 1,
         "value": 0,
-        "confidence": "high",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "The rubric scores 1 if exemptive-relief requests are PENDING or readiness is <60% \u2014 both conditions are now resolved: the Oct 30 2026 SEC order granted the relief (scope narrowing, not deadline extension), and SIFMA's survey shows high readiness above 60%. No second extension has been granted or sought, so the rubric maps to 0 (ON TRACK).",
-        "sources": [
-          "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-          "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-u-s-treasury-market-conference-092226",
-          "https://www.sifma.org/news/blog/countdown-to-clearing-preparing-for-the-shift-to-u-s-treasury-central-clearing"
-        ],
-        "as_of": "2026-12-07",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "As of Dec 7 2026: (1) Cash deadline Dec 31 2026 and repo deadline Jun 30 2027 remain unchanged \u2014 no second extension granted or sought; (2) SEC issued exemptive relief (Press Release 2026-111, Oct 30 2026) resolving the previously pending inter-affiliate and non-U.S. repo requests; (3) Commissioner Uyeda confirmed Nov 20 and Dec 2 2026 that SEC 'does not currently intend to extend these deadlines'; (4) SIFMA Sep 22 2026 survey (340 experts) shows 'broad industry readiness for the cash go-live date in December' and states industry 'is on track for the December deadline'; (5) CME Securities Clearing cleared its first Treasury transaction Dec 7 2026 (wisevoter.com). Sources: sec.gov/newsroom/press-releases/2026-111; sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-u-s-treasury-market-conference-092226; sifma.org countdown-to-clearing; wisevoter.com Dec 7 2026.",
+        "fact": "",
         "dissent": [],
-        "domain": "Funding & Leverage",
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
-        "change_reason": "new_event: SEC issued exemptive relief order (Press Release 2026-111, Oct 30 2026) resolving the previously pending inter-affiliate and non-U.S. repo relief requests; SIFMA Sep 22 2026 readiness survey shows broad industry confidence well above 60% threshold; CME Securities Clearing went live Dec 7 2026 \u2014 combined, these post-Nov-20 developments resolve the two conditions (pending relief, readiness uncertainty) that justified the prior score of 1.",
-        "tier": "glance",
+        "change_reason": "",
+        "tier": "act",
         "why": [
-          "changed 1 -> 0"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "B",
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "plan_financing",
+        "label": "Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly)",
+        "story": "Japan fiscal / JGB / carry trade",
+        "set": 1,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "treasury_clearing_rollout",
+        "label": "Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems)",
+        "story": "Clearinghouses (financial chokepoint)",
+        "set": 1,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "ai_revenue_gap",
+        "label": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
+        "story": "AI build-out circular financing",
+        "set": 2,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "bnpl_delinq",
+        "label": "BNPL delinquency trend (0 stable / 1 rising / 2 spiking)",
+        "story": "Hidden consumer debt",
+        "set": 2,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
           "recent evidence"
         ]
       },
@@ -1890,41 +2058,236 @@
         "story": "CRE maturity wall / regional banks",
         "set": 2,
         "value": 11.87,
-        "confidence": "high",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "The rubric requires the latest published Trepp CMBS office delinquency rate as a percent; Trepp's December 1, 2026 report sets that figure at 11.87% for November 2026, superseding the prior October reading of 12.33%. The 46 bps improvement reflects cures outpacing new delinquencies \u2014 a measured hard-data print, not commentary.",
-        "sources": [
-          "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
-          "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
-          "https://credaily.com/briefs/private-credit-faces-a-2027-test-on-riskier-cre-debt"
-        ],
-        "as_of": "2026-11",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Trepp Dec. 1, 2026 report: CMBS office delinquency rate fell 46 bps to 11.87% in November 2026, as cures outweighed new delinquencies; per wrenews.com (Dec. 3, 2026): 'Office loans remained the most distressed of the five major property categories, at 11.87%, even after a 46-basis-point improvement'; corroborated by connectcre.com (Dec. 2, 2026): 'Office CMBS delinquency fell 46 bps to 11.87%' and credaily.com: 'Office delinquency also improved by 46 basis points to 11.87%'.",
+        "fact": "",
         "dissent": [],
-        "domain": "Credit, Consumers & Valuations",
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
-          "matched": "11.87"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
-        "change_reason": "new_event: Trepp December 1, 2026 report published November 2026 CMBS office delinquency rate at 11.87%, down 46 bps from October's 12.33%, as loan cures exceeded new delinquencies.",
-        "tier": "glance",
+        "change_reason": "",
+        "tier": "act",
         "why": [
-          "changed 12.33 -> 11.87",
-          "change rests only on non-authoritative sources"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "B",
+        "evidence": "C",
         "evidence_why": [
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "cat_losses",
+        "label": "Catastrophe-loss pressure (0 normal / 1 elevated / 2 severe season)",
+        "story": "Insurance retreat",
+        "set": 2,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "gpu_refi_stress",
+        "label": "GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute)",
+        "story": "AI build-out circular financing",
+        "set": 2,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "insurer_exits",
+        "label": "Insurer non-renewals / exits (0 stable / 1 rising / 2 accelerating)",
+        "story": "Insurance retreat",
+        "set": 2,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "regional_bank_stress",
+        "label": "Regional-bank CRE stress (0 calm / 1 isolated / 2 cluster)",
+        "story": "CRE maturity wall / regional banks",
+        "set": 2,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "subprime_auto_dpd",
+        "label": "Subprime auto 60+ day delinquency (%)",
+        "story": "Hidden consumer debt",
+        "set": 2,
+        "value": 6.27,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "govt_stability",
+        "label": "Govt stability (0 stable / 1 fragile / 2 collapse-or-snap-election)",
+        "story": "France / eurozone fragility",
+        "set": 3,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -1933,41 +2296,66 @@
         "story": "Pensions / demographics",
         "set": 3,
         "value": 87.6,
-        "confidence": "high",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "The rubric calls for the representative large US public-pension funded ratio as a percent; the latest Milliman PPFI reading of 87.6% as of October 31, 2026 (published December 1, 2026) is the most recent authoritative data point and directly maps to that measure. This supersedes the prior 87.4% September reading with a new post-September event.",
-        "sources": [
-          "https://www.financialcontent.com/article/bizwire-2026-12-1-milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions",
-          "https://lifestyle.middletownlifemagazine.com/story/868852/milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions/",
-          "https://signalnewsbinghamton.com/press-releases/150434/milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions/"
-        ],
-        "as_of": "2026-10-31",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Milliman PPFI funded ratio rises to 87.6% after 0.6% monthly return; the PPFI funded ratio inched upward from 87.4% as of September 30 to 87.6% as of October 31, with plan liabilities rising from $6.944 trillion to $6.960 trillion and the asset-liability gap narrowing from $877 billion to $862 billion. Source: Milliman Public Pension Funding Index December 2026 release via Business Wire / financialcontent.com, published December 1, 2026.",
+        "fact": "",
         "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions",
-          "matched": "87.6"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
-        "change_reason": "new_event: Milliman PPFI December 1 2026 release reported funded ratio improved to 87.6% as of October 31 2026, up from 87.4% at September 30 2026",
-        "tier": "glance",
+        "change_reason": "",
+        "tier": "act",
         "why": [
-          "changed 87.4 -> 87.6",
-          "change rests only on non-authoritative sources"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "B",
+        "evidence": "C",
         "evidence_why": [
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "new_imf_programs",
+        "label": "New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster)",
+        "story": "Developing-world debt crisis",
+        "set": 3,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -1976,50 +2364,304 @@
         "story": "France / eurozone fragility",
         "set": 3,
         "value": 1.25,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "The Newsquawk European Market Wrap of 7 Dec 2026 \u2014 a primary real-time market newswire \u2014 places the spread at ~125bps, a fresh post-30-Nov reading that supersedes the prior 138\u2013139bps observation; converting 125bps to the rubric's percentage-point unit yields 1.25. This is a new_event (OAT rally on French budget/Senate dynamics, spread tightening through the week of 1\u20137 Dec) that materially moves the rubric value below the last reading of 1.38.",
-        "sources": [
-          "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026",
-          "https://cbonds.com/indexes/173613/",
-          "https://finscans.com/news/2026/12/07/eurusd-faces-uphill-battle-as-ing-targets-1080-year-end"
-        ],
-        "as_of": "2026-12-07",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Newsquawk European Market Wrap (7 Dec 2026): 'OATs outperformed, climbing to 112.04 from 111.30, with the OAT-Bund 10yr yield spread narrowing to around 125bps, its tightest since end-September.' Corroborated by cbonds.com at 130.4bps (4 Dec 2026) and FinScans/substack sources citing ~130bp on 7\u20138 Dec 2026.",
-        "dissent": [
-          {
-            "view": "cbonds.com reports 130.4bps as of 4 Dec 2026, slightly wider than the 125bp Newsquawk 7 Dec print",
-            "source": "https://cbonds.com/indexes/173613/"
-          },
-          {
-            "view": "FinScans / substack sources on 7-8 Dec cite OAT-Bund spread 'holding at 130bp' as a near-term anchor",
-            "source": "https://finscans.com/news/2026/12/07/eurusd-faces-uphill-battle-as-ing-targets-1080-year-end"
-          }
-        ],
-        "domain": "Sovereigns & the Monetary Order",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://stocknow.ai/en/breaking-news/guykm84q63ibdqhawin7t843/newsquawk-european-market-wrap-7th-december-2026",
-          "matched": "1.25"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
-        "change_reason": "new_event: OAT-Bund spread tightened from ~138-139bps (30 Nov 2026) to ~125bps by 7 Dec 2026 per Newsquawk European Market Wrap, as French OATs rallied on budget progress (Senate vote 9 Dec) and manufacturing rebound, corroborated by cbonds (130.4bps, 4 Dec) and multiple 7-8 Dec sources.",
-        "tier": "glance",
+        "change_reason": "",
+        "tier": "act",
         "why": [
-          "changed 1.38 -> 1.25",
-          "change rests only on non-authoritative sources"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "B",
+        "evidence": "C",
         "evidence_why": [
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "pension_leverage_event",
+        "label": "Pension-fund leverage event, UK-2022 type (0 none / 1 stress / 2 blowup)",
+        "story": "Pensions / demographics",
+        "set": 3,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "rating_action",
+        "label": "Rating action (0 stable / 1 negative outlook / 2 downgrade)",
+        "story": "France / eurozone fragility",
+        "set": 3,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "weaponization_event",
+        "label": "Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action)",
+        "story": "Gold / de-dollarization",
+        "set": 3,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "ss_reform_news",
+        "label": "Social Security / pension reform shock (0 none / 1 debate / 2 cuts)",
+        "story": "Pensions / demographics",
+        "set": 3,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "dollar_reserve_share",
+        "label": "USD share of FX reserves (%, IMF COFER)",
+        "story": "Gold / de-dollarization",
+        "set": 3,
+        "value": 56.7,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "china_ppi",
+        "label": "China PPI YoY (%) - large swing either way is worse",
+        "story": "China's price spillover (deflation or cost-push)",
+        "set": 4,
+        "value": 5.7,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "hree_premium",
+        "label": "Ex-China heavy rare-earth price premium (x China)",
+        "story": "Critical minerals as a weapon",
+        "set": 4,
+        "value": 17.0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "export_controls",
+        "label": "Export-control escalation (0 stable / 1 tightening / 2 retaliation)",
+        "story": "The lithography (ASML) chokepoint",
+        "set": 4,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -2028,50 +2670,236 @@
         "story": "Sea lanes & undersea cables",
         "set": 4,
         "value": 2,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "Hormuz at ~3.5% of baseline is far below the 25% threshold for CLOSED (value 2); Bab el-Mandeb at ~46 transits/day (~66% of ~70/day baseline) rates CONTESTED (value 1) but the rubric mandates rating the WORSE chokepoint, so Hormuz controls at value 2.",
-        "sources": [
-          "https://straits.live/briefs/2026-12-08",
-          "https://straits.live/briefs/2026-12-06",
-          "https://straits.live/briefs/2026-12-05"
-        ],
-        "as_of": "2026-11-29",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "IMF PortWatch recorded 3 transits on 2026-11-29 through the Strait of Hormuz, against a pre-crisis baseline of ~85/day (~3.5% of baseline); active attacks continued through Dec 7-8 including an LNG tanker struck by a projectile (gCaptain/Anadolu Ajans\u0131, Dec 8 2026). Source: straits.live daily briefs Dec 5-8 2026 citing IMF PortWatch.",
-        "dissent": [
-          {
-            "view": "hormuz.now AIS tracker shows ~7.0 crossings/day for December 2026 (partial month average to Dec 6), slightly higher than the IMF PortWatch point reading of 3 on Nov 29, but still only ~8% of the 85/day baseline \u2014 does not change the CLOSED classification",
-            "source": "https://hormuz.now/timeline"
-          },
-          {
-            "view": "Bab el-Mandeb November 2026 monthly tonnage remains 46% below pre-crisis levels even as vessel count hit 22-month high of 1,380 \u2014 Lloyd's List Intelligence data suggest container count recovery (~66% of baseline) but aggregate tonnage still in CONTESTED territory",
-            "source": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
-          }
-        ],
-        "domain": "Geoeconomics & Trade Weapons",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://straits.live/briefs/2026-12-08",
-          "matched": "3.5"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "glance",
+        "tier": "act",
         "why": [
-          "contradicted by a consistency check"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "A",
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "trade_actions",
+        "label": "New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating)",
+        "story": "China's price spillover (deflation or cost-push)",
+        "set": 4,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "truce_status",
+        "label": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
+        "story": "Critical minerals as a weapon",
+        "set": 4,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "license_flow",
+        "label": "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen)",
+        "story": "Critical minerals as a weapon",
+        "set": 4,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "fab_concentration",
+        "label": "Single-point concentration (0 easing / 1 high / 2 extreme)",
+        "story": "The lithography (ASML) chokepoint",
+        "set": 4,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "taiwan_tension",
+        "label": "Taiwan / cross-strait tension (0 calm / 1 elevated / 2 crisis)",
+        "story": "The lithography (ASML) chokepoint",
+        "set": 4,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "re_blacklist",
+        "label": "US domestic RE producer blacklist (0 none / 1 entity-specific ban / 2 sector-wide ban)",
+        "story": "Critical minerals as a weapon",
+        "set": 4,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
         ]
       },
       {
@@ -2080,34 +2908,266 @@
         "story": "Sea lanes & undersea cables",
         "set": 4,
         "value": 1,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "The PEACE cable has an active shunt fault (electrical damage) under repair since 1 Dec 2026 and not yet confirmed restored as of 8 Dec \u2014 this is a damage incident within the last 90 days with the cable still unrepaired today, meeting rubric level 1. It is not a confirmed full severance, so level 2 is not warranted; SMW5 was repaired on 28 Nov and no other major cable is confirmed fully severed and unrepaired.",
-        "sources": [
-          "https://x.com/PTAofficialpk/status/2127651258718969978",
-          "https://en.wikipedia.org/wiki/PEACE_Cable",
-          "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta"
-        ],
-        "as_of": "2026-12-08",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "PTA confirmed on 1 December 2026 that the PEACE submarine cable developed a shunt fault and repair work began that day, with estimated completion by 10 December 2026; as of 8 December the repair is still ongoing and unconfirmed complete (PTA official X post @PTAofficialpk, 1 Dec 2026; Wikipedia PEACE Cable, updated Dec 2026). SMW5 was confirmed repaired on 28 November 2026. TW1 is under scheduled maintenance 8-19 December 2026 (PTA/Business Recorder, 7 Dec 2026).",
+        "fact": "",
         "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
+        "citecheck": null,
         "stale_guard": null,
-        "reversal_guard": "confirmed",
+        "reversal_guard": null,
         "pending": null,
-        "change_reason": "new_event: PEACE cable shunt fault repair commenced 1 December 2026, still ongoing as of 8 December 2026 (post-dates the 28 November 2026 reference point of the prior read); prior value of 2 was based on a safeguard hold and no longer supported \u2014 downgraded to 1 as no major cable is confirmed fully severed and unrepaired, but PEACE fault is an active damage-and-repair incident within 90 days.",
-        "tier": "glance",
+        "change_reason": "",
+        "tier": "act",
         "why": [
-          "changed 2 -> 1",
-          "change rests only on non-authoritative sources"
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "ai_power_pressure",
+        "label": "AI power-demand pressure (0 easing / 1 tight / 2 acute)",
+        "story": "AI power & the grid bottleneck",
+        "set": 5,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "china_export_curbs",
+        "label": "China fertilizer export curbs (0 lifted / 1 in place / 2 tightened)",
+        "story": "Food & fertilizer fragility",
+        "set": 5,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "dc_moratoria",
+        "label": "Data-center moratoria / backlash (0 none / 1 spreading / 2 widespread)",
+        "story": "AI power & the grid bottleneck",
+        "set": 5,
+        "value": 2,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "copper_deficit_timing",
+        "label": "Deficit timing (0 surplus / 1 balanced / 2 deficit)",
+        "story": "Copper & the electrification deficit",
+        "set": 5,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "drought_chip_farm",
+        "label": "Drought in a chip/farm hub (0 none / 1 emerging / 2 acute)",
+        "story": "Water - the underpriced input",
+        "set": 5,
+        "value": 0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "fao_food_trend",
+        "label": "Food-price trend (0 falling / 1 elevated / 2 spiking)",
+        "story": "Food & fertilizer fragility",
+        "set": 5,
+        "value": 1,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
+        "evidence_why": [
+          "recent evidence"
+        ]
+      },
+      {
+        "id": "interconnection_months",
+        "label": "Grid interconnection wait (months)",
+        "story": "AI power & the grid bottleneck",
+        "set": 5,
+        "value": 61.0,
+        "confidence": "error",
+        "applied": true,
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
+        "out_of_range": false,
+        "fact": "",
+        "dissent": [],
+        "domain": "",
+        "crosscheck": null,
+        "parse": null,
+        "vintage": null,
+        "citecheck": null,
+        "stale_guard": null,
+        "reversal_guard": null,
+        "pending": null,
+        "change_reason": "",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
         ],
         "evidence": "C",
         "evidence_why": [
@@ -2120,1473 +3180,32 @@
         "story": "Food & fertilizer fragility",
         "set": 5,
         "value": 2,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "At 3 transits/day (~3.5% of the 85/day baseline), Hormuz is far below the 25% CUT threshold, satisfying rubric band 2; Gulf fertilizer/sulfur/ammonia loadings remain well below 50% of normal, corroborating the CUT classification. No new facts post-2026-11-22 change the rubric outcome.",
-        "sources": [
-          "https://straits.live/briefs/2026-12-08",
-          "https://straits.live/briefs/2026-12-07",
-          "https://hormuz.now/faq"
-        ],
-        "as_of": "2026-11-29",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "IMF PortWatch recorded 3 commercial transits on November 29, 2026 (latest published PortWatch data point, with ~7-day lag), against a pre-crisis baseline of ~85/day (~3.5% of baseline). Source: straits.live daily briefs Dec 2-8 2026, hormuz.now FAQ updated Dec 6 2026, all citing portwatch.imf.org. Gulf sulfur loadings confirmed at ~147,000 t in June 2026 (~12.5% of ~1.17 Mt/month baseline); only 8 urea vessels left Gulf waters in September; ammonia shipments 'all but stopped' (enterpriseam.com Oct 2026, commandelevenintel.substack.com Nov 2026).",
-        "dissent": [
-          {
-            "view": "UANI/Lloyd's List Intelligence report ~34 transits/day over Nov 29-Dec 2 (US-facilitated corridor including dark/non-AIS ships), and hormuz.now AIS count averages ~6-10/day in early December - all still below the 25% threshold of ~21/day",
-            "source": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-3-2026"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://straits.live/briefs/2026-12-08",
-          "matched": "3.5"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "glance",
+        "tier": "act",
         "why": [
-          "contradicted by a consistency check"
+          "low confidence / error - prior kept",
+          "no sources"
         ],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "direct_lending_default",
-        "label": "Direct-lending default rate (%, Fitch incl. distressed exchanges)",
-        "story": "Private credit's opaque expansion",
-        "set": 1,
-        "value": 6.2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric anchors to Fitch's inclusive PCDR (counting distressed exchanges, PIK, maturity extensions); the November 16, 2026 Fitch publication confirms 6.2% TTM-October, fully corroborated by multiple independent outlets. No newer Fitch print (November TTM or later) has been published as of 2026-12-08, so the October reading is retained per rubric protocol.",
-        "sources": [
-          "https://www.investmentexecutive.com/news/research-and-markets/u-s-private-credit-defaults-ease-in-october-fitch/",
-          "https://infrastructurecapital.substack.com/p/private-credits-report-card-is-in",
-          "https://maxsdigest.substack.com/p/maxs-digest-wednesday-november-18"
-        ],
-        "as_of": "TTM ended October 2026, published November 2026",
-        "out_of_range": false,
-        "fact": "Fitch Ratings U.S. Private Credit Default Rate (PCDR) for the trailing 12 months ended October 2026 = 6.2%, down from 6.3% in September; 90 unique TTM defaulters; six default events in October (four unique, two serial); PIK/interest deferrals ~49% of TTM events, stressed maturity extensions ~38%, uncured payment defaults ~8%, bankruptcies/liquidations ~5% (0.4% standalone rate). Source: Fitch Ratings, 'U.S. Private Credit Default Rate Eases Modestly to 6.2% in October 2026,' published November 16, 2026, as cited by Investment Executive (November 17, 2026) and infrastructurecapital.substack.com (citing Fitch, November 16, 2026).",
-        "dissent": [
-          {
-            "view": "Proskauer Private Credit Default Index: ~2.41% for Q3 2026 across senior secured/unitranche loans (count-based, narrower universe, excludes PIK/deferrals as defaults)",
-            "source": "https://www.brucebendell.com/two-default-rates-one-market/"
-          },
-          {
-            "view": "Moody's estimates 2025 private credit default rate range 1.6%-4.7%, depending on inclusion of distressed exchanges (~65% of events)",
-            "source": "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600"
-          },
-          {
-            "view": "Cliffwater Direct Lending Index (CDLI) stress rate 5.0% as of June 30, 2026 (trailing four-quarter default rate plus amended PIK rate)",
-            "source": "https://www.sec.gov/Archives/edgar/data/0001930087/000193008726000135/q32026gcredquarterlycomm.htm"
-          },
-          {
-            "view": "S&P Global traditional default rate including selective defaults: 3.9% as of Q2 2026",
-            "source": "https://www.sec.gov/Archives/edgar/data/0001930087/000193008726000135/q32026gcredquarterlycomm.htm"
-          }
-        ],
-        "domain": "Funding & Leverage",
-        "crosscheck": {
-          "second_value": 6.0,
-          "agree": true,
-          "by": "asi1",
-          "provider": "asi1"
-        },
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.investmentexecutive.com/news/research-and-markets/u-s-private-credit-defaults-ease-in-october-fitch/"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "second read agreed"
-        ]
-      },
-      {
-        "id": "genius_impl",
-        "label": "GENIUS implementation friction (0 smooth / 1 gaps / 2 problems)",
-        "story": "Stablecoins & Treasury demand",
-        "set": 1,
-        "value": 1,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Three of four primary federal regulators (FDIC, NCUA, Federal Reserve) have not yet published final rules in the Federal Register as of Dec 7 2026, and the Fed has explicitly signalled it cannot finalize before the Jan 18 2027 statutory effective date \u2014 squarely matching rubric level 1 (rules still at proposed/OIRA-pending stage near the operative deadline, with documented inter-agency divergence in progress). No court stay or compliance-failure event has occurred, so level 2 is not warranted.",
-        "sources": [
-          "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
-          "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
-          "https://www.kucoin.com/blog/fed-s-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "As of Dec 7 2026: OCC final rule (FR 2026-21706) is the only published Federal Register final rule, effective Jan 18 2027. FDIC final rule (RIN 3064-AG19) has been at OIRA since Nov 18 2026 \u2014 'Pending EO 12866 Regulatory Review,' not yet FR-published. NCUA final rule (RIN 3133-AG10) entered OIRA Dec 4 2026, also not FR-published. Federal Reserve closed comment period Nov 30 2026 on its two proposed rules but has placed nothing on OIRA review list; Fed Vice Chair Bowman told the House Financial Services Committee Dec 1 2026 the Fed 'will likely struggle to complete its payment stablecoin rules before the GENIUS Act takes effect.' Sources: federalregister.gov (FR 2026-21706, Oct 23 2026); cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review (Dec 7 2026); kucoin.com/blog/fed-s-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date (Dec 3 2026); reginfo.gov via onesafe.io tracker (Dec 6 2026).",
-        "dissent": [
-          {
-            "view": "FDIC Chairman Travis Hill said in Dec 1 testimony that the FDIC 'expects to issue its final rule on prudential standards and applications before the statutory January 2027 date,' suggesting FDIC may yet clear OIRA in time \u2014 this would not change the rubric score given the Fed gap, but it slightly softens the FDIC component of the gap.",
-            "source": "https://www.altcoinbuzz.io/fed-stablecoin-rules-remain-unfinished-ahead-of-january-2027-deadline"
-          }
-        ],
-        "domain": "Funding & Leverage",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
-          "matched": "21706"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "plan_financing",
-        "label": "Takaichi plan financing clarity (0 ok / 1 unclear / 2 disorderly)",
-        "story": "Japan fiscal / JGB / carry trade",
-        "set": 1,
-        "value": 0,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "BTC of 3.30x exceeds the rubric's >3 threshold for value 0, and the 10y yield at 2.74% is only ~9bps above the Nov 30 reading of 2.65% with no attribution to fiscal issuance stress (move driven by BOJ tightening signals); no failed auction, no emergency BOJ operation, and no >25bps yield spike on fiscal news satisfy the rubric's value-0 conditions.",
-        "sources": [
-          "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
-          "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-10-year-bond-sale-demand-in-line-with-12-month-average",
-          "https://tradingeconomics.com/japan/government-bond-yield"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "10y JGB yield eased to 2.74% on Dec 7, 2026 (TradingEconomics), after a brief two-week high of ~2.81% on Dec 5; Dec 3 MOF 10y auction (Issue #385, \u00a52.6tn offer) cleared at avg yield 2.779% with competitive bids \u00a56,606bn vs \u00a51,999.8bn accepted, BTC 3.30x (Bloomberg Dec 3, 2026; MOF official result mof.go.jp Dec 3, 2026), tail narrowed to 0.14 from prior 0.25; FY2026 second supplementary budget remains limited to disaster restoration and salary adjustments, no large-scale new JGB supply (BigGo Finance / NewsMinimalist ~Nov 27, 2026).",
-        "dissent": [],
-        "domain": "Funding & Leverage",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
-          "matched": "2.779"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "treasury_clearing_rollout",
-        "label": "Treasury-clearing rollout stress (0 smooth / 1 friction / 2 problems)",
-        "story": "Clearinghouses (financial chokepoint)",
-        "set": 1,
-        "value": 0,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "All primary sources as of early December 2026 \u2014 SIFMA (Dec 2), SEC (Oct 30 exemptive relief, Dec 3 CME approval), and DTCC (79% readiness survey) \u2014 confirm the cash clearing deadline remains December 31, 2026 with no extension and broad industry readiness, satisfying rubric level 0 (SMOOTH: on track, broad readiness). No corroborating stress signals from SOFR-EFFR, MOVE, or repo spreads have been cited by any authoritative source.",
-        "sources": [
-          "https://www.fi-desk.com/sifma-us-treasury-central-clearing-on-track-to-meet-implementation-dates/",
-          "https://www.sifma.org/news/blog/countdown-to-clearing-preparing-for-the-shift-to-u-s-treasury-central-clearing",
-          "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo"
-        ],
-        "as_of": "2026-12-04",
-        "out_of_range": false,
-        "fact": "SIFMA President and CEO Kent Bentsen stated at SIFMA's December 2, 2026 annual briefing that UST central clearing 'remains on track,' with eligible cash trades due December 31, 2026 (fi-desk.com, 2026-12-04). SIFMA's 'Countdown to Clearing' page (updated ~Dec 2026) states 'The industry has moved firmly from preparation to execution and is on track for the December deadline.' The SEC issued final exemptive relief for inter-affiliate and non-U.S. repo transactions on Oct 30, 2026 (SEC press release 2026-111), resolving principal pending relief items. The July 27, 2026 DTCC survey found 79% of GSD Netting Members had necessary account setups, and over $1.2 trillion in daily Treasury cash activity is already clearing centrally (vs. $300-400B still to migrate). The SEC on Dec 3, 2026 approved CME Securities Clearing rule changes covering default management.",
-        "dissent": [
-          {
-            "view": "June 2026 pulse survey noted '51% of firms have no formal contingency plan for missed readiness' and 'significant hurdles remain' for the June 2027 repo deadline, suggesting incomplete preparation for the second phase",
-            "source": "https://www.dtcc.com/press-releases/2026/US-Treasury-Central-Clearing-Survey-Industry-Ready-for-Cash-Clearing-Repo-Work-Remains"
-          }
-        ],
-        "domain": "Funding & Leverage",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.sifma.org/news/blog/countdown-to-clearing-preparing-for-the-shift-to-u-s-treasury-central-clearing",
-          "matched": "1.2"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "ai_revenue_gap",
-        "label": "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast)",
-        "story": "AI build-out circular financing",
-        "set": 2,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Capex growth (~108% YoY combined) vastly exceeds AI-cloud revenue growth (39-103% YoY range), satisfying the WIDE condition. However, AI-cloud revenue is accelerating QoQ at all three hyperscalers (AWS 37\u219239%, Azure 43\u219248%, Google Cloud 82\u2192103%), ruling out the WIDENING FAST (score 2) trigger. No Q4 2026 earnings have been reported yet (due late Jan/Feb 2027), so the Q3 read remains the load-bearing fact.",
-        "sources": [
-          "https://sec-api.io/insights/amazon-amzn-q3-2026-earnings-sec-filing-analysis",
-          "https://averin.com/en/journal/ruslan-averin-big-tech-q3-2026-earnings-ai-capex-stress-test-microsoft-alphabet-meta-amazon-apple",
-          "https://walnutinvest.com/stats/ai-capex-statistics"
-        ],
-        "as_of": "2026-10-29",
-        "out_of_range": false,
-        "fact": "Q3 2026 (Jul-Sep, reported Oct 28-29 2026): Big-three quarterly capex \u2014 Amazon $77.3B (+~120% YoY), Alphabet $51.4B (+~114% YoY), Microsoft ~$45.2B incl. leases (+~69% YoY); combined +~108% YoY (Walnut/sec-api.io, Oct 2026). AI-cloud revenue \u2014 AWS $46.0B +39% YoY (accel. from Q2 +37%), Azure +48% YoY (accel. from Q2 +43%), Google Cloud $30.7B +103% YoY (accel. from Q2 +82%) (Amazon 10-Q/8-K Oct 29; Microsoft FY27 Q1 call Oct 28; Alphabet Q3 earnings Oct 29 2026). Capex guidance unchanged or rising: Amazon ~$220B, Alphabet $195-205B, Microsoft ~$170B (trimmed from ~$190B).",
-        "dissent": [],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://sec-api.io/insights/amazon-amzn-q3-2026-earnings-sec-filing-analysis",
-          "matched": "51.4"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "bnpl_delinq",
-        "label": "BNPL delinquency trend (0 stable / 1 rising / 2 spiking)",
-        "story": "Hidden consumer debt",
-        "set": 2,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "30+ DPD rose 9 bps YoY, confirming delinquency is up YoY (ruling out 0=STABLE); however, the YoY move is well below 100 bps and no charge-off rate >5% is evidenced (allowance of 6.3% is a reserve, not an actual charge-off rate; 90+ DPD is only 0.8%), so the 2=SPIKING threshold is not met \u2014 squarely a 1=RISING read.",
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm",
-          "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071153/afrm-20260930.htm",
-          "https://www.zacks.com/stock/news/3037053/affirm-stock-down-169-ytd-buy-the-dip-now-or-regret-later"
-        ],
-        "as_of": "2026-09-30",
-        "out_of_range": false,
-        "fact": "Affirm FQ1'27 Shareholder Letter (SEC 8-K, filed Nov 5 2026, period ended Sept 30 2026): 30+ DPD ex-Peloton and Pay-in-X = 2.9%, up 9 bps YoY (vs 2.8% at Sept 30 2025) and up 35 bps QoQ; allowance for credit losses = 6.3% of loans held for investment; 90+ DPD = 0.8%. Source: SEC EDGAR affirmfq127shareholderle.htm (000162828026071005), corroborated by Zacks (Nov 30 2026).",
-        "dissent": [],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "cat_losses",
-        "label": "Catastrophe-loss pressure (0 normal / 1 elevated / 2 severe season)",
-        "story": "Insurance retreat",
-        "set": 2,
-        "value": 0,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "YTD ~$100bn is materially below the 10-year full-year average (~$128-148bn), satisfying neither the 'above average' nor '>150% of average' thresholds; no single event has breached $10bn, so both ELEVATED and SEVERE triggers are absent, placing the reading firmly at 0 (NORMAL).",
-        "sources": [
-          "https://www.artemis.bm/news/insured-catastrophe-losses-surpass-100bn-in-2026-no-longer-enough-to-move-the-needle-bowen-gallagher-re/",
-          "https://www.carriermanagement.com/news/2026/10/22/292862.htm",
-          "https://www.aon.com/getmedia/70ceeed5-bcec-48af-ad4e-e5cc121e028e/20261026-q3-cat-report.pdf"
-        ],
-        "as_of": "2026-11-10",
-        "out_of_range": false,
-        "fact": "Gallagher Re (Steve Bowen, 10 Nov 2026): 2026 YTD global insured catastrophe losses have just surpassed $100bn (10th consecutive year above that inflation-adjusted threshold), up from $92bn through 9M 2026 which was 29% below the 10-year average of $128bn; six consecutive quarters without a single event exceeding $10bn in insured losses.",
-        "dissent": [
-          {
-            "view": "Aon Q3 2026 Catastrophe Recap pegs 9M insured losses at $91bn, slightly above the 21st-century average of $88bn but well below the 5-year average of $135bn \u2014 same directional conclusion (below recent norms), no rubric-level difference.",
-            "source": "https://www.aon.com/getmedia/70ceeed5-bcec-48af-ad4e-e5cc121e028e/20261026-q3-cat-report.pdf"
-          }
-        ],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
         "evidence": "C",
         "evidence_why": [
           "recent evidence"
-        ]
-      },
-      {
-        "id": "gpu_refi_stress",
-        "label": "GPU-backed debt refinancing stress (0 none / 1 signs / 2 acute)",
-        "story": "AI build-out circular financing",
-        "set": 2,
-        "value": 1,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "GPU-backed secured paper itself continues to clear successfully (oversubscribed, IG-rated), but the unsecured parent debt of the dominant named borrower (CoreWeave) remains at distressed yields (>16%), a bank (SocGen) offloaded data-center loans at a loss, and a separate unnamed data-center loan failed to syndicate -- all squarely within rubric level 1 (signs: banks offloading AI/DC debt at discount, named borrower facing refinancing wall, spread stress). No confirmed default or distressed exchange elevates this to level 2.",
-        "sources": [
-          "https://www.bloomberg.com/news/articles/2026-11-04/coreweave-bonds-hit-new-lows-as-texas-data-centers-in-crosshairs",
-          "https://finance.yahoo.com/markets/stocks/articles/coreweave-shows-markets-open-chip-163401708.html",
-          "https://www.tokenpost.com/news/business/67734"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "CoreWeave's $4.3B GPU-backed DDTL VIII priced successfully Dec 3-5 at SOFR+300bps (Moody's Baa1 / Fitch A-), oversubscribed >$10B; but its unsecured 2032 bonds traded at ~16.7-18.6% yield / ~74-79 cents on the dollar as of Dec 2-7 (Bloomberg/CNBC/Tokenpost), management explicitly ruled out unsecured issuance at these yields (Q3 call), Societe Generale sold data-center loans at a loss in late Nov/early Dec, and a separate ~$2.4B KKR-backed data center loan stalled the same week (Bloomberg via Startup Fortune, Dec 2 2026). No confirmed default or failed GPU-backed refinancing.",
-        "dissent": [
-          {
-            "view": "CoreWeave's $9.5B multi-part financing package announced Dec 7 (GPU loan + Jane Street equity + ATM + prepayments) may indicate the refinancing wall is being addressed and near-term liquidity is secured through 2027, potentially reducing stress",
-            "source": "https://particle.news/story/coreweave-assembles-multipart-95-billion-financing-package"
-          }
-        ],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-shows-markets-open-chip-163401708.html",
-          "matched": "4.3"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "insurer_exits",
-        "label": "Insurer non-renewals / exits (0 stable / 1 rising / 2 accelerating)",
-        "story": "Insurance retreat",
-        "set": 2,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric requires >15 states OR a top-10 insurer fully exiting a major state market for level 2; both conditions are met with confirmed waves across at least 13-15+ named states and multiple full carrier exits (QBE-NC, Kemper-CA). Partial CA stabilizers (Travelers expansion Apr 2026, Allstate re-entry filing Sep 2026, State Farm non-renewal moratorium) do not reduce affected-state count below the level-2 threshold.",
-        "sources": [
-          "https://actuary.info/insights/naic-2026-national-homeowners-mcas-nonrenewal-premium-analysis",
-          "https://www.cnbc.com/2026/08/06/homeowners-insurance-costs-soar-naic-report.html",
-          "https://climatecosmos.com/climate-society/13-states-where-home-insurers-are-quietly-dropping-customers-in-2026"
-        ],
-        "as_of": "2026-08-05",
-        "out_of_range": false,
-        "fact": "NAIC CIPR report (finalized Jul 31, released Aug 5, 2026): 2,019,799 company-initiated non-renewals in 2024 (19.6/1,000 policies), up 96%-216% across all four U.S. geographic zones since 2018; active non-renewal waves documented in >15 states (CA, FL, TX, LA, CO, NC, UT, AZ, MN, OK, MI, GA, VA and others per climatecosmos.com/advorahq.com); QBE fully exited NC homeowners market May 2026 (7,707 policies); Kemper exited CA preferred home market entirely; AIG/Lexington exited FL high-value homeowners; NAIC ordered nationwide ZIP-code-level data call March 26, 2026.",
-        "dissent": [
-          {
-            "view": "Some CA stabilization: State Farm settlement finalized Jul 23, 2026 (17% rate increase, non-renewal moratorium extended); Allstate filed to resume CA new business Sep 2026; Travelers committed to expand CA in Apr 2026 - suggesting partial market re-entry in largest affected state.",
-            "source": "https://advorahq.com/insurance-companies-leaving-states-2026/"
-          }
-        ],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://actuary.info/insights/naic-2026-national-homeowners-mcas-nonrenewal-premium-analysis",
-          "matched": "2,019,799"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "subprime_auto_dpd",
-        "label": "Subprime auto 60+ day delinquency (%)",
-        "story": "Hidden consumer debt",
-        "set": 2,
-        "value": 6.27,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric requires the latest Fitch subprime auto ABS 60+ day delinquency rate as a percent; the most recent published figure is 6.27% (October 2026 data, reported Nov 18-19 2026). No November 2026 Fitch print was found, so October 2026 remains the latest period.",
-        "sources": [
-          "https://wolfstreet.com/2026/11/19/the-state-of-americans-auto-debt-delinquencies-loan-length-amount-financed-credit-scores-balances-and-burden/",
-          "https://autofinancepulse.com/articles/2026-11-20-fitch-subprime-auto-abs-delinquencies-hit-6-3-topping-financial-crisis/",
-          "https://rocalaw.com/insights/fitch-subprime-auto-delinquencies-affordability-november-2026/"
-        ],
-        "as_of": "2026-10",
-        "out_of_range": false,
-        "fact": "Fitch Ratings subprime auto ABS 60+ day delinquency rate was 6.27% for October 2026, down 19 bps year-over-year, the third consecutive month of YoY declines, per Wolf Street (wolfstreet.com, Nov 19 2026) citing Fitch directly; corroborated at 6.3% (rounded) by autofinancepulse.com (Nov 20 2026), rocalaw.com, and creditandcollectionnews.com (Nov 30 2026), all citing Fitch's Nov 18 2026 report.",
-        "dissent": [
-          {
-            "view": "Credit and Collection News (Nov 30 2026) attributes 6.27% to September rather than October, while placing October at 6.3% (rounded Fitch figure) \u2014 a rounding/period-labeling discrepancy, not a material difference",
-            "source": "https://www.creditandcollectionnews.com/subprime-auto-lenders-tap-abs-market-ahead-of-2027/"
-          }
-        ],
-        "domain": "Credit, Consumers & Valuations",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://autofinancepulse.com/articles/2026-11-20-fitch-subprime-auto-abs-delinquencies-hit-6-3-topping-financial-crisis/",
-          "matched": "6.3"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "govt_stability",
-        "label": "Govt stability (0 stable / 1 fragile / 2 collapse-or-snap-election)",
-        "story": "France / eurozone fragility",
-        "set": 3,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Lecornu leads a minority government relying on Article 49.3 to pass the 2027 budget and surviving no-confidence threats only because RN declines to back censure \u2014 textbook Band 1 (FRAGILE). No motion has passed and no PM resignation or dissolution has occurred, so Band 2 (COLLAPSE) is not warranted.",
-        "sources": [
-          "https://www.riotimesonline.com/france-budget-without-vote-49-3-lecornu/",
-          "https://www.riotimesonline.com/bardella-rn-budget-vote-censure-signal-lecornu/",
-          "https://leprivatebanker.com/2026/12/07/le-pen-rules-out-toppling-lecornu-over-frances-2027-budget-clearing-the-way-for-a-49-3-before-christmas/"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "Cabinet authorised PM Lecornu to invoke Article 49.3 on 2 Dec 2026; Article 49.3 expected to be triggered for the health/pensions budget as early as 8 Dec 2026. On 7 Dec 2026, Marine Le Pen and Jordan Bardella (RN) stated they will vote against the 2027 budget but will not back a censure motion ('will not choose disorder'), shielding the government from collapse. LFI has pre-announced a censure motion but lacks the votes to pass it without RN or the Socialists. Senate to vote 9 Dec; chambers have until 17 Dec. No no-confidence motion has passed; government remains incumbent. Sources: riotimesonline/AFP (6-7 Dec 2026), leprivatebanker.com (7 Dec 2026), piguetgalland.ch (7 Dec 2026).",
-        "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.riotimesonline.com/france-budget-without-vote-49-3-lecornu/",
-          "matched": "49.3"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "new_imf_programs",
-        "label": "New IMF programs / missed coupons (0 calm / 1 rising / 2 cluster)",
-        "story": "Developing-world debt crisis",
-        "set": 3,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Four distinct sovereigns (Rwanda, Mauritania, Bolivia, Guinea) had genuinely new IMF lending arrangements (ECF or EFF) approved by the Executive Board within the trailing 6-month window, satisfying the CLUSTER threshold of 3 or more and mapping directly to Band 2. No new post-Nov-25 qualifying arrangements or new default events alter this count.",
-        "sources": [
-          "https://www.imf.org/en/news/articles/2026/10/02/pr26317-bolivia-imf-approves-36-month-eff-arrangement",
-          "https://menafn.com/1112018905/International-Monetary-Fund-IMF-Executive-Board-Concludes-2026-Article-IV-Consultation-And-Approves-US417-Million-Extended-Credit-Facility-And-Extended-Fund-Facility-Arrangements-With-Guinea",
-          "https://imf-fmi.africa-newsroom.com/press/international-monetary-fund-imf-executive-board-concludes-2026-article-iv-consultation-and-approves-us417-million-extended-credit-facility-and-extended-fund-facility-arrangements-with-guinea"
-        ],
-        "as_of": "2026-12-08",
-        "out_of_range": false,
-        "fact": "Within the trailing 6-month window Jun 8\u2013Dec 8 2026, the IMF Executive Board approved NEW lending arrangements (ECF/EFF, qualifying under rubric) for: (1) Rwanda ECF SDR 185.031 mn, Jun 8 2026 (PR 26/191); (2) Mauritania ECF+EFF SDR 70.82 mn, Jun 24 2026 (PR 26/222-223); (3) Bolivia EFF SDR 1.369 bn, Oct 2 2026 (PR 26/317, imf.org confirmed); (4) Guinea ECF+EFF SDR 310.59 mn (~US$417 mn), Nov 23 2026 (confirmed imf.org via Africa Newsroom and MENAFN). No new sovereign missed-coupon defaults or executed distressed exchanges were identified in this window (Senegal Moody's warning Nov 6 2026 is forward-looking; Senegal still making scheduled payments). Ukraine (Dec 6 2026) and Zambia (Oct 9 2026) are staff-level agreements pending Board approval \u2014 not qualifying. Sri Lanka Dec 2 disbursement is a review of existing EFF, not a new arrangement.",
-        "dissent": [
-          {
-            "view": "Senegal could arguably be counted as a distressed-exchange event: Moody's (Nov 6 2026) stated it 'will very likely deem' the planned debt revamp a distressed exchange and default, but Senegal is still making scheduled payments and no exchange has been formally executed or announced as a standstill as of Dec 8 2026.",
-            "source": "https://www.bloomberg.com/news/articles/2026-11-06/moody-s-warns-senegal-debt-rework-likely-tantamount-to-default"
-          }
-        ],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://menafn.com/1112018905/International-Monetary-Fund-IMF-Executive-Board-Concludes-2026-Article-IV-Consultation-And-Approves-US417-Million-Extended-Credit-Facility-And-Extended-Fund-Facility-Arrangements-With-Guinea",
-          "matched": "310.59"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "pension_leverage_event",
-        "label": "Pension-fund leverage event, UK-2022 type (0 none / 1 stress / 2 blowup)",
-        "story": "Pensions / demographics",
-        "set": 3,
-        "value": 0,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "All primary sources \u2014 BoE Nov 2026 FSR, July 2026 FSR, and April 2026 FPC Record \u2014 confirm LDI buffers are adequate and the sector is resilient; the March 2026 limited cash-call episode was orderly and resolved without forced selling or BoE intervention, squarely matching rubric band 0.",
-        "sources": [
-          "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
-          "https://www.bankofengland.co.uk/financial-stability-report/2026/july-2026",
-          "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/april-2026"
-        ],
-        "as_of": "2026-11-18",
-        "out_of_range": false,
-        "fact": "BoE November 2026 FSR (bankofengland.co.uk, Nov 2026): 'LDI funds continue to maintain substantial interest-rate buffers' and 'Other major participants in gilt and gilt repo markets have remained resilient and have not acted as amplifiers over the recent period.' No forced selling or central-bank intervention reported.",
-        "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "rating_action",
-        "label": "Rating action (0 stable / 1 negative outlook / 2 downgrade)",
-        "story": "France / eurozone fragility",
-        "set": 3,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "All three agencies hold Negative outlooks with no rating cut executed in the trailing 12 months, satisfying rubric band 1 (at least one agency on negative outlook/watch) but not band 2 (actual downgrade). The prior reading correctly applied the rubric.",
-        "sources": [
-          "https://english.news.cn/20261128/9ac964a5065c4291b6f56852f2c45639/c.html",
-          "https://www.forbesmiddleeast.com/industry/economy/sp-revises-frances-outlook-to-negative-as-budget-pressures-mount",
-          "https://startupfortune.com/sp-spares-france-a-downgrade-but-puts-its-a-rating-on-negative-outlook/"
-        ],
-        "as_of": "2026-11-27",
-        "out_of_range": false,
-        "fact": "S&P Global Ratings affirmed France at A+/A-1 on 27 Nov 2026 and revised the outlook from Stable to Negative (Xinhua/multiple sources, 28 Nov 2026). Moody's: Aa3/Negative (affirmed 23 Oct 2026). Fitch: A+/Negative (unscheduled outlook revision ~30 Oct 2026). All three Big Three agencies now carry Negative outlooks; no actual rating cut by any agency in the trailing 12 months.",
-        "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "weaponization_event",
-        "label": "Reserve-weaponization / settlement shift (0 none / 1 talk / 2 action)",
-        "story": "Gold / de-dollarization",
-        "set": 3,
-        "value": 1,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "No new sovereign reserve seizure has occurred (assets frozen but principal intact, still owned by Russia); BRICS Pay has advanced from pure rhetoric to partial pilot/endorsement but no major economy has operationally shifted reserve settlement off USD - squarely rubric band 1. Nine former UK defence secretaries' Dec 6 call for confiscation is TALK, not executed action.",
-        "sources": [
-          "https://bankinglaw.be/en/russian-assets-euroclear-immobilised/",
-          "https://alethonews.com/2026/11/13/eu-risks-investor-exodus-over-russian-assets-euroclear-chief/",
-          "https://factrail.ai/news/nine-uk-defence-secretaries-russian-frozen-assets-ukraine-december-2026"
-        ],
-        "as_of": "2026-12-06",
-        "out_of_range": false,
-        "fact": "Russian ~EUR 202-210bn at Euroclear remains immobilized but NOT confiscated as of Dec 6, 2026 (bankinglaw.be, Sep-Oct 2026; Euroclear CEO Nov 13, 2026; factrail.ai Dec 6, 2026 confirms 'neither mechanism proves that the principal itself has been seized'). BRICS Pay was 'formally endorsed' in the New Delhi Declaration (Sep 12-13, 2026) but post-summit analysis confirms leaders 'merely took note' and the system remains in pilot/phased rollout, not globally operational (Strategic Culture, Sep 25, 2026; Al Jazeera, Sep 16, 2026).",
-        "dissent": [
-          {
-            "view": "Some outlets (informedclearly.com, watcher.guru) describe BRICS Pay as 'operationally launched' in 2026 and 'beyond rhetoric'; however post-summit analysis by Strategic Culture (Sep 25, 2026) and Al Jazeera (Sep 16, 2026) confirm system is still in pilot/phased rollout, not globally operational - these appear to conflate endorsement with launch.",
-            "source": "https://strategic-culture.su/news/2026/09/25/brics-pay-isnt-it-time-yet/"
-          }
-        ],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "ss_reform_news",
-        "label": "Social Security / pension reform shock (0 none / 1 debate / 2 cuts)",
-        "story": "Pensions / demographics",
-        "set": 3,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The 2026 Trustees Report worsens the depletion timeline (moved up one year vs. prior report) and reform is actively debated via multiple bills, satisfying Band 1. No automatic benefit reduction has been triggered and no legislation enacting cuts has passed any chamber, so Band 2 is not met.",
-        "sources": [
-          "https://www.ssa.gov/oact/tr/2026/",
-          "https://www.congress.gov/bill/119th-congress/senate-bill/4979/text",
-          "https://kohenavocats.com/en/ron-johnson-social-security-proposal-which-statute-cuts-benefits-at-depletion/"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "2026 SSA Trustees Report (ssa.gov/oact/, June 9 2026) projects OASI trust fund depletion in Q4 2032 with ~22% automatic benefit cut if Congress does not act. As of Dec. 7 2026, S.4979 (PROMISE Act) and S.5765 (Stop Scaring Seniors Act) have both only been introduced and referred to the Senate Finance Committee per congress.gov \u2014 no bill has passed either chamber, no cut has been enacted or triggered.",
-        "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "unreachable",
-          "url": "https://www.ssa.gov/oact/tr/2026/"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "dollar_reserve_share",
-        "label": "USD share of FX reserves (%, IMF COFER)",
-        "story": "Gold / de-dollarization",
-        "set": 3,
-        "value": 56.7,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric requires the latest published IMF COFER USD share in percent; that is 56.70% from the 30 Sep 2026 release. No Q3 2026 COFER data has been published, so no update is possible and the prior reading stands unchanged.",
-        "sources": [
-          "https://data.imf.org/en/datasets/IMF.STA:COFER",
-          "https://www.centralbanking.com/central-banks/economics/data/7977210/dollars-share-of-foreign-reserves-fell-slightly-in-q2-imf",
-          "https://coferdata.com/currency/usd"
-        ],
-        "as_of": "2026-Q2 (end-June 2026)",
-        "out_of_range": false,
-        "fact": "IMF COFER release dated 30 September 2026 (data.imf.org/cofer): USD share of allocated global FX reserves was 56.70% at end-June 2026 (Q2 2026), down from 57.18% (57.2%) in Q1 2026. Q3 2026 data release expected December 2026; not yet published as of 2026-12-08.",
-        "dissent": [],
-        "domain": "Sovereigns & the Monetary Order",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "not_found",
-          "url": "https://data.imf.org/en/datasets/IMF.STA:COFER"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "authoritative source"
-        ]
-      },
-      {
-        "id": "china_ppi",
-        "label": "China PPI YoY (%) - large swing either way is worse",
-        "story": "China's price spillover (deflation or cost-push)",
-        "set": 4,
-        "value": 5.7,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric requires the signed NBS-published figure; +5.7% YoY for October 2026 is multiply corroborated across primary and secondary sources. The November 2026 release is scheduled for today (Dec 9, 2026 01:30 GMT) but no confirmed actual has been retrieved, so the October reading remains the latest verifiable official figure.",
-        "sources": [
-          "https://english.news.cn/20261109/cd2a60b2b8f0441dbde2b0d1de9dc45f/c.html",
-          "https://tradingeconomics.com/china/producer-prices-change",
-          "https://www.investing.com/economic-calendar/chinese-ppi-464"
-        ],
-        "as_of": "2026-10",
-        "out_of_range": false,
-        "fact": "China PPI rose +5.7% year-on-year in October 2026, per NBS release dated 9 Nov 2026 (Xinhua/NBS: 'The PPI continued to rise month on month in October'); confirmed by Trading Economics, investing.com, and ccmacro. November 2026 PPI (Dec 9 release) shows no confirmed actual figure in any source as of query time.",
-        "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://tradingeconomics.com/china/producer-prices-change",
-          "matched": "5.7"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "hree_premium",
-        "label": "Ex-China heavy rare-earth price premium (x China)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "value": 17.0,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Dividing the SMM Rotterdam-bonded midpoint (~$3,800/kg) by the China domestic oxide price (~$218/kg) gives ~17.4x, unchanged from the prior reading; the Dec 3 intra-week softening is directionally minor and does not shift the multiple out of the ~17x bin.",
-        "sources": [
-          "https://news.metal.com/newscontent/L47HKC3YQH4CK2WJLBCRTPTPKQQSUPQ6JPE74IQ-rare-earth-oxide-prices-surge-abroad-exceeding-domestic-chinese-levels-by-five-timessmm-analysis",
-          "https://news.metal.com/newscontent/54UUTNZ6N2JJE7MZE4HSYP2CYKHZEDGZ7GHHD5I-rare-earth-prices-drift-lower-dysprosium-and-terbium-pull-back-sharply-while-pr-nd-holds-steady-smm-rare-earth-daily-review",
-          "https://raremetals.net/prices/dysprosium/"
-        ],
-        "as_of": "2026-12-03",
-        "out_of_range": false,
-        "fact": "SMM weekly review (Dec 1 vintage, news.metal.com): dysprosium oxide Rotterdam bonded quoted at $3,400-4,200/kg (mid ~$3,800/kg); China domestic dysprosium oxide ~RMB1,580-1,590/kg (~$218/kg), yielding a midpoint multiple of ~17.4x. Dec 3 SMM daily review notes Chinese dysprosium oxide edged lower by 45,000 yuan/mt and ex-China FOB also 'edged lower' but no new range published, leaving the Dec-1 band as the operative quote.",
-        "dissent": [
-          {
-            "view": "Argus cif Europe index for dysprosium oxide 99.5% at $2,500-3,000/kg (mid ~$2,750/kg) as of ~Oct 2026, implying ~12-13x the China price \u2014 materially lower than SMM Rotterdam bonded quote, likely reflecting fewer/smaller lots and a different basis",
-            "source": "https://mmta.co.uk/export-controls-fracture-ex-china-rare-earth-market/"
-          },
-          {
-            "view": "Platts North America dysprosium oxide at ~$4,100/kg as of Oct 30 2026 vs China $215-220/kg, implying ~19x; Rare Earth Exchanges assessed $2,500-5,500/kg (12-26x range) for late October 2026",
-            "source": "https://discoveryalert.com/analysis/rare-earth-export-controls-china-pause-prices-november-2026/"
-          },
-          {
-            "view": "Adamas Intelligence (Feb 2026) argued European quotes far exceed volume-backed transaction prices and put average actual dysprosium oxide transaction prices at ~$224/kg, implying near-parity with China \u2014 but this predates the mid-2026 export control tightening",
-            "source": "https://rare-earth-mining.com/rare-earth-prices/"
-          }
-        ],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://news.metal.com/newscontent/L47HKC3YQH4CK2WJLBCRTPTPKQQSUPQ6JPE74IQ-rare-earth-oxide-prices-surge-abroad-exceeding-domestic-chinese-levels-by-five-timessmm-analysis",
-          "matched": "17"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "export_controls",
-        "label": "Export-control escalation (0 stable / 1 tightening / 2 retaliation)",
-        "story": "The lithography (ASML) chokepoint",
-        "set": 4,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Both rubric thresholds are met and confirmed by new post-Nov-30 events: US side enacted a fresh BIS package (Dec 3) with entity-list additions and equipment controls (TIGHTENING); China side has MOFCOM No. 63 in force (effective Dec 29) as explicit countermeasure retaliation, and the minerals ban framework remains legally active even while suspended (RETALIATION). Value remains 2.",
-        "sources": [
-          "https://api.finexus.net/api/news/events/6f4296f7-e78e-4911-9d27-810f8c23d99f/html",
-          "https://www.everycrsreport.com/files/2026-12-02_R48642_4669e0b3dfc3d3e41628409ea90b59e7fd8138e3.html",
-          "https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "On Dec 3 2026, BIS implemented sweeping new export controls adding 140 Chinese entities to the Entity List, controlling 24 types of semiconductor manufacturing equipment and 3 software tools, and extending HBM controls (api.finexus.net, Dec 3 2026; CRS R48642, Dec 2 2026). China's MOFCOM Announcement No. 63 (robotics export controls, effective Dec 29) remains in force as enacted retaliation. China's US-targeted critical-minerals ban (gallium, germanium, antimony) remains on the books but suspended through Jan 27 2027 per MOFCOM's Nov 24 extension (Bloomberg/The Star, Nov 24 2026). The MATCH Act targeting ASML DUV servicing is still pending legislation, opposed by the Netherlands (People's Daily/Business Standard, Dec 2-7 2026).",
-        "dissent": [
-          {
-            "view": "One source (api.finexus.net) describes a 'Dec 3 2026' Chinese critical-minerals ban, but cross-referencing Bloomberg, Forbes, and CSIS confirms the original ban dates to Dec 3 2024; as of Nov 24 2026 that ban is suspended through Jan 27 2027 \u2014 not a new Dec 2026 Chinese escalation.",
-            "source": "https://www.bloomberg.com/news/articles/2026-11-24/china-halts-critical-minerals-ban-to-maintain-truce-with-us"
-          }
-        ],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.everycrsreport.com/files/2026-12-02_R48642_4669e0b3dfc3d3e41628409ea90b59e7fd8138e3.html",
-          "matched": "48642"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "trade_actions",
-        "label": "New tariff/anti-dumping actions (0 calm / 1 rising / 2 escalating)",
-        "story": "China's price spillover (deflation or cost-push)",
-        "set": 4,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Five distinct new trade-restrictive measures are confirmed in the trailing 3 months (Sep 1-Dec 8 2026), satisfying the rubric threshold of >=4 new measures; the USTR Section 301 proposal also constitutes a broad tariff round (>=10% across a sector), independently triggering level 2. The truce extension on legacy controls does not offset these new escalatory actions.",
-        "sources": [
-          "https://www.ustr.gov",
-          "https://chinacountermeasures.com/announcements/mofcom-announcement-2026-63/",
-          "https://tradewithworld.com/resources/news/china-mofcom-announcement-62-2026-anti-dumping-duties-pps-japan-us-korea-malaysia-five-years/"
-        ],
-        "as_of": "2026-12-08",
-        "out_of_range": false,
-        "fact": "USTR proposed Section 301 tariffs of up to 20% (potentially 40%) on China across manufacturing sectors on Nov 25 2026 (ustr.gov / Federal Register); MOFCOM No. 63 issued Nov 30 imposes export-control licensing on legged robots/joints/software effective Dec 29 2026; MOFCOM No. 62 extended PPS anti-dumping duties at 23.3-220.9% on US, Japan, Korea, Malaysia effective Dec 1 2026; MOFCOM opened AD probes on EU para-aramid fibre and EU/Japanese ENB on Nov 6 2026; MOFCOM export controls on tunnel-boring machines + adjusted drone/dredger controls took effect Nov 18 2026. US-China truce extended to Jan 10 2027 but new measures continue to accumulate.",
-        "dissent": [
-          {
-            "view": "Some analysts characterise the USTR Nov 25 Section 301 proposal as incremental and within the existing truce framework, noting it 'barely raises existing tariffs on China and will make no difference'; this would argue for a RISING (1) read rather than ESCALATING (2)",
-            "source": "https://www.usnews.com/news/business/articles/2026-11-25/us-plans-to-hike-tariffs-on-china-eu-brazil-and-others-over-subsidized-production"
-          }
-        ],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "not_found",
-          "url": "https://www.ustr.gov"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "truce_status",
-        "label": "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The truce is currently in force but expires Jan 10, 2027, which is 33 days from today \u2014 squarely within the rubric's '90 days or fewer to expiry with no renewal announced' threshold for score 1. No post-Dec 1 event changes this reading.",
-        "sources": [
-          "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
-          "https://www.csis.org/analysis/one-year-after-busan-has-china-kept-its-rare-earth-promises",
-          "https://controlplane.news/article/china-extends-rare-earth-export-control-suspension-january-10/"
-        ],
-        "as_of": "2026-11-09",
-        "out_of_range": false,
-        "fact": "MOFCOM and GAC Announcement No. 58 of 2026 (issued Nov 9, 2026) extended the suspension of Announcements 55-58, 61, 62 of 2025 from Nov 11, 2026 to Jan 10, 2027. As of Dec 8, 2026, no further extension beyond Jan 10, 2027 has been announced; expiry is 33 days away. Source: SMM reporting MOFCOM Announcement No. 58 of 2026 (news.metal.com, Nov 9, 2026), corroborated by CSIS analysis 'One Year After Busan' (csis.org, ~Nov 14, 2026) confirming 'the broader U.S.-China trade truce set to expire on January 10, 2027' with no renewal announced.",
-        "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "license_flow",
-        "label": "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Announcement No. 18 imposes case-by-case licensing on the most commercially significant magnet grades (SmCo and Dy/Tb-NdFeB), meeting the rubric 1 criterion of 'case-by-case or whitelist licensing.' Processing times routinely exceed 30 days (often months per Reuters/MERICS/JETRO), confirming rubric 1 on the processing-time criterion as well; there is no evidence of categorical country/sector denial or suspension of licensing that would trigger rubric 2.",
-        "sources": [
-          "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
-          "https://carraglobe.com/china-rare-earth-export-controls-2026/",
-          "https://www.mainrichinternational.com/resources/articles/trump-xi-summit-september-2026-rare-earth-magnet-export-controls"
-        ],
-        "as_of": "2026-12-08",
-        "out_of_range": false,
-        "fact": "MOFCOM & GACC Announcement No. 58 of 2026 (issued Nov 9, 2026; confirmed by SMM and CarraGlobe update of Dec 2, 2026) extended the suspension of 2025 Announcements 55-58, 61, and 62 from Nov 11, 2026 to Jan 10, 2027. Announcement No. 18 (Apr 4, 2025) case-by-case licensing on seven MHREEs and Tb/Dy-bearing NdFeB magnets was never suspended and remains in force. Processing times run 45 working days per Decree 792 Art. 17 but actual approvals have often taken months; Reuters (Sep 4, 2026) reported some US firms waited >6 months. No functioning blanket/general licence model exists; the narrow general licences issued to three named magnet makers in late 2025 are reported to lapse around Dec 2026 (Mainrich/RadialMagnet Nov 2026).",
-        "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": {
-          "second_value": 1,
-          "agree": true,
-          "by": "asi1",
-          "provider": "asi1"
-        },
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "second read agreed"
-        ]
-      },
-      {
-        "id": "fab_concentration",
-        "label": "Single-point concentration (0 easing / 1 high / 2 extreme)",
-        "story": "The lithography (ASML) chokepoint",
-        "set": 4,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "No operational overseas <=3nm fab exists as of December 2026 \u2014 Arizona Phase 2 is in equipment installation with HVM targeted Q3 2027, and Japan JASM 3nm targets December 2028; outside-Taiwan share of <=3nm capacity is effectively 0%, well below the <10% threshold, satisfying rubric level 2 (EXTREME).",
-        "sources": [
-          "https://arizonaai.com/companies/tsmc",
-          "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
-          "https://www.techtimes.com/articles/329216/20261019/japan-clears-tsmc-kumamoto-3nm-chip-production-euv-scarcity-caps-output-6000-wafers.htm"
-        ],
-        "as_of": "2026-10-15",
-        "out_of_range": false,
-        "fact": "TSMC Fab 21 Phase 2 Arizona (N3/3nm): 'Built; tools being installed' per arizonaai.com citing TSMC company-reported data (2026-11-25); TSMC Q3 2026 earnings call (Oct 15 2026) confirmed volume production target Q3 2027. Japan JASM Kumamoto Fab 2 3nm certified by METI Oct 16 2026, production December 2028. Arizona leading-edge share '<5%' (Asia Tech Macro, mid-2026); TSMC holds ~90% of leading-edge production (TrendForce/averroes.ai Q2-Q3 2026), with ~85% of global leading-edge capacity in Taiwan. Zero <=3nm wafers produced outside Taiwan as of Dec 2026.",
-        "dissent": [
-          {
-            "view": "Some sources cite planned Arizona 3nm capacity at ~25% of global N3 when 'fully ramped' (policyrisk.com) and TSMC gigafab long-term target of 30% of <=2nm in Arizona (Wikipedia/TSMC July 2025 statement), but these are forward-looking projections for 2029-2030, not current operational capacity.",
-            "source": "https://policyrisk.com/supplymap/facility/tsmc-fab21-arizona-ph2"
-          },
-          {
-            "view": "By 2030, Taiwan projected at ~85% of TSMC capacity with US comprising remaining 15% (Taiwan Ministry of Economic Affairs, Jan 2026 paper) \u2014 a future-state projection not current.",
-            "source": "https://www.taiwanembassy.org/uploads/sites/86/2026/01/29012026_Final5.pdf"
-          }
-        ],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "taiwan_tension",
-        "label": "Taiwan / cross-strait tension (0 calm / 1 elevated / 2 crisis)",
-        "story": "The lithography (ASML) chokepoint",
-        "set": 4,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Post-Nov-28 activity shows persistent median-line crossings and coast guard pressure but no new named large-scale drill, blockade rehearsal, or kinetic clash; the Dec 4-5 sortie spike (23 aircraft) is assertive but falls below the rubric threshold for a new large-scale drill event and no PLA exercise declaration was issued. Rubric level 1 (Elevated) is confirmed.",
-        "sources": [
-          "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59433",
-          "https://www.aninews.in/news/world/asia/taiwan-detects-3-pla-aircraft-sorties-6-plan-vessels-near-its-territory20261207080420/",
-          "https://focustaiwan.tw/politics/202612010012"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "Taiwan MND official X post (Dec 7, 2026): 3 PLA aircraft sorties, 6 PLAN vessels, 2 official ships detected around Taiwan up until 6 a.m. Dec 7; 2/3 sorties crossed the median line into Taiwan's northern ADIZ. The highest post-Nov-28 spike was Dec 4-5 (23 sorties, 18 crossing median line, 9 PLAN ships) with no named exercise declared. Coast Guard conducted 'law enforcement patrols' east of Taiwan on Dec 1. Taiwan MND Dec 1 confirmed no signs of large-scale PLA drill preparation. Sources: Taiwan MND X/@MoNDefense Dec 7 2026 (via ANI/wisevoter); Focus Taiwan/CNA Dec 1 2026; wisevoter Dec 5 2026.",
-        "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": {
-          "second_value": 1,
-          "agree": true,
-          "by": "asi1",
-          "provider": "asi1"
-        },
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "second read agreed"
-        ]
-      },
-      {
-        "id": "re_blacklist",
-        "label": "US domestic RE producer blacklist (0 none / 1 entity-specific ban / 2 sector-wide ban)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "Two named US rare-earth producers carry active entity-specific designations under MOFCOM Announcement 23/2026; Benchmark Minerals explicitly characterises this as 'entity-specific rather than a blanket restriction on rare earth exports to the US', mapping squarely to rubric value 1 and not 2.",
-        "sources": [
-          "https://www.aihorizonnetwork.com/blog/china-rare-earth-export-controls-timeline",
-          "https://earthrarest.com/china-rare-earth-export-controls-timeline/",
-          "https://source.benchmarkminerals.com/article/china-targets-us-rare-earth-and-defence-linked-entities-with-dual-use-export-ban"
-        ],
-        "as_of": "2026-10-16",
-        "out_of_range": false,
-        "fact": "MOFCOM Announcement No. 23 of 2026 (22 June 2026) added MP Materials Corp. and USA Rare Earth, Inc. among 10 named US entities to China's Export Control List, prohibiting supply of China-origin dual-use items to those firms. aihorizonnetwork.com timeline (status as of 16 October 2026) records the listing as 'In force'; no delisting or removal announcement has been published.",
-        "dissent": [],
-        "domain": "Geoeconomics & Trade Weapons",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "ai_power_pressure",
-        "label": "AI power-demand pressure (0 easing / 1 tight / 2 acute)",
-        "story": "AI power & the grid bottleneck",
-        "set": 5,
-        "value": 1,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The energization pause blocking ~6,608 MW of large data-center load continues with the next decision gate (Dec 10 filing, Dec 17 PUCT meeting) still ahead \u2014 this is a confirmed queue/approval blockage with projects explicitly delayed for power-process reasons, satisfying rubric level 1. No forced curtailment of operating load or declared grid emergency has been reported, so level 2 is not warranted.",
-        "sources": [
-          "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf",
-          "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/",
-          "https://build.inc/insights/what-is-ercot-batch-zero-dec-10-audit"
-        ],
-        "as_of": "2026-12-08",
-        "out_of_range": false,
-        "fact": "ERCOT's energization pause for new \u226575 MW data-center and crypto loads remains in force as of Dec 8, 2026, blocking 17 large loads (~6,608 MW); ERCOT has not yet filed the Batch Zero Eligibility Verification Report or Community Impact Review Report (due Dec 10), and no ERCOT market notice, PUCT order, or on-the-record statement lifting the pause has been issued. Source: ERCOT Board Item 14 Batch Zero Update (Sep 2026); Gibson Dunn updated advisory (Dec 1, 2026); build.inc Dec 2 2026.",
-        "dissent": [
-          {
-            "view": "Governor-elect Hinojosa has stated she will issue a broader moratorium on all data center approvals pending new legislative protections, which could escalate to a more formal moratorium beyond Abbott's audit-based pause \u2014 but this order has not yet been issued as of Dec 8.",
-            "source": "https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "not_found",
-          "url": "https://www.ercot.com/files/docs/2026/09/11/14-Batch-Zero-Update.pdf"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "C",
-        "evidence_why": [
-          "recent evidence"
-        ]
-      },
-      {
-        "id": "china_export_curbs",
-        "label": "China fertilizer export curbs (0 lifted / 1 in place / 2 tightened)",
-        "story": "Food & fertilizer fragility",
-        "set": 5,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The phosphate (DAP/MAP) export ban, originally set March 14-Aug 31 2026, has not been lifted post-August and no customs clearances are being accepted; restrictions are confirmed still in force through end-2026 with Argus projecting May 2027 restart \u2014 this is a continuation of existing quotas/suspensions (rubric = 1). The MOFCOM No. 53 administrative transition of phosphate rock from quota-suspension to license management for 2027 is not a new product addition or lower quota but a housekeeping change; urea remains under quota (not banned), so no NEW or broadened restriction was introduced in the trailing 3 months post-2026-11-27 to trigger rubric = 2.",
-        "sources": [
-          "https://www.sphericalinsights.com/news/cheaper-fertilizer-worse-affordability-why-falling-world-prices-are-not-helping-farmers-2026",
-          "https://prosperousamerica.org/chinas-fertilizer-export-restrictions-are-still-in-place-and-harming-american-agriculture/",
-          "https://www.alinegpt.com/en/news/november-2026-foreign-trade-regulations"
-        ],
-        "as_of": "2026-11-25",
-        "out_of_range": false,
-        "fact": "Sphericalinsights.com (Nov 25, 2026): 'China's phosphate fertilizer exports have fallen close to zero in 2026, compared with approximately 5.3 million metric tons in 2025' due to export restrictions still in force; Prosperousamerica.org (Nov 10, 2026, citing Oilchem/Argus): Sep 2026 DAP = 0 MT, agricultural MAP = 0 MT exported; Argus forecasts no phosphate restart until May 2027. MOFCOM Announcement No. 53 of 2026 (Nov 2026): phosphate rock export quota management suspended into 2027, replaced by export license management. Urea: limited exports resumed under quota system (WTO Blog, Jul 10, 2026), with annual quota ~3.3 Mt (ChemNet); urea export controls remain full-year per ChemNet Q1 2026 summary.",
-        "dissent": [],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.sphericalinsights.com/news/cheaper-fertilizer-worse-affordability-why-falling-world-prices-are-not-helping-farmers-2026",
-          "matched": "5.3"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "dc_moratoria",
-        "label": "Data-center moratoria / backlash (0 none / 1 spreading / 2 widespread)",
-        "story": "AI power & the grid bottleneck",
-        "set": 5,
-        "value": 2,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The rubric's value=2 threshold requires either a statewide moratorium enacted or >10 jurisdictions with enacted pauses; both are massively exceeded \u2014 NY has a confirmed operative statewide moratorium by executive order, Oregon has multiple statewide-level pauses in force, and enacted local pauses now exceed 1,329 across 49 states. No post-Nov-22 event changes the rubric outcome; the count has grown further with new local votes on Nov 3 and Dec 1\u20133, 2026.",
-        "sources": [
-          "https://www.electricchoice.com/datacenters/moratoriums/",
-          "https://fractracker.org/2026/12/data-center-moratoriums-bans-ordinances/",
-          "https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/"
-        ],
-        "as_of": "2026-12-07",
-        "out_of_range": false,
-        "fact": "electricchoice.com (updated ~Dec 3, 2026): '1,329 data center moratoriums currently in force across 49 states'; FracTracker (Nov 17, 2026): '3 statewide pauses enacted in New York, Oregon, and Texas' (Texas since lifted); NY EO 62 (Jul 14, 2026) and Oregon DEQ/land directives (Sep 8\u2013Oct 9, 2026, through Jul 1, 2027) remain in force; Arizona HB 4168 (signed Jun 13, 2026) enacts 3-year tax incentive moratorium; at least 7 states enacted partial moratoriums in 2026 per Ballotpedia (Dec 3, 2026).",
-        "dissent": [
-          {
-            "view": "No state has enacted a statewide moratorium by statute as of October 2026; NY action is executive, not legislative (Quorum, Oct 26, 2026 review)",
-            "source": "https://www.quorum.us/policy-pulse/quorum-tracked-486-data-center-measures-in-2025-2026-only-42-became-law/"
-          },
-          {
-            "view": "Oregon lacks authority for a statewide moratorium on private land; governor's directives cover only state land and DEQ permits, not all private development",
-            "source": "https://dmnews.com/dmn-oregons-governor-just-froze-all-data-center-deals-on-state-owned-land-through-july-2027-and-endorsed-a-full-statewide-ban-admitting-her-office-lacks-the-authority-to-enact-one-without-the-legislat/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.electricchoice.com/datacenters/moratoriums/",
-          "matched": "1329"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "copper_deficit_timing",
-        "label": "Deficit timing (0 surplus / 1 balanced / 2 deficit)",
-        "story": "Copper & the electrification deficit",
-        "set": 5,
-        "value": 0,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The ICSG October 2026 forecast of a +104,000 t refined surplus for 2026 unambiguously exceeds the +100 kt surplus threshold, placing it in band 0 (SURPLUS) under the rubric. No post-14 Oct 2026 ICSG update has been issued to alter this reading.",
-        "sources": [
-          "https://qmines.com.au/is-copper-a-good-investment/copper-shortage/",
-          "https://discoveryalert.com/analysis/copper-deficit-surplus-icsg-iea-forecast-november-2026/",
-          "https://theoregongroup.com/latest-news/coppers-104000-tonne-surplus-masks-continued-mine-supply-constraint/"
-        ],
-        "as_of": "2026-10-14",
-        "out_of_range": false,
-        "fact": "ICSG biannual Copper Market Forecast issued 14 October 2026: global refined copper market surplus of ~104,000 metric tonnes in 2026, widening to ~368,000 mt in 2027. Source: qmines.com.au citing ICSG 14 Oct 2026; discoveryalert.com (Nov 2026); theoregongroup.com (Oct 2026).",
-        "dissent": [
-          {
-            "view": "Wood Mackenzie (22 Oct 2026) sees a 460,000 t refined copper deficit outside the US for 2026 \u2014 a different geographic/scope definition than ICSG's global refined balance",
-            "source": "https://discoveryalert.com/analysis/critical-minerals-demand-copper-rare-earths-november-2026/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://qmines.com.au/is-copper-a-good-investment/copper-shortage/",
-          "matched": "104,000"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "drought_chip_farm",
-        "label": "Drought in a chip/farm hub (0 none / 1 emerging / 2 acute)",
-        "story": "Water - the underpriced input",
-        "set": 5,
-        "value": 0,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "No D2+ (severe or worse) drought exists in any Southwest chip or farm hub county, and no water-rationing or production-curtailment order is in force in Taiwan or the US Southwest; all rubric thresholds for 1 or 2 are unmet. Conditions are equal to or better than the Nov 24 baseline reading of 0.",
-        "sources": [
-          "https://droughtmonitor.unl.edu/",
-          "https://www.drought.gov/sector-outlooks/southern-california-drought-early-warning-outlook-december-3-2026",
-          "https://www.western-water.com/2026/12/05/western-drought-eases-as-pacific-storms-bring-rain-snow/"
-        ],
-        "as_of": "2026-12-01",
-        "out_of_range": false,
-        "fact": "USDM map valid Dec 1 2026 (released Dec 3 2026, droughtmonitor.unl.edu): drought eliminated in Southern California; NASA SPoRT-LIS soil moisture high across CA, NV, UT, AZ, NM; Lower Colorado River Basin snowpack at 144% of historical median; no D2-D4 in Southwest chip/farm hub counties. Taiwan: 22 reservoirs at 59.2% full as of Oct 22 2026 (reservoirs.earth/taiwan), 0.0% of Taiwan in severely dry or worse category, no rationing orders reported.",
-        "dissent": [],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://droughtmonitor.unl.edu/",
-          "matched": "0"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "fao_food_trend",
-        "label": "Food-price trend (0 falling / 1 elevated / 2 spiking)",
-        "story": "Food & fertilizer fragility",
-        "set": 5,
-        "value": 1,
-        "confidence": "high",
-        "applied": true,
-        "note": "applied",
-        "rationale": "MoM decline of -1.3% and YoY gain of +5.4% place this squarely in band 1 (ELEVATED): index is not down YoY (ruling out 0) and the MoM move is well below the +5% or 3-month +10% thresholds required for band 2.",
-        "sources": [
-          "https://www.fao.org/worldfoodsituation/foodpricesindex/",
-          "https://reliefweb.int/report/world/fao-food-price-index-declines-november-led-maize-and-sugar-prices",
-          "https://tradingeconomics.com/world/food-price-index/news/607030"
-        ],
-        "as_of": "2026-11-30",
-        "out_of_range": false,
-        "fact": "FAO Food Price Index averaged 132.0 points in November 2026, down 1.3% MoM from revised October level of ~133.7, but still up 5.4% YoY vs November 2025. Source: FAO, released 4 December 2026 (fao.org/worldfoodsituation/foodpricesindex).",
-        "dissent": [],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/",
-          "matched": "132"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "new_event: FAO released November 2026 FFPI on 4 December 2026 showing 132.0 points (-1.3% MoM, +5.4% YoY); rubric outcome unchanged at 1 but load-bearing fact updated to November data.",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
-        "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
-        ]
-      },
-      {
-        "id": "interconnection_months",
-        "label": "Grid interconnection wait (months)",
-        "story": "AI power & the grid bottleneck",
-        "set": 5,
-        "value": 61.0,
-        "confidence": "medium",
-        "applied": true,
-        "note": "applied",
-        "rationale": "The latest LBNL primary source (June 2026, covering through end-2025) directly reports a median IR-to-COD of 61 months for the 2025 cohort; this is the rubric's target metric and maps mechanically to a value of 61. No newer LBNL edition has been published as of 2026-12-08, so the reading is unchanged.",
-        "sources": [
-          "https://emp.lbl.gov/queues",
-          "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf",
-          "https://emp.lbl.gov/publications/queued-2026-edition-characteristics"
-        ],
-        "as_of": "2025-12-31",
-        "out_of_range": false,
-        "fact": "LBNL Queued Up 2026 Edition (emp.lbl.gov/queues, PDF June 2026, data through end of 2025): 'The median project built in 2025 took 61 months from the interconnection request to commercial operations, compared to 36 months in 2015 and 22 months in 2008.'",
-        "dissent": [
-          {
-            "view": "interconnectionqueues.com reports the precise unrounded figure as 60.8 months (n=294 projects) from LBNL Queued Up 2026 data workbook tab 37, vs. the rounded 61 months cited in the LBNL slide deck",
-            "source": "https://interconnectionqueues.com/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
-        "crosscheck": null,
-        "parse": null,
-        "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf",
-          "matched": "61"
-        },
-        "stale_guard": null,
-        "reversal_guard": null,
-        "pending": null,
-        "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
-        "evidence_why": [
-          "authoritative source",
-          "number verified at source"
         ]
       },
       {
@@ -3595,44 +3214,32 @@
         "story": "Water - the underpriced input",
         "set": 5,
         "value": 2,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "At 27% of active capacity, Lake Mead is below the rubric's 30% CRITICAL threshold; the rubric assigns value=2 for storage <30% of capacity. No material change from the Nov 29 reading (27.1%); conditions remain unchanged.",
-        "sources": [
-          "https://www.usbr.gov/lc/region/g4000/weekly.pdf",
-          "https://reservoirbench.com/lake-mead/",
-          "https://lakelevelnow.com/lake/lake-mead/"
-        ],
-        "as_of": "2026-12-07",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Lake Mead elevation 1,041.56 ft, storage 7,085,000 acre-feet, 27% of USBR active capacity (26,120,000 AF basis) as of December 6-7, 2026. Source: USBR Lower Colorado Weekly Hydrologic Update, December 7, 2026 (usbr.gov/lc/region/g4000/weekly.pdf) and reservoirbench.com via USBR RISE API.",
-        "dissent": [
-          {
-            "view": "lakelevelnow.com reports 24% full at 1,041.3 ft on Dec 2, 2026, using a different capacity basis than USBR's 26,120,000 AF; the elevation is consistent but the percentage differs due to capacity denominator.",
-            "source": "https://lakelevelnow.com/lake/lake-mead/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://reservoirbench.com/lake-mead/",
-          "matched": "1041.56"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
         ]
       },
       {
@@ -3641,44 +3248,32 @@
         "story": "Copper & the electrification deficit",
         "set": 5,
         "value": 2,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "Two top-5-by-output copper mines \u2014 Grasberg (#2 globally) and Kamoa-Kakula (#4-5 globally) \u2014 both have confirmed, ongoing production cuts still active as of the most recent quarterly reports (Oct-Nov 2026), with institutional forecasts (CITIC Securities, Sprott) citing a 2026 copper market deficit driven by these disruptions; this meets the rubric threshold of >=2 major mines disrupted with lost output large enough for institutions to forecast a market deficit.",
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/0000831259/000083125926000043/fcx_261002.htm",
-          "https://indonesiabusinesspost.com/7763/energy-and-resources/freeport-targets-820-million-pounds-of-copper-as-grasberg-recovers-from-mudslide",
-          "https://investingnews.com/ivanhoe-mines-issues-2026-third-quarter-financial-results-overview-of-operations-and-exploration-activities/"
-        ],
-        "as_of": "2026-11-03",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "Grasberg (Freeport/PTFI): 2026 full-year copper production plan ~0.8 billion lbs (~363,000 t), vs ~1.5bn lbs pre-incident; Q3 2026 output 249mn lbs vs 311mn lbs YoY; full restart to early 2028 (Freeport 8-K Oct 27 2026, sec.gov). Kamoa-Kakula (Ivanhoe): 2026 full-year production revised to ~290,000 t of saleable copper vs original 380,000-420,000 t guidance; YTD Q3 2026: 212,146 t (Ivanhoe Q3 2026 results, investingnews.com, Nov 3 2026).",
-        "dissent": [
-          {
-            "view": "One source (farmonaut.com) cites 9M 2026 Indonesia production of 549mn lbs, suggesting Grasberg is recovering faster than the prior 95mn lbs Q3 figure cited in the Nov-29 reading \u2014 the earlier Q3 figure was likely a quarterly not cumulative number; the current consensus remains that 2026 output is ~700-820mn lbs, well below the ~1.5bn lb norm",
-            "source": "https://farmonaut.com/mining/grasberg-copper-gold-mine-7-key-insights-for-2026"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "verified",
-          "url": "https://indonesiabusinesspost.com/7763/energy-and-resources/freeport-targets-820-million-pounds-of-copper-as-grasberg-recovers-from-mudslide",
-          "matched": "0.8"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "A",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
-          "recent evidence",
-          "number verified at source"
+          "recent evidence"
         ]
       },
       {
@@ -3687,40 +3282,31 @@
         "story": "Water - the underpriced input",
         "set": 5,
         "value": 2,
-        "confidence": "medium",
+        "confidence": "error",
         "applied": true,
-        "note": "applied",
-        "rationale": "A head-of-government explicit war threat tied to a river/dam (Shehbaz Sharif, 26 Sep 2026, 73 days ago) combined with the ongoing confirmed IWT abeyance (MEA, 21 Nov 2026) satisfies the rubric's Level 2 criteria: explicit threat of war by a head of government tied to a river within the last 90 days, with the underlying treaty suspension still in force.",
-        "sources": [
-          "https://dailypioneer.com/india/india-says-no-change-in-indus-waters-treaty-position-amid-pakistani-ministers-delhi-visit",
-          "https://www.aljazeera.com/news/2026/8/31/india-rejects-hague-court-order-to-restore-indus-waters-pact-with-pakistan",
-          "https://www.iiss.org/online-analysis/online-analysis/2026/11/fragile-indiapakistan-ties/"
-        ],
-        "as_of": "2026-11-21",
+        "note": "agent error, kept prior: HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "rationale": "",
+        "sources": [],
+        "as_of": "2026-12-15",
         "out_of_range": false,
-        "fact": "India's MEA confirmed on 21 November 2026 that its position on the Indus Waters Treaty 'remains unchanged' \u2014 the treaty stays in abeyance (Daily Pioneer / MEA spokesperson Randhir Jaiswal, 21 Nov 2026). The anchor war-threat event \u2014 Pakistan PM Shehbaz Sharif's UNGA statement on 26 Sep 2026 that any attempt to stop or divert Pakistan's Indus share 'will be treated as an act of war' \u2014 is 73 days old as of 8 Dec 2026, still within the 90-day rubric window. The PCA ruled 31 Aug 2026 that India's abeyance is unlawful; India rejected the ruling.",
-        "dissent": [
-          {
-            "view": "IISS (Nov 2026) notes India is not currently physically capable of immediately cutting off western river flows to Pakistan, and no actual water cut-off has been executed \u2014 suggesting the physical impact criterion for Level 2 is not yet met on the infrastructure dimension.",
-            "source": "https://www.iiss.org/online-analysis/online-analysis/2026/11/fragile-indiapakistan-ties/"
-          }
-        ],
-        "domain": "Physical & Resource Limits",
+        "fact": "",
+        "dissent": [],
+        "domain": "",
         "crosscheck": null,
         "parse": null,
         "vintage": null,
-        "citecheck": {
-          "verdict": "skipped"
-        },
+        "citecheck": null,
         "stale_guard": null,
         "reversal_guard": null,
         "pending": null,
         "change_reason": "",
-        "tier": "ok",
-        "why": [],
-        "evidence": "B",
+        "tier": "act",
+        "why": [
+          "low confidence / error - prior kept",
+          "no sources"
+        ],
+        "evidence": "C",
         "evidence_why": [
-          "authoritative source",
           "recent evidence"
         ]
       }
@@ -3730,23 +3316,23 @@
     "live_ok": 19,
     "live_total": 19,
     "fell_back": 0,
-    "agent_last": "2026-12-08",
-    "agent_days_ago": 3,
-    "agent_flags": 9,
+    "agent_last": "2026-12-15",
+    "agent_days_ago": 0,
+    "agent_flags": 45,
     "offline": false,
     "carried": [],
     "held": [],
     "portwatch": {
-      "ok": 2,
+      "ok": 0,
       "total": 2,
-      "as_of": "2026-12-06"
+      "as_of": null
     },
     "ledger_ok": true
   },
   "aggregates_trend": {
     "overall": {
       "prev": 7.7,
-      "since": "2026-12-04",
+      "since": "2026-12-08",
       "change": -0.2,
       "crosses_methodology": false,
       "ref_version": "3.1",
@@ -3796,7 +3382,7 @@
             "label": "WTI crude oil (USD/bbl, CL=F)",
             "story": "Sea lanes & undersea cables",
             "band": 0,
-            "value": 76.95
+            "value": 77.31
           }
         ]
       },
@@ -3818,7 +3404,7 @@
             "label": "US high-yield OAS (%, \u2248310bps)",
             "story": "Private credit's opaque expansion",
             "band": 0,
-            "value": 3.76
+            "value": 3.8
           }
         ]
       },
@@ -3840,7 +3426,7 @@
             "label": "WTI crude oil (USD/bbl, CL=F)",
             "story": "Sea lanes & undersea cables",
             "band": 0,
-            "value": 76.95
+            "value": 77.31
           }
         ]
       }
@@ -4289,8 +3875,8 @@
       {
         "id": "vix",
         "label": "VIX",
-        "value": 26.23,
-        "as_of": "2026-12-10",
+        "value": 23.25,
+        "as_of": "2026-12-11",
         "unit": "",
         "note": "Expected US stock-market volatility - the most-watched fear gauge. Calm markets usually sit below ~20.",
         "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -4299,7 +3885,7 @@
         "id": "curve",
         "label": "10y-2y curve",
         "value": 0.14,
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "unit": "pp",
         "note": "10-year minus 2-year Treasury yield. A negative (inverted) reading has historically preceded US recessions - with long and variable lags.",
         "url": "https://fred.stlouisfed.org/series/T10Y2Y"
@@ -4307,8 +3893,8 @@
       {
         "id": "hy_oas",
         "label": "High-yield spread",
-        "value": 3.76,
-        "as_of": "2026-12-10",
+        "value": 3.8,
+        "as_of": "2026-12-11",
         "unit": "pp",
         "note": "The extra yield markets demand to lend to risky companies - the market's own price of credit stress. Calm is roughly below ~4.",
         "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
@@ -4339,60 +3925,14 @@
     "readings": {
       "hormuz": {
         "name": "Strait of Hormuz",
-        "avg7": 2.7,
-        "baseline": 67.04,
-        "ratio": 0.04,
-        "as_of": "2026-12-06",
-        "days": 7
+        "error": "Unable to perform query. Too many requests."
       },
       "bab_el_mandeb": {
         "name": "Bab el-Mandeb (Red Sea)",
-        "avg7": 30.0,
-        "baseline": 66.0,
-        "ratio": 0.455,
-        "as_of": "2026-12-06",
-        "days": 7
+        "error": "Unable to perform query. Too many requests."
       }
     },
-    "applied": {
-      "hormuz_redsea_status": {
-        "value": 2,
-        "agent_value": 2,
-        "as_of": "2026-12-06",
-        "readings": {
-          "hormuz": {
-            "name": "Strait of Hormuz",
-            "avg7": 2.7,
-            "baseline": 67.04,
-            "ratio": 0.04,
-            "as_of": "2026-12-06"
-          },
-          "bab_el_mandeb": {
-            "name": "Bab el-Mandeb (Red Sea)",
-            "avg7": 30.0,
-            "baseline": 66.0,
-            "ratio": 0.455,
-            "as_of": "2026-12-06"
-          }
-        },
-        "note": "Strait of Hormuz 2.7 ships/day vs 67 normal (4%); Bab el-Mandeb (Red Sea) 30 ships/day vs 66 normal (46%). Source: International Monetary Fund, PortWatch"
-      },
-      "hormuz_fertilizer": {
-        "value": 2,
-        "agent_value": 2,
-        "as_of": "2026-12-06",
-        "readings": {
-          "hormuz": {
-            "name": "Strait of Hormuz",
-            "avg7": 2.7,
-            "baseline": 67.04,
-            "ratio": 0.04,
-            "as_of": "2026-12-06"
-          }
-        },
-        "note": "Strait of Hormuz 2.7 ships/day vs 67 normal (4%). Source: International Monetary Fund, PortWatch"
-      }
-    }
+    "applied": {}
   },
   "edition": {
     "id": "2026",
@@ -4402,7 +3942,7 @@
     "revision": 1,
     "pdf": "briefs/Global_Macro_Intelligence_Brief_2026.pdf",
     "html": null,
-    "next": "due now (quarterly: 6 stories changed band; overall moved 1.2; stories at High went 6 -> 9)",
+    "next": "due now (quarterly: 6 stories changed band; overall moved 1.0; stories at High went 6 -> 9)",
     "n_stories": 21
   }
 }

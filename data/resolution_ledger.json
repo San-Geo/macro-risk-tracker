@@ -59,9 +59,10 @@
       },
       "auto_grade": {
         "status": "error",
-        "error": "grader reply was not valid JSON",
-        "attempts": 3,
-        "graded_on": "2026-11-02"
+        "error": "HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "attempts": 1,
+        "grader_version": 2,
+        "graded_on": "2026-12-15"
       }
     },
     {
@@ -73,7 +74,7 @@
       "open_level": 7,
       "peak_level": 8,
       "peak_date": "2026-07-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "30-year JGB yield (%): 3.937 (band 2)",
@@ -100,7 +101,7 @@
       "open_level": 8,
       "peak_level": 8,
       "peak_date": "2026-07-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "Direct-lending default rate (%): 6.0 (band 2)",
@@ -257,7 +258,7 @@
       "open_level": 7,
       "peak_level": 8,
       "peak_date": "2026-09-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "Hormuz/Red Sea status (0 open / 1 contested / 2 closed): 2 (band 2)",
@@ -304,131 +305,11 @@
         ]
       },
       "auto_grade": {
-        "status": "needs_owner",
-        "reason": "the two agents disagree (materialized vs faded)",
-        "rubric_version": "1.0",
-        "independent": true,
-        "graded_on": "2026-11-02",
-        "primary": {
-          "grade": "materialized",
-          "timing": "lead",
-          "confidence": "medium",
-          "tests": [
-            {
-              "id": "M1",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M2",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M3",
-              "kind": "M",
-              "met": true,
-              "onset": "2026-08-27",
-              "evidence": "On July 30, 2026 the President issued a Defense Production Act Section 101 Presidential Determination on recoverable critical minerals including rare-earth permanent magnets, and Commerce issued a DPAS Directive Allocation Order effective August 27, 2026 through August 27, 2027, explicitly finding s",
-              "source": "https://www.federalregister.gov/documents/2026/08/06/2026-16078/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
-            },
-            {
-              "id": "C1",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C2",
-              "kind": "C",
-              "met": true,
-              "onset": "2026-04-01",
-              "evidence": "Official and industry reporting throughout 2026 documented Chinese export licence delays with EU approval rates below 25%, while China's rare earth exports fell 9.6% year-on-year in January\u2013September 2026 and no major production stoppage was confirmed within the window.",
-              "source": "https://www.technology.org/2026/10/19/china-rare-earth-export-pause-november-10/"
-            },
-            {
-              "id": "C3",
-              "kind": "C",
-              "met": true,
-              "onset": "2026-06-22",
-              "evidence": "China's MOFCOM Announcement 23 (June 22, 2026) named MP Materials and USA Rare Earth among 10 US entities banned from receiving Chinese-origin dual-use exports in connection with rare earths and magnets, with the ban still in force throughout the evaluation window.",
-              "source": "https://source.benchmarkminerals.com/article/china-targets-us-rare-earth-and-defence-linked-entities-with-dual-use-export-ban"
-            }
-          ],
-          "summary": "No new broad rare-earth export ban or production stoppage was confirmed within the window; however, the US invoked DPA allocation authority for rare-earth magnets in August 2026, named-firm export bans remained in force, and licence delays were well-documented. The suspension of October 2025 controls was extended to January 2027 at the Washington Trump-Xi summit, relieving acute-denial pressure.",
-          "note": "China extended its export-control suspension to January 2027 at the Washington summit, while the US formally invoked Defense Production Act powers over rare-earth magnet scarcity in August 2026.",
-          "validation": [],
-          "by": "claude-sonnet-4-6",
-          "provider": "anthropic"
-        },
-        "check": {
-          "grade": "faded",
-          "timing": null,
-          "confidence": "low",
-          "tests": [
-            {
-              "id": "M1",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M2",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M3",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C1",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C2",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C3",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            }
-          ],
-          "summary": "No event matching any test could be sourced in the window: China's Oct-2025 expanded rare-earth controls stayed suspended under the Nov-2025 one-year truce, with licence flow slowing but not freezing, and no new denial, manufacturer stoppage, emergency release, 5x premium, 30 percent export drop or company listing could be verified. Under the evidence rules, unsourced conditions cannot be marked m",
-          "note": "China's expanded rare-earth controls remained suspended through the window; licences flowed slowly, with no manufacturer stoppages, emergency releases, 5x price premiums or company listings recorded.",
-          "validation": [],
-          "by": "asi1",
-          "provider": "asi1"
-        }
+        "status": "error",
+        "error": "HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "attempts": 1,
+        "grader_version": 2,
+        "graded_on": "2026-12-15"
       }
     },
     {
@@ -461,115 +342,11 @@
         ]
       },
       "auto_grade": {
-        "status": "needs_owner",
-        "reason": "the two agents disagree (contained vs faded)",
-        "rubric_version": "1.0",
-        "independent": true,
-        "graded_on": "2026-10-19",
-        "primary": {
-          "grade": "contained",
-          "timing": null,
-          "confidence": "medium",
-          "tests": [
-            {
-              "id": "M1",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M2",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M3",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C1",
-              "kind": "C",
-              "met": true,
-              "onset": "2026-03-19",
-              "evidence": "China imposed a sweeping fertilizer export ban on MAP, DAP and NK blends effective March 19 2026, with curbs confirmed still in force through the episode window, while the FAO Food Price Index stood only 5.8% above its year-earlier level in September 2026.",
-              "source": "https://www.fao.org/newsroom/detail/fao-food-price-index-rises-in-september-amid-weather-concerns-and-transport-disruptions/en"
-            },
-            {
-              "id": "C2",
-              "kind": "C",
-              "met": true,
-              "onset": "2026-04-01",
-              "evidence": "India expanded fertilizer subsidies to near-double the budgeted amount in response to global supply disruptions, while the Philippines received a USD 1.5 billion ADB package including fuel and fertilizer subsidies, and Nepal ran record government-subsidized fertilizer procurement during the window.",
-              "source": "https://ifdc.org/2026/10/06/fertilizer-crisis-response-bulletin-32-financing-the-response-from-commitments-to-impact/"
-            }
-          ],
-          "summary": "The FAO FFPI rose 5.8% YoY and 1.5% MoM in September 2026, falling short of both materialization thresholds, and no new export bans from two or more major exporters or food-emergency declarations in three or more countries were documented. Fertilizer flows remained disrupted by China export curbs and Strait of Hormuz pressure while the FFPI stayed below 10% YoY, and multiple governments deployed f",
-          "note": "Food and fertilizer stress intensified during the window but stayed below crisis thresholds; disrupted flows and government subsidy responses were the dominant real-world outcome.",
-          "validation": [],
-          "by": "claude-sonnet-4-6",
-          "provider": "anthropic"
-        },
-        "check": {
-          "grade": "faded",
-          "timing": null,
-          "confidence": "low",
-          "tests": [
-            {
-              "id": "M1",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M2",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "M3",
-              "kind": "M",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C1",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            },
-            {
-              "id": "C2",
-              "kind": "C",
-              "met": false,
-              "onset": "",
-              "evidence": "",
-              "source": ""
-            }
-          ],
-          "summary": "No verifiable real-world evidence could be sourced for FAO food-price levels, new exporter bans, food unrest, fertilizer price spikes, or offsetting measures within 2026-09-07 to 2026-10-18. Under the evidence rules, unsourced tests are not met.",
-          "note": "No qualifying events could be independently sourced for the evaluation window; FAO index levels, export curbs, unrest, and fertilizer prices were unverifiable.",
-          "validation": [],
-          "by": "asi1",
-          "provider": "asi1"
-        }
+        "status": "error",
+        "error": "HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "attempts": 1,
+        "grader_version": 2,
+        "graded_on": "2026-12-15"
       }
     },
     {
@@ -581,7 +358,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-09-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "Grid interconnection wait (months): 61 (band 2)",
@@ -606,7 +383,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen): 1 (band 1)",
@@ -632,7 +409,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "China PPI YoY (%) - large swing either way is worse: 3.8 (band 1)",
@@ -654,7 +431,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast): 1 (band 1)",
@@ -676,7 +453,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "Food-price trend (0 falling / 1 elevated / 2 spiking): 1 (band 1)",
@@ -718,7 +495,14 @@
         ]
       },
       "close_level": 6,
-      "brief_crossing": true
+      "brief_crossing": true,
+      "auto_grade": {
+        "status": "error",
+        "error": "HTTP 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.",
+        "attempts": 1,
+        "grader_version": 2,
+        "graded_on": "2026-12-15"
+      }
     },
     {
       "id": "s4_dev_debt-2026-11-16",
@@ -729,7 +513,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-15",
       "status": "open",
       "drivers_at_open": [
         "US 10y real yield (TIPS, %): 2.86 (band 2)",
