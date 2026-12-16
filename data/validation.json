@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:12:32.731642+00:00",
+  "generated": "2026-12-16T20:24:47.171966+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -161,16 +161,6 @@
         "overall_swing": 0.4
       },
       {
-        "id": "move",
-        "label": "MOVE index (Treasury volatility)",
-        "story": "Treasury basis trade (hidden leverage)",
-        "set": 1,
-        "weight": 1.5,
-        "story_swing": 2,
-        "set_swing": 0.3,
-        "overall_swing": 0.1
-      },
-      {
         "id": "peg_deviation",
         "label": "Largest stablecoin max peg deviation (%)",
         "story": "Stablecoins & Treasury demand",
@@ -188,7 +178,7 @@
         "weight": 1.5,
         "story_swing": 1,
         "set_swing": 0.4,
-        "overall_swing": 0.1
+        "overall_swing": 0.0
       },
       {
         "id": "dxy",
@@ -209,6 +199,16 @@
         "story_swing": 1,
         "set_swing": 0.3,
         "overall_swing": 0.4
+      },
+      {
+        "id": "move",
+        "label": "MOVE index (Treasury volatility)",
+        "story": "Treasury basis trade (hidden leverage)",
+        "set": 1,
+        "weight": 1.5,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.3
       },
       {
         "id": "direct_lending_default",
