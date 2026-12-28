@@ -58,11 +58,101 @@
         ]
       },
       "auto_grade": {
-        "status": "error",
-        "error": "grader reply was not valid JSON: ''",
-        "attempts": 2,
+        "status": "needs_owner",
+        "reason": "the two agents disagree (materialized vs contained)",
+        "rubric_version": "1.0",
         "grader_version": 2,
-        "graded_on": "2026-12-21"
+        "check_fallback": false,
+        "independent": true,
+        "graded_on": "2026-12-28",
+        "primary": {
+          "grade": "materialized",
+          "timing": "lead",
+          "confidence": "high",
+          "tests": [
+            {
+              "id": "M1",
+              "kind": "M",
+              "met": false,
+              "onset": "",
+              "evidence": "",
+              "source": ""
+            },
+            {
+              "id": "M2",
+              "kind": "M",
+              "met": true,
+              "onset": "2026-07-14",
+              "evidence": "New York Governor Hochul signed Executive Order 62 on July 14 2026 imposing the nation's first statewide moratorium on new hyperscale data centers (\u226550 MW), and Texas Governor Abbott directed PUCT and ERCOT on August 3 2026 to halt data center grid-connection approvals pending an audit, covering two",
+              "source": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul"
+            },
+            {
+              "id": "C1",
+              "kind": "C",
+              "met": true,
+              "onset": "2026-07-01",
+              "evidence": "PJM issued Maximum Generation Alerts, Load Management Alerts, and Hot Weather Alerts and activated emergency demand response July 1\u20133 2026, but its DOE-authorised data-centre backup-generation curtailment order was never triggered and no rolling blackouts occurred.",
+              "source": "https://insidelines.pjm.com/pjm-hot-weather-operations-update-july-3/"
+            },
+            {
+              "id": "C2",
+              "kind": "C",
+              "met": true,
+              "onset": "2026-07-14",
+              "evidence": "New York enacted a statewide moratorium on hyperscale data centres on July 14 2026, one of multiple jurisdictions within the window to impose connection or permitting pauses linked to grid capacity concerns.",
+              "source": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul"
+            }
+          ],
+          "summary": "The PJM grid ran declared emergencies July 1\u20133 2026 with DOE authority to curtail data centres, but the specific data-centre backup-generation order was never activated and no blackouts occurred. Two major data-centre markets \u2014 New York (July 14) and Texas (August 3) \u2014 imposed moratoria or connection halts on new data-centre approvals within the evaluation window.",
+          "note": "PJM narrowly avoided forced data-centre shutoffs during a record July heat wave; New York and Texas both imposed major data-centre connection or permitting pauses within weeks.",
+          "validation": [],
+          "by": "claude-sonnet-4-6",
+          "provider": "anthropic"
+        },
+        "check": {
+          "grade": "contained",
+          "timing": null,
+          "confidence": "low",
+          "tests": [
+            {
+              "id": "M1",
+              "kind": "M",
+              "met": false,
+              "onset": "",
+              "evidence": "",
+              "source": ""
+            },
+            {
+              "id": "M2",
+              "kind": "M",
+              "met": false,
+              "onset": "",
+              "evidence": "",
+              "source": ""
+            },
+            {
+              "id": "C1",
+              "kind": "C",
+              "met": false,
+              "onset": "",
+              "evidence": "",
+              "source": ""
+            },
+            {
+              "id": "C2",
+              "kind": "C",
+              "met": true,
+              "onset": "2021-11-09",
+              "evidence": "EirGrid's effective moratorium on new data-centre grid connections in the Dublin region (running to 2028) was still in force during the window.",
+              "source": "https://www.datacenterdynamics.com/en/news/eirgrid-no-new-dublin-data-centre-connections-until-2028/"
+            }
+          ],
+          "summary": "Nothing verifiable in the window showed the grid bottleneck turning acute: no emergency curtailment of data-centre load, no multi-market moratoria or utility halt, and no sourceable peak-season conservation appeals. The one clearly sourced condition was Ireland's ongoing Dublin connection pause, so confidence is low.",
+          "note": "Ireland's Dublin data-centre connection pause stayed in force, but no verifiable grid-emergency curtailments, utility halts or new moratoria emerged in the window; outcomes stayed muted for the story.",
+          "validation": [],
+          "by": "asi1",
+          "provider": "asi1"
+        }
       }
     },
     {
@@ -74,7 +164,7 @@
       "open_level": 7,
       "peak_level": 8,
       "peak_date": "2026-07-06",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "30-year JGB yield (%): 3.937 (band 2)",
@@ -101,7 +191,7 @@
       "open_level": 8,
       "peak_level": 8,
       "peak_date": "2026-07-06",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "Direct-lending default rate (%): 6.0 (band 2)",
@@ -258,7 +348,7 @@
       "open_level": 7,
       "peak_level": 8,
       "peak_date": "2026-09-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "Hormuz/Red Sea status (0 open / 1 contested / 2 closed): 2 (band 2)",
@@ -596,7 +686,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-09-28",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "Grid interconnection wait (months): 61 (band 2)",
@@ -636,6 +726,11 @@
         "open": [
           "Nov-2025 pause status (0 extended / 1 expiring / 2 lapsed): 0 -> 1 (band 0 -> 1)"
         ]
+      },
+      "cooling": {
+        "runs_below": 1,
+        "of": 5,
+        "level": 6
       }
     },
     {
@@ -647,7 +742,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "China PPI YoY (%) - large swing either way is worse: 3.8 (band 1)",
@@ -669,7 +764,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "AI capex-vs-revenue gap concern (0 closing / 1 wide / 2 widening fast): 1 (band 1)",
@@ -691,7 +786,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-10-14",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "Food-price trend (0 falling / 1 elevated / 2 spiking): 1 (band 1)",
@@ -862,7 +957,7 @@
       "open_level": 7,
       "peak_level": 7,
       "peak_date": "2026-11-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "status": "open",
       "drivers_at_open": [
         "US 10y real yield (TIPS, %): 2.86 (band 2)",

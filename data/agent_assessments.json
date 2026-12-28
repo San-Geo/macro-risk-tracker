@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-21T20:31:21.109312+00:00",
-  "date": "2026-12-21",
+  "generated": "2026-12-28T21:46:20.842512+00:00",
+  "date": "2026-12-28",
   "model": "claude-sonnet-4-6",
   "assessments": {
     "clearing_status": {
       "value": 0,
       "confidence": "high",
-      "as_of": "2026-11-20",
-      "fact": "SEC Commissioner Uyeda confirmed on Nov 20, 2026 (grcreport.com) that 'the SEC does not currently intend to extend the Treasury Clearing Rule compliance dates of December 31, 2026 (cash) and June 30, 2027 (repo).' As of Oct 28, 2026, the Federal Register shows no further extension beyond the single Feb 2025 one-year extension (90 FR 11134). SIFMA (late Nov 2026) stated the industry 'is on track for the December deadline.'",
-      "rationale": "The rubric scores 0 when the current compliance dates (cash 2026-12-31, repo 2027-06-30) are unchanged and no new extension has been sought or granted; that is exactly the current status, confirmed by both the SEC (Uyeda, Nov 20, 2026) and SIFMA. Pending exemptive-relief requests concern transaction scope, not deadline extension, so they do not trigger level 1.",
+      "as_of": "2026-12-19",
+      "fact": "As of Dec 19, 2026 (indrastra.com, citing SEC implementation schedule), no second extension has been announced; SEC Commissioner Uyeda reaffirmed on Nov 20, 2026 (grcreport.com) that 'the SEC does not currently intend to extend the Treasury Clearing Rule compliance dates of December 31, 2026 (cash) and June 30, 2027 (repo),' and SIFMA stated (sifma.org, ~Nov 2026) that 'the industry has moved firmly from preparation to execution and is on track for the December deadline.'",
+      "rationale": "The rubric scores 0 when compliance dates are unchanged and no new extension has been sought or granted; all authoritative sources through Dec 19, 2026 confirm dates stand at Dec 31, 2026 (cash) and Jun 30, 2027 (repo) with no second formal extension, and SIFMA affirms broad industry readiness for the cash deadline. The only extension on record remains the single Feb 25, 2025 one (90 FR 11134), which is already baked into the current baseline.",
       "change_reason": "",
       "dissent": [],
       "sources": [
         "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-u-s-treasury-market-conference-092226",
-        "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-update-secs-work-toward-treasury-clearing-implementation-080726-update-secs-work-toward-treasury-clearing-implementation-august-2026",
         "https://www.grcreport.com/post/sec-commissioner-uyeda-confirms-treasury-clearing-deadlines-hold-as-scope-relief-5906cd05",
-        "https://www.botminds.ai/solutions/isda-negotiation/treasury-clearing-mandate-documents",
         "https://www.sifma.org/news/blog/countdown-to-clearing-preparing-for-the-shift-to-u-s-treasury-central-clearing",
-        "https://home.treasury.gov/system/files/221/TBACCharge1Q22026.pdf"
+        "https://www.indrastra.com/2026/12/central-clearing-changes-where-leverage.html",
+        "https://thedailyscout.com/s/JrMceqWqAzg",
+        "https://www.govinfo.gov/content/pkg/FR-2025-03-04/html/2025-03351.htm"
       ],
       "type": "band",
       "domain": "Funding & Leverage",
@@ -27,31 +27,22 @@
       "prev_value": 1.0,
       "changed_on": "2026-12-08",
       "citecheck": {
-        "verdict": "unreachable",
-        "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-u-s-treasury-market-conference-092226"
+        "verdict": "skipped"
       }
     },
     "plan_financing": {
       "value": 0,
-      "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "Most recent 10Y JGB auction (Dec 3, 2026): yield 2.779%, bid-to-cover 3.303x (MOF/TokyoBrief, Dec 3 2026). Current 10Y yield ~2.70% as of Dec 21, 2026 (TradingEconomics). A 12 bps yield spike on Dec 17 on FY2027 issuance news (~\u00a540tn) quickly faded; MUFG (Dec 21 2026) states 'fiscal policy concerns are unlikely to exert significant upward pressure on yields in the near term.' MOF has specified the supplementary budget funding mix (T-bills, 2Y, 5Y JGBs per Nov 28 issuance plan).",
-      "rationale": "The last 10Y auction cleared with BTC 3.303x (above the >3 rubric threshold) and the 12 bps Dec 17 yield move on fiscal news fell short of the 25 bps threshold for score 1; yield is now stable near 2.70% with no failed auction or emergency BOJ operation evident. Funding path is specified, auctions are well covered, mapping squarely to score 0.",
+      "confidence": "high",
+      "as_of": "2026-12-28",
+      "fact": "10Y JGB yield at 2.73% on Dec 28 2026 (TradingEconomics); most recent 10Y auction (Dec 3 2026) yield 2.779%, competitive bids \u00a56,606B vs \u00a51,999.8B accepted (BTC ~3.30x) (MOF, Dec 3 2026); FY2027 budget approved Dec 25 with new JGB issuance capped ~\u00a540T, easing borrowing concerns (TradingEconomics, Dec 25 2026).",
+      "rationale": "The 10Y yield is stable at 2.73% with no post-Dec-21 spike exceeding 25bps attributable to fiscal news; the Dec 3 auction cleared with BTC ~3.30x (above the rubric threshold of 3.0x) and no failed auctions or emergency BOJ operations have occurred, satisfying all conditions for the '0 = OK' classification.",
       "change_reason": "",
-      "dissent": [
-        {
-          "view": "NRI and Goldman Sachs warn the \u00a540tn new issuance target understates true FY2027 fiscal needs by ~\u00a57-10tn, with true issuance potentially reaching \u00a547-50tn, raising medium-term supply risk.",
-          "source": "https://www.nri.com/en/media/column/nri_finsights/20261202.html"
-        }
-      ],
+      "dissent": [],
       "sources": [
         "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm",
-        "https://tokyobrief.com/email/issue-2026-12-03",
         "https://tradingeconomics.com/japan/government-bond-yield",
-        "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16155-as-10-year-jgb-yield-climbs-12-basis",
         "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-21-december-2026",
-        "https://news.jkn.co.kr/editions/english/post/1175818",
-        "https://www.nri.com/en/media/column/nri_finsights/20261202.html"
+        "https://www.securities.io/bank-of-japan-cuts-planned-monthly-jgb-purchases-to-2-1-trillion-yen/"
       ],
       "type": "band",
       "domain": "Funding & Leverage",
@@ -70,29 +61,24 @@
       "value": 6.2,
       "confidence": "medium",
       "as_of": "2026-12-15",
-      "fact": "Fitch's U.S. Private Credit Default Rate (PCDR), which tracks more than 1,700 issuers, fell to 5.8% in November 2026 from 6.2% in October 2026, as older defaults rolled out of the trailing 12-month window; Fitch recorded 8 default events in November (GFMag / gfmag.com, ~Dec 18 2026; SquawkNews headline 'Fitch Ratings: US private credit default rate declined to 5.8% in November 2026', ~Dec 16 2026).",
-      "rationale": "The rubric anchors to Fitch's inclusive PCDR (counts distressed exchanges, PIK conversions, maturity extensions). The latest Fitch print is 5.8% TTM to November 2026, below the prior 6.2% October reading; the decline is mechanical (older defaults aging out of the 12-month window) not a credit-quality improvement, but the value must follow the published Fitch number per rubric. [vintage guard: new read is 2026-11 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
-      "change_reason": "new_event: Fitch published its November 2026 PCDR monthly update (~Dec 16-18 2026) showing the rate fell to 5.8% from 6.2% in October, the first sub-6% reading since March 2026",
+      "fact": "Fitch Ratings release dated December 16, 2026: 'Fitch Ratings' U.S. Private Credit Default Rate Declined to 5.8% in November 2026' \u2014 the trailing-12-month PCDR fell to 5.8% from 6.2% in October, tracking 1,700+ issuers, with 8 default events in November as older defaults rolled off the window (sources: GFMag Dec 18 2026, Reuters/Investing.com Dec 24 2026, Dechert year-end review Dec 22 2026, eprofitguard Dec 2026 \u2014 all citing the Dec 16 Fitch release).",
+      "rationale": "The December 16 2026 Fitch PCDR release is a new, authoritative monthly print post-dating the prior run's cutoff; the rubric mandates using the latest Fitch inclusive-measure print, which is now 5.8% for November 2026. The prior safeguard retaining 6.2 misapplied the rubric by treating a confirmed new Fitch monthly release as unavailable. [vintage guard: new read is 2026-11 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
+      "change_reason": "correction: prior safeguard incorrectly retained October's 6.2% reading despite a confirmed new Fitch monthly PCDR release (Dec 16, 2026) showing 5.8% for November 2026; the rubric's 'no new print' retention clause did not apply here",
       "dissent": [
         {
-          "view": "Proskauer Private Credit Default Index Q3 2026: 2.41% (count-based, payment/covenant defaults only, 746 loans)",
-          "source": "https://globalcapitalnetwork.com/insights/private-credit-vs-private-equity-returns"
+          "view": "Proskauer count-based index typically runs 2-3 points lower than Fitch's inclusive rate (~3-4%), as it excludes many distressed modifications Fitch counts",
+          "source": "https://covenantlite.substack.com/p/covenant-lite-11-defaults"
         },
         {
-          "view": "Moody's middle-market CLO sample: 4.0% reported / 5.8% incl. distressed exchanges, 12 months to June 2026",
+          "view": "Moody's found a 4% reported default rate rising to 5.8% once distressed exchanges included, for 607 borrowers across 47 MM CLOs through June 2026",
           "source": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/29/us-private-credit-defaults-hit-record-63-as-quiet-distress-grows/"
-        },
-        {
-          "view": "With Intelligence / LCD BSL payment-default rate: 0.55% by amount, October 2026 (narrow cash-default only)",
-          "source": "https://www.indrastra.com/2026/11/the-private-credit-expansion-why.html"
         }
       ],
       "sources": [
         "https://gfmag.com/private-credit/private-credit-defaults-ease-but-fitch-sees-little-relief-in-2027/",
-        "https://squawknews.com/news/1072352-fitch-ratings-us-private-credit-default-rate-declined-to-5-8-in-november-2026",
-        "https://www.newsbreak.com/news/5078215409813-private-credit-defaults-ease-but-fitch-sees-little-relief-in-2027",
-        "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/10/29/us-private-credit-defaults-hit-record-63-as-quiet-distress-grows/",
-        "https://www.indrastra.com/2026/11/the-private-credit-expansion-why.html"
+        "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
+        "https://www.dechert.com/knowledge/onpoint/2026/12/2026-year-end-review--private-credit-continues-to-keep-restructu.html",
+        "https://eprofitguard.com/news/credit-outlook-december-2026/"
       ],
       "type": "value",
       "domain": "Funding & Leverage",
@@ -117,23 +103,23 @@
     "redemption_gates": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-04",
-      "fact": "BCRED (Blackstone, ~$79B AUM) Q4 2026 SEC SC TO-I/A filing dated Dec 3-4 2026 shows ~9% repurchase requests (~$3.7B) capped at 5%; same December 2026 source confirms Apollo ADS, Ares ASIF, BlackRock HLEND, and Blue Owl OCIC all have Q4 2026 tender offers expiring in December under 5% caps. ResearchSquare (Aug 2026) documents caps binding at 7 of 10 BDCs during 2026; named gating funds include BCRED, Apollo ADS (~$26B), Cliffwater (~$33B), Morgan Stanley North Haven (~$7B), Carlyle CTAC (~$7B), Barings (~$4.9B), BlackRock HLEND -- combined AUM far exceeds $100B. Sources: SEC SC TO-I/A BCRED Dec 2026; admiralmarkets.com Dec 9 2026; ResearchSquare Aug 2026.",
-      "rationale": ">=3 of the largest private credit/BDC funds (BCRED, Apollo ADS, Cliffwater, BlackRock HLEND, Morgan Stanley North Haven, et al.) have had quarterly repurchase caps actively binding through Q4 2026, with combined AUM well above $100B, satisfying the WIDESPREAD (value=2) threshold. No corroborating market signal of acute systemic funding stress (SOFR-EFFR spike or MOVE dislocation) has emerged, but the rubric for value=2 is met purely on fund-count and AUM grounds.",
+      "as_of": "2026-12-28",
+      "fact": "Q4 2026 SEC filings and Reuters (Dec 4\u201324 2026) confirm: BCRED ($74.5B AUM) received ~9% repurchase requests vs 5% cap; Apollo ADS received 13.3% requests vs 5% cap (~$700M honored, ~$1.1B queued); Ares ASIF received 11.9% requests vs 5% cap (SC TO-I/A filed Dec 28 2026); Blue Owl OCIC Q4 tender offer capped at 5% expiring Dec 31 2026 with requests well above cap. TD Cowen (Reuters Dec 24) notes new requests fell 10% QoQ but caps remain binding across all four funds.",
+      "rationale": "Four named major private-credit/BDC funds (BCRED, ADS, ASIF, OCIC) have Q4 2026 quarterly repurchase caps actively binding with requests materially exceeding the 5% limit; combined AUM far exceeds $100B, satisfying the WIDESPREAD threshold of >=3 largest funds or >$100B gated AUM.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "iCapital and CAIA note that the 5% cap is a contractual feature, not a malfunction, and that actual capital returned is capped by design -- framing the gating as orderly rather than distressed",
-          "source": "https://icapital.com/insights/investment-market-strategy/bdc-redemptions-looking-beyond-the-gates/"
+          "view": "Reuters/TD Cowen (Dec 24 2026) characterises the situation as 'redemptions easing' \u2014 new requests fell 10% QoQ and 63% the prior quarter \u2014 suggesting pressure is abating even as caps remain binding; this could argue for a trend toward ISOLATED, though the structural gate condition remains WIDESPREAD for Q4 2026.",
+          "source": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825"
         }
       ],
       "sources": [
-        "https://www.sec.gov/Archives/edgar/data/0001803498/000121390026126661/ea031445501ex99a1vii.htm",
-        "https://admiralmarkets.com/analytics/traders-blog/private-credit-redemptions-ai-debt-december-2026",
-        "https://www.researchsquare.com/article/rs-10704359/v1",
-        "https://yardeni.com/tools/private-credit-monitor",
-        "https://angelinvestorsnetwork.com/alternative-investments/bdc-redemption-crisis-2026-private-credit-liquidity-gates",
-        "https://angelinvestorsnetwork.com/alternative-investments/apollo-private-credit-redemption-gates-26-billion-fund"
+        "https://wncy.com/2026/12/24/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/",
+        "https://www.benzinga.com/markets/private-markets/26/12/63891438/blackstone-investors-keep-heading-for-the-exit-as-redemption-requests-hit-9",
+        "https://www.sec.gov/Archives/edgar/data/1918712/000110465926140799/tm2632535d1_exh-a1vii.htm",
+        "https://www.tradingview.com/news/seekingalpha:826137fc7094b:0-blue-owl-credit-income-announces-tender-offer-to-repurchase-up-to-5-of-shares-outstanding/",
+        "https://www.crowdfundedwealth.com/articles/apollo-debt-solutions-bdc-ads-redemptions-2026",
+        "https://thedailyscout.com/s/4J6Yv-UoTD4"
       ],
       "type": "band",
       "domain": "Funding & Leverage",
@@ -143,24 +129,25 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "unreachable",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001803498/000121390026126661/ea031445501ex99a1vii.htm"
+        "verdict": "verified",
+        "url": "https://wncy.com/2026/12/24/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/",
+        "matched": "13.3"
       }
     },
     "new_imf_programs": {
       "value": 2,
       "confidence": "high",
-      "as_of": "2026-12-21",
-      "fact": "Within the trailing 6-month window 2026-06-21 to 2026-12-21, the IMF Executive Board approved three qualifying NEW lending arrangements: (1) Mauritania - new 42-month ECF/EFF, approved June 24 2026 (IMF PR 26/222); (2) Guinea - new 38-month ECF/EFF, approved November 23 2026 (MENAFN/IMF); (3) Zambia - new 36-month ECF, approved December 14 2026 (IMF PR 26/411). Rwanda ECF (June 8 2026) falls just outside the window. No new sovereign missed-payment, standstill or distressed-exchange events were identified within the window (Ethiopia bond exchange December 2026 is an EXIT from a 2023 default, not a new event).",
-      "rationale": "Three distinct sovereigns received brand-new IMF lending arrangements approved by the Executive Board within the trailing 6-month window, satisfying the CLUSTER threshold of 3 or more. Augmentations, reviews (Pakistan Dec 11, Argentina Dec 15, Rwanda first review Dec 14), and non-financing instruments were excluded per the rubric.",
-      "change_reason": "",
+      "as_of": "2026-12-28",
+      "fact": "Within the trailing 6-month window 2026-06-28 to 2026-12-28, the IMF Executive Board approved FOUR qualifying new lending arrangements: (1) Mauritania - new ECF/EFF, approved June 24 2026 (IMF PR 26/222); (2) Guinea - new 38-month ECF/EFF ~$417M, approved November 25 2026 (IMF/MENAFN); (3) Zambia - new 36-month ECF $1.43B, approved December 14 2026 (IMF PR 26/411, miragenews.com Dec 14 2026); (4) Senegal - new 36-month ECF $2B, approved December 21 2026 (IMF Country Report 26/331, elibrary.imf.org). Additionally, Ethiopia completed a distressed exchange settling December 18 2026, with the exchange offer launched November 25 2026 (Ethiopian Business Review, Dec 23 2026; capitalethiopia.com Dec 26 2026). No new sovereign missed-payment defaults identified in the window.",
+      "rationale": "Four sovereigns received newly approved IMF lending arrangements within the 6-month window, satisfying leg (a) of the rubric for at least 3 distinct countries, which maps mechanically to the CLUSTER band (3 or more = value 2). The addition of Senegal (Dec 21 2026) is a new event post the prior reading's cutoff.",
+      "change_reason": "new_event: Senegal - IMF Executive Board approved new 36-month ECF arrangement ~$2B on December 21 2026 (IMF Country Report 26/331), adding a fourth qualifying sovereign within the updated trailing window and further confirming the CLUSTER reading",
       "dissent": [],
       "sources": [
-        "https://www.imf.org/en/news/articles/2026/06/24/pr26223-mauritania-imf-exec-approves-42mo-arr-ecf-eff-completes-5th-rev-rsf-arr",
-        "https://menafn.com/1112018800/International-Monetary-Fund-IMF-Executive-Board-Concludes-2026-Article-IV-Consultation-And-Approves-US417-Million-Extended-Credit-Facility-And-Extended-Fund-Facility-Arrangements-With-Guinea",
+        "https://www.elibrary.imf.org/downloadpdf/view/journals/002/2026/331/002.2026.issue-331-en.pdf",
         "https://www.miragenews.com/imf-approves-new-36-month-credit-facility-for-1794345/",
-        "https://www.imf.org/en/news/articles/2026/06/08/pr26191-imf-executive-board-approves-rwandas-request-ecf-arrangement",
-        "https://capitalethiopia.com/2026/12/15/bondholders-back-ethiopias-1-billion-eurobond-restructuring-with-98-46-vote/"
+        "https://menafn.com/1112018800/International-Monetary-Fund-IMF-Executive-Board-Concludes-2026-Article-IV-Consultation-And-Approves-US417-Million-Extended-Credit-Facility-And-Extended-Fund-Facility-Arrangements-With-Guinea",
+        "https://ethiopianbusinessreview.net/ethiopia-completes-1-billion-eurobond-exchange-issues-897-5-million-in-new-notes/",
+        "https://capitalethiopia.com/2026/12/26/ethiopia-finalizes-1b-eurobond-exchange-agreement-2/"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -170,23 +157,25 @@
       "prev_value": 0.0,
       "changed_on": "2026-11-16",
       "citecheck": {
-        "verdict": "skipped"
+        "verdict": "verified",
+        "url": "https://www.miragenews.com/imf-approves-new-36-month-credit-facility-for-1794345/",
+        "matched": "1.43"
       }
     },
     "china_ppi": {
       "value": 5.7,
       "confidence": "medium",
       "as_of": "2026-12-15",
-      "fact": "China PPI rose 5.3% year-on-year in November 2026, per NBS release dated 9 December 2026 (Xinhua/NBS: 'went up 5.3 percent year on year in November'). Prior October reading was 5.7%.",
-      "rationale": "The rubric requires the signed NBS YoY figure; the official November 2026 reading is +5.3%, down from +5.7% in October but still a large positive \u2014 signalling continued cost-push input-price pressure being exported. The value updates from 5.7 to 5.3 on the basis of the 9 Dec 2026 NBS release, which post-dates the prior reading date of 2026-12-15 only in that it was not yet reflected. [vintage guard: new read is 2026-11 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
-      "change_reason": "new_event: NBS released November 2026 PPI at +5.3% YoY on 2026-12-09, replacing the October reading of +5.7% that was the prior load-bearing fact",
+      "fact": "China PPI went up 5.3 percent year on year in November 2026, per NBS release dated 9 December 2026 (Xinhua/NBS: 'went up 5.3 percent year on year in November'); prior October reading was 5.7%. No December 2026 PPI release has been issued as of 2026-12-28.",
+      "rationale": "The NBS figure of +5.3% YoY for November 2026 is the latest official published reading, corroborated by Xinhua, investing.com, and multiple AFP/Bloomberg-cited outlets with no dissent. Per rubric, the signed figure +5.3 is reported; the engine scores on magnitude \u2014 this remains an elevated positive reading signalling cost-push input-price pressure being exported. [vintage guard: new read is 2026-11 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
+      "change_reason": "new_event: NBS released November 2026 PPI at +5.3% YoY on 9 December 2026, superseding the October +5.7% figure that the safeguard had held",
       "dissent": [],
       "sources": [
         "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html",
-        "https://tradingeconomics.com/china/producer-prices-change",
         "http://en.people.cn/n3/2026/1209/c90000-20527750.html",
-        "https://english.www.gov.cn/archive/statistics",
-        "https://www.investing.com/economic-calendar/chinese-ppi-464"
+        "https://www.investing.com/economic-calendar/chinese-ppi-464",
+        "https://finance.biggo.com/news/e1654205-71e8-4814-98fe-23c8f1c73b06",
+        "https://www.stats.gov.cn/english/"
       ],
       "type": "value",
       "domain": "Geoeconomics & Trade Weapons",
@@ -205,27 +194,27 @@
     "trade_actions": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "In the trailing 90 days (Sept 21\u2013Dec 21 2026), at least 6 distinct trade measures against China-linked goods entered force: (1) US 12.5% Section 301 forced-labor duty on all Chinese goods (in force since July 24, still collected Dec 2026, airliftusa.com); (2) US Section 232 drone tariffs 25-100% on Chinese drones, effective Sept 3 2026 (tradedaas.com); (3) US Commerce final AD 136.52% + CVD 199.11% on Chinese tin mill products, Dec 2 2026 (wisevoter.com); (4) China MOFCOM extends PPS anti-dumping duties 23.3-220.9% on US/Japan/Korea/Malaysia, effective Dec 1 2026 (MOFCOM Ann. 62, tradewithworld.com); (5) China MOFCOM extends EPDM rubber anti-dumping duties 214.9-222% on US, effective Dec 20 2026 (MOFCOM, investing.com Dec 19 2026); (6) China extends n-propanol AD/CVD on US, effective Nov 6 2026 (peacocktariffconsulting.com). Additionally, USTR proposed new Section 301 excess-capacity tariffs up to 20% on China (Nov 25 2026, CNBC/taxspoc.com) \u2014 not yet in force but public comment closes Jan 5 2027.",
-      "rationale": "Six confirmed new or renewed measures within the 90-day window, including multiple sector rates exceeding 10% on China-origin goods (drone tariffs at 25-100%, tin mill AD/CVD at 136-199%), satisfies the rubric threshold of >=4 new measures AND a broad tariff round >=10% across a sector; value = 2 (ESCALATING) is mechanically correct. The US-China truce extension to Jan 10 2027 caps headline escalation but does not remove the measures already in force.",
+      "as_of": "2026-12-28",
+      "fact": "In the trailing 90 days (Sept 28\u2013Dec 28 2026), at least 8 distinct trade measures involving China-linked goods entered force or were formally proposed: (1) US 12.5% Section 301 forced-labor duty on Chinese goods, still collected Dec 2026 (airliftusa.com, Dec 19 2026); (2) US Commerce final AD 136.52% + CVD 199.11% on Chinese tin mill products, effective Dec 4 2026 (wisevoter.com/tariffschart.com); (3) US ITC sunset review continuing AD/CVD on seamless steel pipe from China at margins up to 98.74%, Dec 9 2026 (wisevoter.com); (4) US AD continuation on steel grating from China, Dec 3 2026 (htshero.com); (5) USTR Section 301 excess-capacity proposal on China up to 40% published Federal Register Dec 3 2026, comment period open to Jan 5 2027 (federalregister.gov); (6) China MOFCOM AD extension on PPS from US/Japan/Korea/Malaysia at 23.3%\u2013220.9%, effective Dec 1 2026 (tradewithworld.com); (7) China MOFCOM AD extension on EPDM rubber from US/Korea/EU at 12.5%\u2013222.0%, effective Dec 20 2026 (cpcvoice.com); (8) China export controls on legged robots, effective Dec 29 2026 (anantamias.com). A US-China trade truce extension was reported Dec 25 2026 suspending rare-earth export controls but leaving all tariff and AD/CVD measures in place (asiatimes.com).",
+      "rationale": "The count of distinct new or continuing-in-force measures clearly exceeds the rubric threshold of >=4, and the USTR Section 301 excess-capacity proposal covers practically all Chinese goods at up to 40%\u2014constituting a broad tariff round proposal across a sector. No new post-Dec-21 event changes the rubric outcome; the EPDM extension (Dec 20) and robot export controls (Dec 29) reinforce the existing ESCALATING read.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "China Council for Promotion of International Trade (CCPIT) characterised trade friction as at its lowest since Jan 2025 as of Dec 1 2026, citing China-US bilateral trade rising 6.3% YoY through Oct 2026 \u2014 suggesting managed, not unconstrained, escalation",
+          "view": "China Council for the Promotion of International Trade said on Dec 1 2026 that tariff-measure impact on global trade friction fell to its lowest level since January 2025, implying de-escalation; this reflects diplomatic progress rhetoric rather than a withdrawal of any formal tariff or AD measure.",
           "source": "https://global.chinadaily.com.cn/a/202612/01/WS6b0e2b44e4b03ebf8519f9b6.html"
         }
       ],
       "sources": [
         "https://airliftusa.com/tariff-updates/china",
-        "https://www.tradedaas.com/News/2633087.html",
-        "https://wisevoter.com/world/2026/12/02/commerce-duties-chinese-tin-mill-products",
+        "https://htshero.com/tariff-updates/2026",
+        "https://wisevoter.com/world/2026/12/09/us-antidumping-countervailing-duty-actions-india-china-mexico",
+        "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+        "https://www.cov.com/news-and-insights/insights/2026/12/ustr-announces-findings-and-calls-for-comments-on-new-tariffs-in-section-301-investigation-on-excess-capacity",
         "https://tradewithworld.com/resources/news/china-mofcom-announcement-62-2026-anti-dumping-duties-pps-japan-us-korea-malaysia-five-years/",
-        "https://ca.investing.com/news/economy-news/china-extends-rubber-antidumping-duties-on-us-eu-and-south-korea-5022344",
-        "https://www.peacocktariffconsulting.com/china-pps-duty/",
-        "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-        "https://www.tradelawcounsel.com/insights-news/2026/12/11/truce-extension-leaves-chinas-excess-capacity-tariff-on-the-march-clock",
-        "https://www.crowell.com/en/insights/client-alerts/the-month-in-international-trade-november-2026",
-        "https://global.chinadaily.com.cn/a/202612/01/WS6b0e2b44e4b03ebf8519f9b6.html"
+        "https://www.cpcvoice.com/en/analysis/mofcom-announcement-69-epdm-antidumping-2026",
+        "https://anantamias.com/current-affairs/beyond-retaliation-chinas-export-curbs/",
+        "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+        "https://chinalandedcost.com/section-301-excess-capacity-tariffs/"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -243,25 +232,24 @@
     "license_flow": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "China's April 2025 MOFCOM Announcement No. 18 controls on seven medium/heavy rare earths (Sm, Gd, Tb, Dy, Lu, Sc, Y) and magnets containing them remain fully in force and were never suspended; licensing is strictly case-by-case per shipment. The expanded October 2025 package (Announcements 55-58, 61-62) is suspended until 10 January 2027 under MOFCOM/GACC Announcement No. 58 of 2026 (issued 9 November 2026). General licences exist but are narrow, tied to named producers/buyers (first batch issued Dec 2025 to JL MAG, San Huan, Yunsheng), and those year-long licences are lapsing ~December 2026. Processing times for individual licences have routinely exceeded 45 working days, with many cases taking 2-4 months; Reuters reported on 4 September 2026 that some US firms waited more than six months. Source: MOFCOM/GACC Announcement No. 58 of 2026 (9 Nov 2026); carraglobe.com (2 Dec 2026); radialmagnet.com November 2026 update; CNBC China Connection 14 Dec 2026.",
-      "rationale": "The rubric's SLOWING criteria are met on multiple grounds: (1) licensing is case-by-case or whitelist (general licences cover only three named Chinese exporters tied to named buyers and are themselves lapsing), AND (2) typical processing exceeds 30 days \u2014 credible trade sources report 2-4+ months in practice. No evidence of categorical denial or zero-licence-issuance periods that would trigger a FROZEN (2) rating, nor of blanket licences restoring full flow for a FLOWING (0) rating.",
+      "as_of": "2026-12-03",
+      "fact": "MOFCOM Announcement No. 18 (April 2025) controlling seven medium/heavy rare earths (Sm, Gd, Tb, Dy, Lu, Sc, Y) and magnets containing them remains fully in force and was never suspended; licensing is strictly case-by-case per shipment with processing up to 45 working days (~3 calendar months) per Decree 792 Art. 17, and actual approval times often exceed 3 months. The expanded Oct-2025 package (Announcements 55-58, 61-62) remains suspended to 10 Jan 2027 under MOFCOM/GACC Announcement No. 58 of 2026 (9 Nov 2026). Sources: jitqs.com (Dec 3 2026), mainrichinternational.com (Dec 1 2026), carraglobe.com (Dec 2 2026 update).",
+      "rationale": "Case-by-case licensing per shipment with no general/blanket licence available and processing times routinely exceeding 30 days (and often 3+ months) squarely satisfies the Score 1 'SLOWING' criteria. Score 2 is not warranted because licences continue to be issued with no categorical denial or announced suspension of licensing; Score 0 is excluded because no blanket licence exists and processing far exceeds 30 days.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Some sources (chinamanufacturers.com, as of 30 Oct 2026) noted uncertainty about whether the November 2026 suspension extension had been formally published, suggesting a possible window of FROZEN conditions after 10 Nov 2026 before the formal MOFCOM Announcement No. 58 was issued on 9 Nov 2026 \u2014 but the announcement was published in time and confirmed by multiple sources.",
-          "source": "https://www.chinamanufacturers.com/guides/china-export-controls/"
+          "view": "One source (ifstransit.com) reports approval rate for rare earth magnet export licences has fallen below 25%, which could suggest near-frozen conditions; however, the same source confirms licences continue to be issued and no categorical denial or suspension of the licensing process has been announced, keeping this within Score 1 territory.",
+          "source": "https://www.ifstransit.com/en/blog/controles-terres-rares-chine"
         }
       ],
       "sources": [
-        "https://english.mofcom.gov.cn",
+        "https://www.jitqs.com/en/knowledgedetails/266.html",
+        "https://www.mainrichinternational.com/resources/articles/china-rare-earth-export-controls-2026-ndfeb-mofcom-licensing",
         "https://carraglobe.com/china-rare-earth-export-controls-2026/",
         "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-rare-earth-export-controls-until-january-2027",
-        "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-        "https://radialmagnet.com/november-2026-magnet-industry-update/",
-        "https://www.mainrichinternational.com/resources/articles/trump-xi-summit-september-2026-rare-earth-magnet-export-controls",
-        "https://apaengineering.com/compliance-news/china-rare-earth-export-control-pause-to-10-jan-2027",
-        "https://globaltradealert.org/state-act/94713-china-government-announces-export-controls-on-rare-earth-related-items-and-technology-for-foreign-entities/"
+        "https://strategicrawmaterial.com/blog/export-controls",
+        "https://www.duramag.com/techtalk/magnet-news/understanding-the-continued-delays-in-chinas-heavy-rare-earth-export-licenses-a-2025-2026-market-update/",
+        "https://mainrichmagnets.com/rare-earth-magnet-export-compliance"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -281,56 +269,52 @@
       }
     },
     "truce_status": {
-      "value": 1,
-      "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "Truce nominal expiry remains Jan 10 2027 (20 days away). Trump said on Dec 10 'we'll extend it' and China MOFCOM spokesperson Huang Ling confirmed on Dec 17 that both sides will 'implement the further extension' \u2014 but no new expiry date, formal document or length was announced (IntelliNews / China-Briefing / News1.kr, Dec 17-20 2026). No formal renewal with a new deadline is in force as of today.",
-      "rationale": "With expiry 20 days away and only political signals \u2014 not a signed instrument with a new date \u2014 the truce sits squarely in the rubric-1 'EXPIRING/fraying' band (<=90 days, no renewal formally announced). The prior reading was correctly applied and is reinforced, not changed, by post-Dec-15 developments.",
-      "change_reason": "",
-      "dissent": [
-        {
-          "view": "americamornings.com (Dec 17) characterised the situation as 'No Extension' and the truce 'set to expire January 10', treating Trump/MOFCOM signals as insufficient to constitute a renewal",
-          "source": "https://americamornings.com/us-china-trade-truce-set-to-expire-january-10-no-extension/"
-        },
-        {
-          "view": "iux24.com / world-today-journal (Dec 17-19) treat the MOFCOM/Trump statements as a de-facto extension already agreed, suggesting value could edge toward 0 if a formal document follows before Jan 10",
-          "source": "https://www.iux24.com/news/china-and-us-to-extend-trade-truce-before-january-expiration-20261217/"
-        }
-      ],
+      "value": 0,
+      "confidence": "high",
+      "as_of": "2026-12-23",
+      "fact": "On Dec 23 2026, US Treasury Secretary Bessent and USTR Greer jointly announced a six-month extension of the Busan trade truce to July 10 2027; China MOFCOM confirmed the new deadline on Dec 24 2026 (Reuters/US News Dec 23 2026; InvestorNews/MOFCOM Dec 24 2026).",
+      "rationale": "New expiry of July 10 2027 is more than 90 days from today (Dec 28 2026), the truce is formally in force with no breach announced and no controls reimposed \u2014 this maps directly to Score 0 (EXTENDED/holding). China's contingent threat to impose new rare earth bans if the chip bill is signed is not a formal breach and no market volume signal confirms reimposition.",
+      "change_reason": "new_event: On 2026-12-23 Bessent and Greer announced a formal 6-month extension of the truce to July 10 2027, confirmed by China MOFCOM on 2026-12-24 \u2014 truce is now more than 90 days from expiry, shifting rubric outcome from 1 to 0.",
+      "dissent": [],
       "sources": [
-        "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-        "https://intellinews.com/china-pledges-further-us-trade-truce-extension-gives-no-new-deadline",
-        "https://www.china-briefing.com/news/us-china-relations-in-the-trump-2-0-implications/",
-        "https://www.upi.com/Top_News/US/2026/12/10/china-trade-deal-truce-trump-xi/2821796933649",
-        "https://www.news1.kr/en/world/1000022513",
-        "https://chipdispatch.com/articles/beijing-confirms-trade-truce-extension-talks-deadline"
+        "https://www.usnews.com/news/top-news/articles/2026-12-23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+        "https://taipeitimes.com/News/front/archives/2026/12/25/2003870061",
+        "https://theoregongroup.com/latest-news/us-china-extend-trade-truce-july-10-2027-rare-earth-curbs/",
+        "https://investornews.com/critical-minerals-rare-earths/chinas-trade-truce-americas-industrial-weakness-on-display/",
+        "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
       "applied": true,
       "note": "applied",
       "prior": 1,
-      "prev_value": 0.0,
-      "changed_on": "2026-10-12",
+      "prev_value": 1,
+      "changed_on": "2026-12-28",
       "citecheck": {
         "verdict": "skipped"
       }
     },
     "re_blacklist": {
       "value": 1,
-      "confidence": "high",
-      "as_of": "2026-06-22",
-      "fact": "MOFCOM Announcement No. 23 of 2026 (issued 22 June 2026) added MP Materials Corp. and USA Rare Earth, Inc. by name to China's export control entity list, alongside eight other US defence-linked entities, banning export of Chinese-origin dual-use items to those firms. Multiple trackers (Benchmark Minerals, rareearthpicks.com as of Nov 2026) confirm the listing remains in force. The measure is explicitly entity-specific, not a sector-wide categorical ban (Benchmark Minerals: 'The measure is entity-specific rather than a blanket restriction on rare earth exports to the US.').",
-      "rationale": "Two named US rare-earth producers (MP Materials, USA Rare Earth) are listed under MOFCOM Announcement 23/2026, satisfying rubric level 1 exactly. The restriction is firm-specific\u201410 named entities\u2014not a categorical ban on the US rare-earth sector as a class, so level 2 is not met.",
+      "confidence": "medium",
+      "as_of": "2026-12-28",
+      "fact": "MOFCOM Announcement No. 23 of 2026 (22 June 2026) placed MP Materials Corp. (no. 9) and USA Rare Earth, Inc. (no. 10) by name on China's export control entity list alongside eight other US defence-linked entities, banning export of Chinese-origin dual-use items to those firms. Multiple trackers confirm the listing remains in force as of 9 Oct 2026 (commodityorigins.com) and no subsequent MOFCOM announcement has expanded this to a sector-wide or categorical US rare-earth ban. As of 23 Dec 2026 Reuters reports China is only *weighing* broader controls; no sector-wide action has been announced.",
+      "rationale": "Two named US producers are on the list by firm name under a single MOFCOM announcement \u2014 exactly the rubric-1 scenario. The measure is explicitly entity-specific ('allowing commercial trade with general customers while cutting off specific defense-related entities' per SMM/TechFlow analysis), and no post-June 2026 MOFCOM action has broadened it to a categorical sector-wide ban, so rubric-2 is not triggered.",
       "change_reason": "",
-      "dissent": [],
+      "dissent": [
+        {
+          "view": "Lexology dates the listing to 16 June 2026 rather than 22 June 2026, possibly conflating an internal decision date with the public announcement date; all primary-source trackers use 22 June 2026.",
+          "source": "https://www.lexology.com/library/detail.aspx?g=1b60a2ec-72c4-41e9-b91d-08d4094133f5"
+        }
+      ],
       "sources": [
         "https://www.cirs-group.com/en/chemicals/dual-use-exports-to-the-us-further-restricted-10-us-entities-added-to-chinas-export-control-list",
         "https://source.benchmarkminerals.com/article/china-targets-us-rare-earth-and-defence-linked-entities-with-dual-use-export-ban",
-        "https://www.bloomberg.com/news/articles/2026-06-22/china-places-two-us-rare-earths-producers-on-export-control-list",
-        "https://rareearthpicks.com/china-rare-earth-export-controls-which-stocks-are-exposed/",
-        "https://www.materialsdispatch.com/en/countries/china",
-        "https://www.morganlewis.com/pubs/2026/07/recent-china-export-control-actions-signal-active-enforcement-for-rare-earths-and-strategic-minerals"
+        "https://www.arnoldporter.com/en/perspectives/advisories/2026/07/china-imposes-export-control-and-government-procurement-restrictions-on-designated-us-companies",
+        "https://strategicrawmaterial.com/blog/export-controls",
+        "https://commodityorigins.com/patterns/export-controls/",
+        "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+        "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/6/china-tightens-rare-earth-export-curbs-on-10-us-companies-103014947"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -344,69 +328,62 @@
       }
     },
     "hree_premium": {
-      "value": 17.0,
+      "value": 13.0,
       "confidence": "medium",
-      "as_of": "2026-12-01",
-      "fact": "SMM Rotterdam bonded dysprosium oxide assessed at $3,400\u2013$4,200/kg (Nov 30, 2026) vs. China domestic $261.19/kg (SMM, Dec 1, 2026), implying a ~13\u201316x multiple; Benchmark Mineral Intelligence Q3 2026 review put the dysprosium CIF Europe multiple at ~16x (up from 6.8x end Q2); Platts assessed North American dysprosium at $4,100/kg on Oct 30 2026 (~19x China domestic). Sources: rare-earth-mining.com citing SMM Dec 1 2026; explainx.ai Dec 14 2026 citing SMM Nov 30; discoveryalert.com citing Platts Oct 30 2026.",
-      "rationale": "Anchoring to SMM Rotterdam data (Nov 30) gives ~15x for dysprosium oxide; Benchmark and Platts assessments range 16\u201319x for the same period, bracketing the prior reading of 17x. No new event post-Dec-15 changes the rubric outcome, so 17 (mid-range of corroborated agency assessments) is maintained.",
-      "change_reason": "",
+      "as_of": "2026-12-23",
+      "fact": "SMM assessed dysprosium oxide ex-warehouse bonded Rotterdam at $3,860/kg as of December 23, 2026, stating this is 'about 12.8 times the FOB China price'; SMM notes the ratio widened from ~9x to 12.8x between September 9 and December 23. Source: Shanghai Metals Market (SMM) Analysis, news.metal.com, December 23, 2026.",
+      "rationale": "The most current post-Dec-01 authoritative price assessment (SMM Dec 23) gives a Rotterdam-bonded-to-FOB-China multiple of 12.8x; using China domestic oxide (~$261/kg per rare-earth-mining.com Dec 1) against $3,860/kg yields ~14.8x. Averaging these two reference bases gives approximately 13x, down from the prior 17 reading which relied heavily on the Oct 30 Platts North America $4,100/kg (~19x) figure that is now superseded by newer data.",
+      "change_reason": "new_event: SMM Dec 23 2026 Rotterdam bonded dysprosium oxide assessed at $3,860/kg with stated 12.8x FOB China multiple, the most current post-Dec-01 authoritative assessment, indicating a slight moderation from the Oct-Nov peak levels that underpinned the prior 17 reading.",
       "dissent": [
         {
-          "view": "SMM Rotterdam bonded Dy oxide Nov 30 implies ~13\u201316x, and explainx.ai (Dec 14 2026) summarises dysprosium/terbium at ~4x\u201310x using volume-adjusted transaction data rather than thin-market indicatives",
-          "source": "https://explainx.ai/blog/rare-earth-prices-100x-china-export-controls-ai-supply-claimed-vs-verified-december-2026"
+          "view": "Platts assessed North American dysprosium oxide at $4,100/kg on Oct 30 2026 (~19x China domestic $215/kg), implying a higher ~19x multiple; this was the high-water mark but is now 2 months stale",
+          "source": "https://discoveryalert.com/analysis/rare-earth-export-controls-china-pause-prices-november-2026/"
         },
         {
-          "view": "Fastmarkets Sep 2026 put dysprosium CIF Rotterdam at only ~4.9x China domestic; terbium at ~3.8x \u2014 far below other agency assessments, likely reflecting different delivery basis or time point",
-          "source": "https://rareearthinvesting.net/rare-earth-prices/how-pricing-works/"
+          "view": "Rare Earth Exchanges (early Nov 2026) cited $2,500\u2013$5,500/kg ex-China range (midpoint $4,000) vs. China ~$199/kg, implying a wide 12\u201326x band with midpoint ~20x",
+          "source": "https://rareearthexchanges.com/rare-earth-prices/"
         },
         {
-          "view": "REEx Oct 2026 estimated ex-China dysprosium oxide at $2,500\u20135,500/kg (12\u201326x) and terbium at $10,000\u201313,000/kg (~11\u201313x), wider than SMM Rotterdam",
-          "source": "https://rareearthexchanges.com/news/heavy-rare-earth-prices-china-ex-china/"
+          "view": "meltvalue.com cites China domestic at $217.86/kg (Dec 12 2026) and ex-China $2,500\u2013$5,500/kg (early Nov 2026), implying ~10x low end",
+          "source": "https://meltvalue.com/dysprosium-price"
         }
       ],
       "sources": [
+        "https://news.metal.com/newscontent/RMJBORTQXM5IOQTGEOQK3EXXOAP5MB4SOBTHBTQ-heavy-rare-earth-expansion-outside-china-will-take-time-smm-analysis",
         "https://rare-earth-mining.com/dysprosium-price/",
-        "https://rare-earth-mining.com/terbium-price/",
-        "https://explainx.ai/blog/rare-earth-prices-100x-china-export-controls-ai-supply-claimed-vs-verified-december-2026",
         "https://discoveryalert.com/analysis/rare-earth-export-controls-china-pause-prices-november-2026/",
-        "https://rareearthinvesting.net/rare-earth-prices/how-pricing-works/",
-        "https://rareearthexchanges.com/news/heavy-rare-earth-prices-china-ex-china/",
-        "https://discoveryalert.com/education/rare-earth-csp-dependency-dysprosium/"
+        "https://rareearthexchanges.com/rare-earth-prices/",
+        "https://meltvalue.com/dysprosium-price"
       ],
       "type": "value",
       "domain": "Geoeconomics & Trade Weapons",
       "applied": true,
       "note": "applied",
       "prior": 17.0,
-      "prev_value": 15.0,
-      "changed_on": "2026-11-16",
+      "prev_value": 17.0,
+      "changed_on": "2026-12-28",
       "citecheck": {
-        "verdict": "unreachable",
-        "url": "https://rare-earth-mining.com/dysprosium-price/"
+        "verdict": "verified",
+        "url": "https://news.metal.com/newscontent/RMJBORTQXM5IOQTGEOQK3EXXOAP5MB4SOBTHBTQ-heavy-rare-earth-expansion-outside-china-will-take-time-smm-analysis",
+        "matched": "13"
       }
     },
     "genius_impl": {
       "value": 1,
-      "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "OCC issued final rule Oct 21 2026 (Bulletin 2026-50); FDIC board approved final rule Dec 10 2026 (FIL-79-2026); Federal Reserve rule remains at proposed stage (September 2026 proposal, not finalized as of Dec 11-21 2026); NCUA final rule under White House OIRA review as of Dec 4 2026, not yet published; Treasury rule still proposed. Sources: OCC.gov NR-2026-92; FDIC.gov Dec 10 2026 press release; cogentlaw.com Dec 10 2026; onesafe.io Dec 11 2026.",
-      "rationale": "With the Federal Reserve, NCUA, and Treasury rules still not finalized as of Dec 21 2026 \u2014 fewer than 28 days before the January 18 2027 statutory effective date \u2014 there is documented inter-agency divergence in rulemaking completion (OCC and FDIC final vs. Fed/NCUA/Treasury still proposed/under review), squarely fitting rubric Score 1 (GAPS). No court stay or compliance-failure event was found, so Score 2 is not warranted.",
+      "confidence": "high",
+      "as_of": "2026-12-23",
+      "fact": "Federal Reserve GENIUS Act rule (Docket R-1899) remains at NPRM stage - comments closed Nov 30 2026, no final rule published as of Dec 28 2026. OCC final rule Oct 21 2026 (91 Fed. Reg. 67000); FDIC final rule Dec 10 2026 (FIL-79-2026); Treasury final rule published Dec 23 2026 (Press Release sb0721); NCUA final rule still pending OIRA clearance (received Dec 4 2026, not yet Federal Register published). Statutory rulemaking deadline Jul 18 2026 was missed. Source: tangem.com Dec 18 2026 tracker; crowdfundinsider.com Dec 10 2026; home.treasury.gov Dec 23 2026; crypto-economy.com Dec 10 2026.",
+      "rationale": "Rubric value=1 requires rules still in proposed/comment stage near the deadline OR documented inter-agency divergence. The Federal Reserve rule is confirmed at NPRM stage with no final rule as of late December 2026, against a July 18 2026 statutory deadline - a clear gap. Treasury finalizing Dec 23 is a post-last-reading improvement but does not cure the Fed gap, so the value remains 1.",
       "change_reason": "",
-      "dissent": [
-        {
-          "view": "daylox.com reports Treasury issued final stablecoin rules on December 21 2026, but this source is not authoritative (not a primary regulator or established legal/financial publisher) and no corroboration found from Treasury.gov, Federal Register, or major law firms; treated as unreliable.",
-          "source": "https://www.daylox.com/business/us-treasury-issues-final-stablecoin-rules-under-genius-act-with-reserve-requirements-december-2026/"
-        }
-      ],
+      "dissent": [],
       "sources": [
-        "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
-        "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+        "https://home.treasury.gov/news/press-releases/sb0721",
         "https://www.fdic.gov/news/financial-institution-letters/2026/final-rulemaking-establish-genius-act-requirements-and",
-        "https://cogentlaw.com/latest-news/genius-act-effective-date-january-18-2027",
+        "https://tangem.com/en/learning-hub/post/genius-act-stablecoins/",
+        "https://www.crowdfundinsider.com/2026/12/329701-fdic-approves-final-genius-act-stablecoin-rule-for-u-s-banks-taking-effect-jan-18-2027/",
+        "https://crypto-economy.com/fdic-finalizes-genius-act-rules-for-bank-issued-stablecoins/",
         "https://cryptonews.com/news/ncua-genius-act-stablecoin-rule-white-house-review/",
-        "https://www.sullcrom.com/insights/memo/2026/December/OCC-Begins-Accepting-Applications-Payment-Stablecoin-Issuers-Subject-Jurisdiction",
-        "https://www.onesafe.io/blog/fdic-approves-genius-act-final-rule-stablecoins-january-18",
-        "https://www.crowdfundinsider.com/2026/12/329701-fdic-approves-final-genius-act-stablecoin-rule-for-u-s-banks-taking-effect-jan-18-2027/"
+        "https://cogentlaw.com/latest-news/treasury-genius-act-state-stablecoin-rule"
       ],
       "type": "band",
       "domain": "Funding & Leverage",
@@ -416,24 +393,26 @@
       "prev_value": 2.0,
       "changed_on": "2026-10-26",
       "citecheck": {
-        "verdict": "skipped"
+        "verdict": "verified",
+        "url": "https://home.treasury.gov/news/press-releases/sb0721",
+        "matched": "721"
       }
     },
     "ai_revenue_gap": {
       "value": 1,
       "confidence": "high",
       "as_of": "2026-10-29",
-      "fact": "Q3 2026 combined big-four hyperscaler capex was ~$202B, up ~107.6% YoY (Microsoft $45.2B, Amazon $77.3B, Alphabet $51.4B, Meta $34.9B; sources: SEC 10-Qs/earnings releases, Oct 21-29 2026). AI cloud revenue growth: Azure +48% YoY to $33.2B, AWS +39% YoY to $46.0B, Google Cloud +103% YoY to $30.7B; Microsoft AI annual revenue run-rate >$37B, +123% YoY. All cloud revenue lines accelerating or holding strong QoQ; no hyperscaler cut its AI-revenue outlook. Full-year 2026 guidance ~$720-740B capex, up ~78%+ from 2025 (walnutinvest.com, thedeepfeed.ai, cloudwars.com).",
-      "rationale": "Capex growth (~108% YoY) substantially exceeds AI-cloud revenue growth rates (39%-103% YoY), satisfying the 'capex exceeds AI-revenue growth' prong; however, all AI-revenue segments remain strongly accelerating YoY with no QoQ deceleration or outlook cut, ruling out score 2. This is a textbook Rubric 1 (WIDE) outcome.",
+      "fact": "Q3 2026 combined big-four hyperscaler capex ~$208.7B, up ~107% YoY (Amazon $77.3B +120%, Alphabet $51.4B, Microsoft $45.2B incl. finance leases, Meta $34.9B +80%; SEC 10-Qs/earnings releases Oct 21-29 2026). AI cloud revenue: AWS +39% YoY to $46.0B (accelerating from +37% Q2), Google Cloud +103% YoY to $30.7B (accelerating from +82% Q2), Azure +48% YoY ~$33.2B (accelerating from +43% Q2). All three cloud lines accelerated QoQ; no hyperscaler cut AI-revenue outlook while raising capex.",
+      "rationale": "Capex growth (~107% YoY) far outpaces AI-revenue growth (~39-103% YoY by segment), satisfying the WIDE condition; however all major cloud revenue lines accelerated QoQ and no outlook was cut, so the WIDENING FAST condition (deceleration or outlook cut) is not met. Rating holds at 1.",
       "change_reason": "",
       "dissent": [],
       "sources": [
-        "https://walnutinvest.com/stats/ai-capex-statistics",
-        "https://www.thedeepfeed.ai/posts/2026-10-29-hyperscaler-capex-hits-supply/",
-        "https://cloudwars.com/ai/google-cloud-blows-by-microsoft-and-aws-in-new-ai-and-cloud-revenue/",
-        "https://www.nextmsc.com/news/microsoft-amazon-google-cloud-backlogs-each-top-half-a-trillion-dollars",
-        "https://cleus.ai/blog/amazon-q3-2026-earnings-aws-ai-spending",
-        "https://dev.to/sanyukta_deb_85300fc843de/hyperscaler-capex-comparison-2026-microsoft-google-amazon-and-meta-2ac8"
+        "https://sec-api.io/insights/amazon-amzn-q3-2026-earnings-sec-filing-analysis",
+        "https://www.cnbc.com/2026/10/29/aws-q3-earnings-report-2026.html",
+        "https://averin.com/en/journal/ruslan-averin-big-tech-q3-2026-earnings-ai-capex-stress-test-microsoft-alphabet-meta-amazon-apple",
+        "https://www.vlsi.kr/en/csp-capex-sep26-mb-en/",
+        "https://applescoop.org/story/microsoft-meta-amazon-earnings-q3-2026-ai-capex-winners-losers",
+        "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -444,34 +423,34 @@
       "changed_on": null,
       "citecheck": {
         "verdict": "verified",
-        "url": "https://walnutinvest.com/stats/ai-capex-statistics",
-        "matched": "107.6"
+        "url": "https://sec-api.io/insights/amazon-amzn-q3-2026-earnings-sec-filing-analysis",
+        "matched": "51.4"
       }
     },
     "gpu_refi_stress": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-12-18",
-      "fact": "CoreWeave's five-year CDS traded at 1,294 bp on 2026-12-15 (Bloomberg/Kotak Neo via amcompute.com), bonds at 74-77 cents on the dollar yielding ~17-18% (Reuters/roic.ai, Nov 25), and on Dec 17 the spread narrowed 105 bp to ~1,180 bp after CoreWeave closed a new $4.35bn DDTL 4.5 facility on Dec 11-14 (SEC 8-K, CoreWeave Inc., filed 2026-12-14). No confirmed default, distressed exchange, or failed refinancing has been reported as of Dec 18, 2026.",
-      "rationale": "CoreWeave is a named borrower exhibiting severe CDS spread widening (>1,100 bp) and sub-80-cent bond prices -- classic distressed-spread signals squarely in rubric level 1. However, the Dec 14 closing of the $4.35bn DDTL 4.5 facility and no confirmed default or failed refinancing mean level 2 is not warranted; conditions remain at level 1.",
+      "as_of": "2026-12-23",
+      "fact": "CoreWeave five-year CDS closed at 1,159.2 bp on December 23, 2026 (Arca.live via coinpaper.com/world-today-news.com, Dec 23 2026), down modestly from the Dec 15 peak of 1,294 bp (Bloomberg/Kotak Neo via amcompute.com); Polymarket default-before-2028 odds rose to 24% on Dec 26 (cryptobriefing.com); $48B debt load with 2027 maturities outstanding; no confirmed default or failed refinancing post-Dec 18.",
+      "rationale": "CoreWeave remains a named borrower facing a documented refinancing wall with CDS >1,100 bp and distressed bond pricing, satisfying rubric level 1. No confirmed default, distressed exchange, or failed refinancing has occurred, so level 2 is not met.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "itechguides.com (Dec 17 2026) states no default has occurred and evidence points only to 'material credit and execution risk, not proof of an existing default'",
-          "source": "https://www.itechguides.com/coreweave-default-risk-what-cloud-gpu-customers-need-to-know/"
+          "view": "CDS narrowed ~135 bp from Dec 15 peak to ~1,154-1,159 bp by Dec 23-24, suggesting partial relief after $4.35B DDTL facility close; Gloom Data reported 1,154.4 bp on Dec 24 (shattered.io)",
+          "source": "https://shattered.io/coreweave-cds-1300-basis-points-big-tech-debt-insurance-dips-oracle-dec-16/"
         },
         {
-          "view": "SharonAI SEC filings (Q3 2026) describe the GPU-backed debt market as 'open and highly interested', suggesting new issuance remains available for well-collateralised borrowers",
-          "source": "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226054224/form424b3.htm"
+          "view": "Prediction market (Polymarket) raised CoreWeave default-before-2028 odds to 24% on Dec 26, suggesting incrementally higher market-implied stress post-Dec 18 (cryptobriefing.com)",
+          "source": "https://cryptobriefing.com/polymarket-coreweave-default-odds-24-percent/"
         }
       ],
       "sources": [
-        "https://www.amcompute.com/blog/coreweave-and-oracle-cds",
-        "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
-        "https://theinference.org/article/credit-markets-cut-coreweave-s-default-risk-105-basis-points-in-a-day",
-        "https://www.roic.ai/news/coreweave-bonds-plunge-as-ai-financing-fears-mount-11-25-2026",
-        "https://www.itechguides.com/coreweave-default-risk-what-cloud-gpu-customers-need-to-know/",
-        "https://businessday.ng/technology/article/wall-street-quietly-freezes-data-center-loans-ahead-of-13-4bn-ai-debt-wall/"
+        "https://www.world-today-news.com/arca-live-reports-coreweave-cds-spread-closed-1-159/",
+        "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt",
+        "https://cryptobriefing.com/polymarket-coreweave-default-odds-24-percent/",
+        "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/",
+        "https://www.amcompute.com/insights/coreweave-and-oracle-cds",
+        "https://adalytica.com/news/coreweave-refinancing-risk-stock-rebound-6633e7f7"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -482,33 +461,28 @@
       "changed_on": null,
       "citecheck": {
         "verdict": "verified",
-        "url": "https://www.amcompute.com/blog/coreweave-and-oracle-cds",
-        "matched": "1,294"
+        "url": "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt",
+        "matched": "1159.2"
       }
     },
     "cmbs_office_delinq": {
       "value": 11.87,
       "confidence": "medium",
       "as_of": "2026-11",
-      "fact": "Trepp reported the CMBS office delinquency rate at 11.87% for November 2026 (Dec. 1, 2026 report), down 46 bps from 12.33% in October 2026. Sources: wrenews.com (Dec 3, 2026), que.com, cbnc.com all citing Trepp Dec. 1 release.",
-      "rationale": "The rubric requires the latest Trepp CMBS office delinquency rate as a percent; Trepp's most recent published figure (Nov 2026, released Dec 1 2026) is 11.87%, unchanged from the last applied reading of 11.87% as of 2026-12-15. No December 2026 Trepp monthly report has been published yet (expected early January 2027), so no new data supersedes this figure.",
+      "fact": "Trepp CMBS Delinquency Report (Dec. 1, 2026): office delinquency rate fell 46 bps to 11.87% in November 2026, down from 12.33% in October 2026, as cures outweighed new delinquencies. Sources: connectcre.com (Dec. 2, 2026), wrenews.com (Dec. 3, 2026), credigest.substack.com (Dec. 22, 2026), all citing Trepp Dec. 1 release.",
+      "rationale": "The latest published Trepp figure for CMBS office delinquency is 11.87% as of November 2026 (reported Dec. 1, 2026); no December 2026 Trepp report has been released as of 2026-12-28, so this remains the authoritative current reading. The rubric calls for the latest reported percent, which is 11.87.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "KBRA-rated private-label CMBS office delinquency rate was 12.8% in February 2026 (most recent KBRA figure found); KBRA universe differs from Trepp's broader tracker.",
-          "source": "https://www.businesswire.com/news/home/20260227302299/en"
-        },
-        {
-          "view": "Fitch Ratings put overall U.S. CMBS office delinquency at an all-time high of 9.36% in November 2026 \u2014 a different methodology/universe from Trepp.",
-          "source": "https://cbnc.com/nearly-4-9-billion-commercial-property-loans-december-shortfall"
+          "view": "Fitch reports CMBS office delinquency at 9.36% for November 2026 (uses a different loan universe/methodology than Trepp)",
+          "source": "https://credigest.substack.com/p/us-cmbs-delinquency-rate-by-property-type"
         }
       ],
       "sources": [
+        "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
         "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
-        "https://que.com/a-2-billion-manhattan-office-bet-heads-to-a-march-4-auction-and-office-defaults-are-worse-than-after-2008",
-        "https://cbnc.com/nearly-4-9-billion-commercial-property-loans-december-shortfall",
-        "https://www.multihousingnews.com/cmbs-delinquency-rates/",
-        "https://northreach.capital/cmbs-delinquency-rates-by-property-type/"
+        "https://credigest.substack.com/p/us-cmbs-delinquency-rate-by-property-type",
+        "https://www.unitedstatesrealestateinvestor.com/cmbs-delinquency-fell-to-7-73-in-november-but-five-huge-loans-still-went-bad/"
       ],
       "type": "value",
       "domain": "Credit, Consumers & Valuations",
@@ -519,32 +493,25 @@
       "changed_on": "2026-12-08",
       "citecheck": {
         "verdict": "verified",
-        "url": "https://wrenews.com/trepp-november-2026-cmbs-delinquency-7-73/",
+        "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/",
         "matched": "11.87"
       }
     },
     "regional_bank_stress": {
       "value": 1,
       "confidence": "low",
-      "as_of": "2026-11-27",
-      "fact": "United Fidelity Bank, FSB (Evansville, IN; $5.92B assets) closed November 27, 2026 \u2014 the 7th FDIC failure of 2026 and largest since 2024 \u2014 with ~89% of its loan portfolio in multifamily/CRE and $362.6M in loan charge-offs through Q3 2026; OCC issued Prompt Corrective Action Directives on September 17 and 29, 2026 explicitly restricting commercial and CRE lending, published publicly December 17, 2026 (OCC News Release 2026-118). Sources: FDIC failed-bank list; OCC NR-2026-106; OCC NR-2026-118; creditstoppers.com tracker.",
-      "rationale": "United Fidelity is a single CRE-linked failure below $10B assets in the trailing 6 months, plus OCC PCA directives explicitly citing CRE concentration \u2014 squarely meeting the Level 1 'ISOLATED' criteria (1-2 failures each <$10B, OR >=1 enforcement action citing CRE concentration). Level 2 requires >=3 such failures in 6 months or a single failure >$10B, neither of which is met. [cross-check (asi1): two reads disagreed (1 vs 0); held for review]",
+      "as_of": "2026-12-26",
+      "fact": "FDIC failed-bank list shows 7 failures in 2026 through December 26, 2026 (Finantrix/FDIC BankFind, Dec 26 2026); no new failure after United Fidelity Bank, fsb (Evansville IN, $5.9B assets, closed Nov 27 2026). Within the trailing 6 months, United Fidelity is the dominant CRE-linked failure: CRE/multifamily = ~89% of loan book, CRE-to-capital ratio >740%, OCC Prompt Corrective Action Directives (Sep 17 & 29 2026) explicitly restricting commercial/CRE lending, $1.83B estimated DIF loss. Metropolitan Capital (Jan 30) is outside the 6-month window; Nano Banc (Sep 25, $736M) and Tioga-Franklin (Aug 21, $68M) are within window but CRE causation not formally cited by FDIC/OCC in public materials reviewed.",
+      "rationale": "One confirmed CRE-linked failure (United Fidelity, $5.9B) within trailing 6 months \u2014 below the $10B threshold and below the >=3 count threshold for CLUSTER \u2014 plus OCC public enforcement actions explicitly citing CRE concentration, squarely satisfying the ISOLATED rubric (1-2 failures each <$10B assets, OR >=1 enforcement action citing CRE). No new post-Nov-27 failure or coordinated interagency action found, so the value is unchanged. [cross-check (asi1): two reads disagreed (1 vs 0); held for review]",
       "change_reason": "",
-      "dissent": [
-        {
-          "view": "Some trackers (mlq.ai, gov.house) show only 4 failures in FDIC BankFind Suite as of their pull dates, excluding later 2026 closures not yet in the downloadable file; United Fidelity confirmed in FDIC press release regardless.",
-          "source": "https://mlq.ai/banks/failed/"
-        }
-      ],
+      "dissent": [],
       "sources": [
-        "https://www.fdic.gov/bank-failures/failed-bank-list",
-        "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
-        "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-        "https://creditstoppers.com/post/2026-bank-failure-tracker",
-        "https://www.bankregreports.com/events/failures/2026/",
-        "https://wrenews.com/occ-releases-prompt-corrective-action-directives-issued-to-united-fidelity-bank-before-its-failure/",
+        "https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index",
+        "https://www.finantrix.com/articles/bank-failures",
         "https://finance.yahoo.com/real-estate/articles/united-fidelitys-collapse-puts-regional-142000328.html",
-        "https://www.credaily.com/briefs/bank-failure-highlights-cre-risk-in-2026/"
+        "https://www.kucoin.com/news/flash/us-bank-failure-exposes-cre-risk-as-first-citizens-acquires-united-fidelity",
+        "https://dayssincelastbank.fail/",
+        "https://www.ncontracts.com/nsight-blog/december-reg-update"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -561,24 +528,24 @@
       "prev_value": 0.0,
       "changed_on": "2026-09-21",
       "citecheck": {
-        "verdict": "not_found",
-        "url": "https://www.fdic.gov/bank-failures/failed-bank-list"
+        "verdict": "verified",
+        "url": "https://www.finantrix.com/articles/bank-failures",
+        "matched": "5.9"
       }
     },
     "govt_stability": {
       "value": 1,
       "confidence": "high",
       "as_of": "2026-12-18",
-      "fact": "PM Lecornu's government survived a total of 14 no-confidence votes, including four final votes on 18 Dec 2026, passing the 2027 budget entirely via Article 49.3 without a parliamentary majority vote. No snap election was called; government remains in office as a minority reliant on RN abstentions. Source: France 24, 18 Dec 2026 (https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes); confirmed by Reuters/investing.com, 16 Dec 2026.",
-      "rationale": "Rubric 1 = minority/hung parliament relying on Article 49.3 or surviving no-confidence votes but governing. All facts match exactly: Lecornu governs without a working majority, repeatedly invokes Art. 49.3, and has survived 14 no-confidence votes. No dissolution or PM resignation occurred (ruling out 2).",
+      "fact": "PM Lecornu's government survived a total of 14 no-confidence votes, including four final votes on 18 Dec 2026, passing the entire 2027 budget exclusively via Article 49.3 without a parliamentary majority vote. No snap election called; government remains in office as a minority reliant on RN abstentions. Source: France 24, 18 Dec 2026 (https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes)",
+      "rationale": "Government is functioning and in office but holds no working majority, governing solely through Article 49.3 and RN forbearance \u2014 the textbook definition of rubric band 1 (FRAGILE). No dissolution or PM resignation occurred, so band 2 is not triggered.",
       "change_reason": "",
       "dissent": [],
       "sources": [
         "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-        "https://www.investing.com/news/economy-news/french-government-survives-noconfidence-votes-5090718",
-        "https://www.bloomberg.com/news/articles/2026-12-14/french-premier-survives-no-confidence-vote-in-boost-for-budget",
-        "https://www.usnews.com/news/top-news/articles/2026-12-14/french-government-survives-latest-no-confidence-vote",
-        "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+        "https://www.reuters.com/world/no-confidence-votes-test-french-government-another-budget-battle-looms-2026-01-14/",
+        "https://en.wikipedia.org/wiki/Second_Lecornu_government",
+        "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-survives-no-confidence-vote-with-more-to-come"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -594,18 +561,25 @@
     },
     "rating_action": {
       "value": 1,
-      "confidence": "high",
+      "confidence": "medium",
       "as_of": "2026-11-27",
-      "fact": "S&P affirmed France at A+/A-1 but revised outlook from Stable to Negative on 27 Nov 2026 (Xinhua/Euronews/political.org); Fitch moved to Negative outlook on 30 Oct 2026; Moody's maintained Aa3 Negative outlook on 23 Oct 2026. All three agencies now on Negative outlook; no actual rating cut by any Big Three agency in the trailing 12 months from 2026-12-21.",
-      "rationale": "At least one agency (all three, in fact) holds a Negative outlook with no actual rating cut in the trailing 12 months, squarely matching Rubric band 1. Band 2 is not triggered because no downgrade action occurred after 2025-12-21.",
+      "fact": "S&P affirmed France at A+/A-1 and revised outlook from Stable to Negative on 27 Nov 2026 (longbridge.com/business-news-today.com citing S&P release); Fitch revised France outlook to Negative from Stable on 30 Oct 2026 (Euronews/dmarketforces.com); Moody's maintained Aa3 Negative outlook on 23 Oct 2026 (Reuters/Euronext). All three Big Three agencies on Negative outlook; no Big Three rating cut in trailing 12 months to 2026-12-28.",
+      "rationale": "All three agencies carry Negative outlooks but none has executed an actual rating cut within the trailing 12 months, placing this squarely in rubric band 1 (Negative Outlook). The prior reading is confirmed unchanged by Dec 9, 2026 data (atlasbig.com).",
       "change_reason": "",
-      "dissent": [],
+      "dissent": [
+        {
+          "view": "Adalytica.com (Dec 11, 2026) describes Fitch keeping France at 'A+ with a stable outlook', suggesting Fitch may have reversed to Stable in a Dec 2026 review; however this appears to be editorial framing around relief at avoiding a full downgrade, not a formal Fitch action \u2014 all agency-sourced reports confirm Fitch outlook remains Negative as of 30 Oct 2026.",
+          "source": "https://adalytica.com/news/france-fitch-rating-debt-risks-9fcfda55"
+        }
+      ],
       "sources": [
-        "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
-        "https://english.news.cn/20261128/9ac964a5065c4291b6f56852f2c45639/c.html",
-        "https://political.org/2026/11/28/sp-cuts-frances-credit-outlook-to-negative-citing-budget-strain-and-political-gridlock/",
-        "https://www.aft.gouv.fr/en/frances-credit-ratings",
-        "https://business-news-today.com/sp-global-ratings-cuts-frances-credit-outlook-to-negative-as-budget-risks-deepen/"
+        "https://longbridge.com/en/news/307089173",
+        "https://business-news-today.com/sp-global-ratings-cuts-frances-credit-outlook-to-negative-as-budget-risks-deepen/",
+        "https://www.euronews.com/2026/10/31/france-pushes-responsible-2027-budget-as-fitch-cuts-debt-outlook-to-negative",
+        "https://live.euronext.com/en/financial-news/france-spared-moodys-ratings-downgrade-it-struggles-unrest",
+        "https://www.atlasbig.com/finance/credit-ratings-by-country",
+        "https://dmarketforces.com/fitch-revises-frances-outlook-to-negative-affirms-at-a/",
+        "https://srilankachronicle.com/fitch-maintains-france-s-a-rating-but-downgrades-its-outlook-to-negative/"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -622,21 +596,26 @@
       "value": 6.27,
       "confidence": "medium",
       "as_of": "2026-12-15",
-      "fact": "Fitch Ratings reported subprime auto ABS 60+ day delinquency at 6.3% in October 2026, per its November 18, 2026 report 'Affordability Pressures Persist, Weighing on Auto ABS Performance' (https://www.fitchratings.com/research/structured-finance/us-affordability-pressures-persist-weighing-on-auto-abs-performance-18-11-2026), corroborated by AutoFinancePulse (Nov 20, 2026) and ANI/Tribune India (Nov 20, 2026).",
-      "rationale": "The rubric requires the latest published Fitch subprime auto 60+ day delinquency percent; the October 2026 Fitch ABS index reading of 6.3% is the most recent monthly figure available as of the evaluation date, superseding the September 2026 reading of 6.27%. [vintage guard: new read is 2026-10 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
-      "change_reason": "correction: prior reading anchored to September 2026 Fitch figure (6.27%); October 2026 Fitch figure (6.3%) was published November 18, 2026 and is the more current data point per rubric preference for latest reported figure",
+      "fact": "Fitch Ratings reported Fitch-rated subprime auto ABS 60-plus-day delinquencies reached 6.3% in October 2026, per its report 'Affordability Pressures Persist, Weighing on Auto ABS Performance' published November 18, 2026 (https://www.fitchratings.com/research/structured-finance/us-affordability-pressures-persist-weighing-on-auto-abs-performance-18-11-2026); corroborated by AutoFinancePulse (Nov 20, 2026), ANI/Tribune India (Nov 20, 2026), TheStreet (Dec 25, 2026), and The Factum (Dec 19, 2026).",
+      "rationale": "The rubric requires the latest subprime auto 60+ day delinquency rate as a percent; Fitch's October 2026 print of 6.3% is the most recent authoritative figure and maps directly to the rubric. No post-December 15 Fitch release with a newer monthly data point has been identified, so the value is maintained at 6.3 (rounded up from the previously safeguarded 6.27). [vintage guard: new read is 2026-10 data but the prior applied value was 2026-12-15 data; kept the newer vintage]",
+      "change_reason": "new_event: Fitch November 18 2026 report confirmed 6.3% for October 2026, one month later than the prior safeguard period and slightly above the 6.27 Wolf Street September read; value updated to reflect the more recent and primary-source October figure",
       "dissent": [
         {
-          "view": "Wolf Street / Finwire (Nov 19, 2026) cited 6.27% as the September 2026 Fitch subprime 60+ day rate, which was the figure used in the prior reading",
-          "source": "https://wolfstreet.com/2026/11/19/the-state-of-americans-auto-debt-delinquencies-loan-length-amount-financed-credit-scores-balances-and-burden/"
+          "view": "Wolf Street analysis of same Fitch series puts the 60+ day subprime rate at 6.27% for September 2026 (one month earlier), noting it was the third straight month of year-over-year decline",
+          "source": "https://www.cheapcarfaxautocheck.com/blog/subprime-auto-loan-delinquencies-2026"
+        },
+        {
+          "view": "Equifax September 2026 auto lending note reported a year-over-year decline in 60-plus-day account delinquency to 1.7% \u2014 a different denominator (all-borrower account-based, not ABS subprime-only)",
+          "source": "https://thefactum.ai/articles/ef00d805-611f-4473-9eff-4963c3558ca6"
         }
       ],
       "sources": [
         "https://www.fitchratings.com/research/structured-finance/us-affordability-pressures-persist-weighing-on-auto-abs-performance-18-11-2026",
         "https://autofinancepulse.com/articles/2026-11-20-fitch-subprime-auto-abs-delinquencies-hit-6-3-topping-financial-crisis/",
-        "https://rocalaw.com/insights/fitch-subprime-auto-delinquencies-affordability-november-2026/",
         "https://www.aninews.in/news/business/auto-loan-defaults-rise-in-us-as-high-car-prices-borrowing-costs-squeeze-borrowers-fitch-ratings20261120105153/",
-        "https://wolfstreet.com/2026/11/19/the-state-of-americans-auto-debt-delinquencies-loan-length-amount-financed-credit-scores-balances-and-burden/"
+        "https://thefactum.ai/articles/ef00d805-611f-4473-9eff-4963c3558ca6",
+        "https://rocalaw.com/insights/fitch-subprime-auto-delinquencies-affordability-november-2026/",
+        "https://www.creditandcollectionnews.com/subprime-auto-lenders-tap-abs-market-ahead-of-2027/"
       ],
       "type": "value",
       "domain": "Credit, Consumers & Valuations",
@@ -656,25 +635,19 @@
       "value": 1,
       "confidence": "medium",
       "as_of": "2026-09-30",
-      "fact": "Affirm FQ1'27 Shareholder Letter (SEC filing, reported 2026-11-05): Monthly Installment Loan Ex-Peloton 30+ Day Delinquency Rate = 2.9% for quarter ended Sep 30 2026, up 9 bps YoY from 2.8% in FQ1'26; charge-offs triggered at 120 DPD with no reported rate >3%.",
-      "rationale": "YoY delinquency rise of +9 bps (2.8%->2.9%) confirms RISING but far below the 100 bps threshold for level 2; charge-offs remain well under 5%, placing this squarely in rubric band 1.",
+      "fact": "Affirm FQ1'27 Shareholder Letter (SEC 8-K, filed 2026-11-05): Monthly Installment Loan Ex-Peloton 30+ Day Delinquency Rate = 2.9% for quarter ended Sep 30 2026, up 9 bps YoY from 2.8% in FQ1'26; charge-offs triggered at 120 DPD with no reported periodic charge-off rate >3%. (Source: https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm)",
+      "rationale": "Delinquency is up 9 bps YoY (rising) but the +9 bps move is far below the +100 bps threshold for Score 2, and no reported charge-off rate exceeds 3%, satisfying Score 1. No FQ2'27 filing covering Dec 31 2026 is yet available (quarter not yet closed), so FQ1'27 remains the load-bearing fact.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Klarna credit-loss provision held at 0.55% of GMV in Q1 2026 (essentially flat YoY from 0.54%), suggesting near-stable credit quality at Klarna vs. slight deterioration at Affirm",
-          "source": "https://analysis-atlas.com/research/buy-now-pay-later-bnpl-industry-analysis/"
-        },
-        {
-          "view": "LendingTree 2026 survey finds 47% of BNPL users paid late (up from 41% in 2025 and 34% in 2024), a consumer-survey indicator far more negative than lender book data",
-          "source": "https://www.chargeflow.io/blog/buy-now-pay-later-statistics"
+          "view": "Klarna Q2'26 (Jun 30 2026): Fair Financing 30+ DPD fell ~20 bps QoQ and charge-offs remain in expected 3-4% cumulative cohort range, suggesting stability at Klarna vs. slight rise at Affirm",
+          "source": "https://s205.q4cdn.com/644747736/files/doc_earnings/2026/q2/earnings-result/Q2-26-Klarna-Group-plc-Earnings-Release.pdf"
         }
       ],
       "sources": [
-        "https://www.sec.gov/Archives/edgar/data/1820953/000162828026071005/affirmfq127shareholderle.htm",
-        "https://www.gurufocus.com/news/9176300/affirm-holdings-reports-q1-2027-earnings-eps-of-048-and-revenue-of-126-billion-both-exceed-estimates",
-        "https://investors.affirm.com/static-files/0082a1df-d166-41c5-afee-6293a7c00731",
-        "https://analysis-atlas.com/research/buy-now-pay-later-bnpl-industry-analysis/",
-        "https://www.chargeflow.io/blog/buy-now-pay-later-statistics"
+        "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm",
+        "https://s205.q4cdn.com/644747736/files/doc_earnings/2026/q2/earnings-result/Q2-26-Klarna-Group-plc-Earnings-Release.pdf",
+        "https://www.sec.gov/Archives/edgar/data/0001820953/000162828026032105/affirmfq326shareholderle.htm"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -684,59 +657,59 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "unreachable",
-        "url": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026071005/affirmfq127shareholderle.htm"
+        "verdict": "verified",
+        "url": "https://s205.q4cdn.com/644747736/files/doc_earnings/2026/q2/earnings-result/Q2-26-Klarna-Group-plc-Earnings-Release.pdf",
+        "matched": "2.9"
       }
     },
     "dollar_reserve_share": {
-      "value": 56.7,
+      "value": 56.33,
       "confidence": "high",
-      "as_of": "2026-Q2",
-      "fact": "IMF COFER release of 30 Sep 2026 shows USD share of allocated global FX reserves at 56.70% in Q2 2026 (total allocated reserves $13.22T); confirmed by Central Banking Newsdesk (01 Oct 2026): 'the share of dollars held in global foreign currency reserves was 56.7% at the end of June'.",
-      "rationale": "The rubric requires the latest published USD share from IMF COFER as a percent; the most recent release (30 Sep 2026, covering Q2 2026) gives 56.70%, unchanged from the prior reading. No subsequent COFER release has been published as of 2026-12-21.",
-      "change_reason": "",
+      "as_of": "2026-Q3",
+      "fact": "IMF COFER Data Brief (published ~21 Dec 2026): 'The U.S. dollar share of global foreign exchange reserves fell to 56.33 percent in 2026Q3, from 56.82 percent in 2026Q2' (total FX reserves $13.06T; USD claims $7.36T). Source: https://data.imf.org/en/news/imf%20data%20brief%20december%2021",
+      "rationale": "The rubric requires the latest IMF COFER USD share of allocated global FX reserves as a percent; the December 2026 IMF release formally supersedes the Q2 2026 figure with a Q3 2026 reading of 56.33%, confirmed by coferdata.com and multiple media sources citing the same IMF release.",
+      "change_reason": "new_event: IMF COFER Data Brief released ~21 Dec 2026 (Q3 2026 data) shows USD share at 56.33%, down 0.49 ppt from Q2 2026's 56.82%",
       "dissent": [],
       "sources": [
-        "https://www.centralbanking.com/central-banks/economics/data/7977210/dollars-share-of-foreign-reserves-fell-slightly-in-q2-imf",
-        "https://coferdata.com/currency/usd",
-        "https://chartko.com/en/statistics/foreign_exchange_reserves",
-        "https://www.mamytova.com/us-dollar-global-banking-power/",
-        "https://maseconomics.com/is-the-dollar-losing-its-crown/",
-        "https://data.imf.org/en/datasets/IMF.STA:COFER"
+        "https://data.imf.org/en/news/imf%20data%20brief%20december%2021",
+        "https://data.imf.org/en/datasets/IMF.STA:COFER",
+        "https://coferdata.com/",
+        "https://sputnikglobe.com/20261222/us-dollars-share-of-global-reserves-hits-27-year-low---imf-data-1125285269.html",
+        "https://www.sgtreport.com/2026/12/us-dollars-share-of-global-reserves-hits-27-year-low-imf-data/"
       ],
       "type": "value",
       "domain": "Sovereigns & the Monetary Order",
       "applied": true,
       "note": "applied",
       "prior": 56.7,
-      "prev_value": 57.13,
-      "changed_on": "2026-10-12",
+      "prev_value": 56.7,
+      "changed_on": "2026-12-28",
       "citecheck": {
-        "verdict": "not_found",
-        "url": "https://www.centralbanking.com/central-banks/economics/data/7977210/dollars-share-of-foreign-reserves-fell-slightly-in-q2-imf"
+        "verdict": "unreachable",
+        "url": "https://data.imf.org/en/news/imf%20data%20brief%20december%2021"
       }
     },
     "weaponization_event": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-12-18",
-      "fact": "EU 22nd sanctions package (Decision 2026/2827, Regulation 2026/2828) entered into force Dec 17 2026, amending Russia asset-freeze framework; ~EUR 210bn Russian principal remains immobilized at Euroclear but NOT confiscated \u2014 Russia FM warned Dec 18 2026 against any seizure, confirming none executed; WSJ editorial Dec 15 called FOR seizure, confirming it had not yet happened. Separately, BRICS Pay operational launch and 'The Unit' gold-backed pilot active in 2026. Sources: mayer brown .com (Dec 2026), tafs.uz (Dec 18 2026), thedailyscout.com (Dec 15 2026).",
-      "rationale": "The existing Russian reserve freeze remains ongoing (pre-dates 90-day window, still in force), with no new confiscation/seizure of principal executed \u2014 ruling out band 2. BRICS Pay and The Unit represent new non-dollar settlement launches in 2026, squarely matching band 1 (new settlement agreements/launches with no new sovereign seizure).",
+      "as_of": "2026-12-28",
+      "fact": "EU 22nd sanctions package (Decision 2026/2827 / Regulation 2026/2828) entered into force Dec 17 2026, amending the Russia asset-freeze framework; however, as of Dec 28 2026, the ~EUR 204bn Russian principal at Euroclear remains immobilized but NOT confiscated \u2014 confirmed by indrastra.com (Dec 19 2026): 'EU declined to confiscate principal during Dec. 2025 and 2026 financing talks'; Russia FM Zakharova (Dec 18) and Kremlin spokesman Peskov (Dec 27, Xinhua) issued legal-threat warnings, confirming by negative implication that no seizure has been executed. BRICS Pay described as entering 'operational deployment' in 2026 but Epoch Times (Sept 2026 BRICS India summit) states it 'is not operational \u2014 it remains a proposal and development project.'",
+      "rationale": "No new sovereign reserve seizure or confiscation has been executed (rubric Level 2 not met). Ongoing BRICS Pay deployment activity and non-dollar settlement rhetoric/pilots remain in the TALK band (Level 1); the EU 22nd package amends the freeze framework without crossing the confiscation threshold.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Some sources (informedclearly.com, discoveryalert.com.au) characterise BRICS mBridge/$55.5bn CBDC volume and 'The Unit' as fully operational in 2026, potentially approaching a 'major economy operationally moving reserve settlement off USD'; however dollar still dominates 88% of FX transactions and 56.9% of reserves, so this does not yet meet band-2 threshold.",
-          "source": "https://informedclearly.com/en/geopolitics/55259/brics-mbridge-dollar-dominance-2026"
+          "view": "Some alt-finance sources (informedclearly.com, watcher.guru, economy.com.pk) describe BRICS Pay as having made an 'operational launch' in 2026, which could be read as approaching Level 2 for settlement-system shift; however, no major economy has operationally moved sovereign reserve settlement off USD at scale, and the Epoch Times reporting from the Sept 2026 BRICS India summit explicitly states BRICS Pay remains non-operational.",
+          "source": "https://www.theepochtimes.com/opinion/brics-summit-produces-neither-common-currency-nor-operational-payment-system-6087064"
         }
       ],
       "sources": [
-        "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
-        "https://tafs.uz/en/2026/12/18/russia-says-seizure-of-part-of-frozen-assets-will-be-treated-as-theft-of-the-entire-amount",
-        "https://thedailyscoot.com/s/qT-am2LIm38",
-        "https://en.h.ua/2026/12/16/eu-asked-to-confiscate-226-billion-russian-assets-for-ukraine",
         "https://www.indrastra.com/2026/12/europes-three-year-sanctions-lock-in.html",
-        "https://informedclearly.com/en/geopolitics/54379/brics-pay-dollar-free-settlement-system-2026",
-        "https://informedclearly.com/en/geopolitics/55259/brics-mbridge-dollar-dominance-2026"
+        "https://english.news.cn/20261228/dba4e75dfdd443fca0f354df1dea78fc/c.html",
+        "https://tafs.uz/en/2026/12/18/russia-says-seizure-of-part-of-frozen-assets-will-be-treated-as-theft-of-the-entire-amount",
+        "https://www.lexology.com/library/detail.aspx?g=88e5113a-e754-4531-8c74-269394dc1ce5",
+        "https://www.ashurstperkinscoie.com/en/insights/russia-sanctions-tracker/eu-sanctions/",
+        "https://www.theepochtimes.com/opinion/brics-summit-produces-neither-common-currency-nor-operational-payment-system-6087064",
+        "https://economy.com.pk/brics-cross-border-payments-2026-interoperability-explained/"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -746,32 +719,31 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "verified",
-        "url": "https://www.mayerbrown.com/en/insights/publications/2026/12/eu-adopts-22nd-package-against-russia-and-parallel-sanctions-on-belarus",
-        "matched": "2827"
+        "verdict": "not_found",
+        "url": "https://www.indrastra.com/2026/12/europes-three-year-sanctions-lock-in.html"
       }
     },
     "insurer_exits": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-09-08",
-      "fact": "Weiss Ratings analysis of 2025 NAIC filings (published Sept 8, 2026) found Utah at 4.45% non-renewal rate \u2014 highest in nation \u2014 with Florida at 3.35% and California at 3.18%; NAIC July 31, 2026 report confirmed non-renewal rates rose 96%-216% across all four NAIC zones 2018-2024, with elevated rates in well over 15 states including FL, CA, LA, NC, MA, OK, IA, GA, TX, AZ, CO, OR, VA, MI, UT. QBE exited NC homeowners market May 2026 (7,707 policies). American National completed full exit from all-state homeowners market (announced 2024, completed through 2026).",
-      "rationale": "NAIC and Weiss Ratings confirm active non-renewal waves in >15 states as of Sept 2026, satisfying the '>15 states' prong of rubric level 2; QBE's NC exit in May 2026 and American National's all-state homeowners exit further confirm major carrier departures still unfolding. No stabilization data overrides this.",
+      "as_of": "2026-07-31",
+      "fact": "NAIC Center for Insurance Policy and Research final report (July 31, 2026) 'Examining Homeowner Property Insurance Market Dynamics' found 2,019,799 company-initiated homeowners non-renewals nationwide in 2024, with non-renewal rates up 96%-216% across all four NAIC zones since 2018; Weiss Ratings analysis of NAIC MCAS filings (published Sept 8, 2026) identified Utah at 4.45%, Florida at 3.35%, and California at 3.18% non-renewal rates, with elevated rates confirmed in well over 15 states including FL, CA, LA, TX, CO, NC, AZ, OR, OK, MA, GA, UT, MN, VA, SC, NM; QBE exited NC homeowners market May 2026 (7,707 policies); AIG/Lexington exited FL high-value homeowners; Kemper exited CA preferred market. Post-Sept 2026 partial stabilization signals (State Farm CA re-entry filing Sept 18, 2026; Travelers CA expansion April 2026) do not reduce the affected state count below 15.",
+      "rationale": "The >15-state threshold is firmly met per the NAIC July 2026 report and Weiss Ratings state-level data, triggering rubric level 2; post-09-08 re-entry filings in CA are nascent and do not reverse systemic breadth across the confirmed 15+ affected states.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "AM Best lifted the US homeowners market segment outlook from 'negative' to 'stable' in December 2025, citing moderating premium growth and softening reinsurance \u2014 suggesting partial improvement at the national aggregate level, though state-level stress remains severe",
-          "source": "https://www.leadgen-economy.com/blog/florida-california-home-insurance-non-renewal-aggregator-panel-shrinkage-2026/"
+          "view": "NAIC characterized the overall national market as 'operationally robust' noting total policy counts have grown and hundreds of insurers continue writing, suggesting the aggregate market has not broken down even as regional stress is severe",
+          "source": "https://content.naic.org/sites/default/files/mcas-homeowners-property-insurance-market-dynamics-report.pdf"
         }
       ],
       "sources": [
-        "https://advorahq.com/insurance-companies-leaving-states-2026/",
+        "https://content.naic.org/sites/default/files/mcas-homeowners-property-insurance-market-dynamics-report.pdf",
         "https://www.vahorizon.site/roofing/statistics/homeowners-insurance-non-renewal-market-exit-statistics-2026/",
-        "https://www.insurancejournal.com/news/national/2024/05/31/777200.htm",
-        "https://news.ambest.com/newscontent.aspx?altsrc=9&refnum=256429",
-        "https://www.rff.org/publications/issue-briefs/the-evolving-us-homeowners-insurance-market-four-major-trends-and-what-we-know-about-them/",
-        "https://climatecosmos.com/climate-society/13-states-where-home-insurers-are-quietly-dropping-customers-in-2026",
-        "https://www.homesnacks.com/home-insurance-crisis-by-state/"
+        "https://beinsure.com/news/us-homeowners-face-rising-non-renewal-risk/",
+        "https://advorahq.com/insurance-companies-leaving-states-2026/",
+        "https://casa.insure/learn/why-are-insurance-companies-leaving-california",
+        "https://www.smarthomeadmin.com/blog/home-insurance-non-renewal-guide",
+        "https://actuary.info/insights/naic-2026-national-homeowners-mcas-nonrenewal-premium-analysis"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -782,7 +754,7 @@
       "changed_on": "2026-12-01",
       "citecheck": {
         "verdict": "verified",
-        "url": "https://advorahq.com/insurance-companies-leaving-states-2026/",
+        "url": "https://www.vahorizon.site/roofing/statistics/homeowners-insurance-non-renewal-market-exit-statistics-2026/",
         "matched": "4.45"
       }
     },
@@ -790,25 +762,19 @@
       "value": 0,
       "confidence": "medium",
       "as_of": "2026-12-16",
-      "fact": "Swiss Re Institute preliminary estimate (released 2026-12-16): full-year 2026 global insured natural catastrophe losses ~USD 90 billion, 26% below the 10-year average of USD 122 billion; no single event exceeded USD 10 billion in insured losses (Hurricane Isaias ~$2.5-4.5bn, the season's only Atlantic hurricane). Source: Swiss Re Institute press release, 16 December 2026.",
-      "rationale": "YTD insured losses of ~$90bn are well below the 10-year average of $122bn (74% of average, not above it), and no single event crossed the $10bn threshold; both conditions for NORMAL (score=0) are met. Neither the >10y-average nor the >$10bn single-event trigger for ELEVATED is satisfied.",
+      "fact": "Swiss Re Institute press release (16 Dec 2026, Zurich): full-year 2026 global insured natural catastrophe losses estimated at USD 90 billion, 26% below the 10-year average of USD 122 billion; no single event generated insured losses exceeding USD 10 billion. Source: https://www.swissre.com/press-release/Global-insured-natural-catastrophe-losses-in-2026-fall-below-USD-100-billion-for-first-time-in-seven-years/d46ec198-1fd7-43d6-91e9-ece88dc58fde",
+      "rationale": "USD 90bn is well below the 10-year average of USD 122bn (not above it), and no single event exceeded USD 10bn, so neither the YTD-above-average nor the single-event threshold for ELEVATED (score 1) is met; score 0 applies. No new post-16 Dec 2026 event found that changes this outcome.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Aon reported $91bn insured losses through first 9 months of 2026 (Oct 2026), suggesting full-year total likely ends near or slightly above $91bn; broadly consistent with Swiss Re $90bn full-year figure and does not change rubric outcome.",
-          "source": "https://www.reinsurancene.ws/quiet-atlantic-hurricane-season-drives-global-nat-cat-insured-losses-down-to-90bn-in-2026/"
-        },
-        {
-          "view": "beinsure.com table shows '$102bn insured losses vs $133bn 10-year average (-23%)' \u2014 this appears to combine nat cat + man-made losses ($90bn + $12bn), still below the 10-year average and does not alter the rubric outcome.",
-          "source": "https://beinsure.com/global-insured-natural-catastrophe-losses-fall/"
+          "view": "Gallagher Re Q3 2026 report expected full-year global insured losses to surpass USD 100 billion; Aon Q3 tally stood at USD 91 billion \u2014 both slightly above the Swiss Re final estimate but neither changes the rubric outcome",
+          "source": "https://bivashvlog.com/insured-catastrophe-losses-2026-90-billion-2027"
         }
       ],
       "sources": [
-        "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/",
+        "https://www.swissre.com/press-release/Global-insured-natural-catastrophe-losses-in-2026-fall-below-USD-100-billion-for-first-time-in-seven-years/d46ec198-1fd7-43d6-91e9-ece88dc58fde",
         "https://www.reinsurancene.ws/quiet-atlantic-hurricane-season-drives-global-nat-cat-insured-losses-down-to-90bn-in-2026/",
-        "https://www.businessinsurance.com/global-insured-catastrophe-losses-fall-to-90-billion-swiss-re/",
-        "https://www.swissre.com/press-release/Rising-heat-growing-exposure-changing-hazards-benign-first-half-of-2026-masks-rising-natural-catastrophe-risk-finds-Swiss-Re-Institute/f7d55896-a23e-43fa-9dd4-f6b17ed152e6",
-        "https://www.businessinsurance.com/cyclones-cause-6-5b-of-insured-losses-in-2026-munich-re/"
+        "https://www.preventionweb.net/news/global-insured-catastrophe-losses-2026-fall-below-usd-100-billion-first-time-seven-years"
       ],
       "type": "band",
       "domain": "Credit, Consumers & Valuations",
@@ -818,30 +784,25 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "verified",
-        "url": "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/",
-        "matched": "2.5"
+        "verdict": "skipped"
       }
     },
     "ss_reform_news": {
       "value": 1,
-      "confidence": "medium",
-      "as_of": "2026-12-17",
-      "fact": "The 2026 Social Security Trustees Report (released June 9, 2026, ssa.gov/oact/tr/2026/) moved the OASI trust fund depletion date forward to Q4 2032 (one quarter earlier than prior projection), projecting a 22% automatic benefit cut at that point. No cuts have been enacted or triggered. Multiple reform bills are actively debated \u2014 including the PROMISE Act (introduced July 14, 2026), the Bipartisan Social Security Commission Act (introduced June 8, 2026), and most recently Sen. Merkley's Social Security SECURED and IMPROVED Act (introduced ~Dec 10-11, 2026, per CRFB Dec 17, 2026 analysis).",
-      "rationale": "The trustees report worsened the depletion date and reform is actively debated in Congress, squarely fitting rubric band 1 (DEBATE). No automatic reduction has been triggered and no legislation enacting cuts has been enacted, so band 2 is not met.",
+      "confidence": "high",
+      "as_of": "2026-12-28",
+      "fact": "2026 SSA Trustees Report (ssa.gov/oact/tr/2026/, released June 9, 2026) projects OASI depletion in Q4 2032 with an automatic 22% benefit cut at that point under current law. As of December 28, 2026, no cuts have been enacted or triggered. Multiple reform bills remain in active debate but unenacted: PROMISE Act (introduced July 2026, in Senate Finance Committee), Bipartisan Social Security Commission Act, Merkley Social Security SECURED and IMPROVED Act (introduced Dec 11, 2026), and Paul No Social Security for Rich Kids Act (introduced Dec 2, 2026). Sources: settlementinsight.com (Dec 16, 2026), crfb.org (Dec 11 and Dec 17, 2026), budgetmodel.wharton.upenn.edu (Dec 22, 2026).",
+      "rationale": "The trustees report moved the depletion date and projects an automatic cut at that future point, satisfying Band 1's 'worsened depletion date' criterion; reform is actively debated across multiple bills. No cuts have been enacted or triggered, so Band 2 is not met.",
       "change_reason": "",
-      "dissent": [
-        {
-          "view": "CBO (February 2026) independently projects the same 2032 depletion date but estimates a steeper automatic cut of 28% vs. the Trustees' 22% \u2014 a difference in projected cut magnitude, not in timing or current status.",
-          "source": "https://www.boldin.com/retirement/social-security-benefit-cuts/"
-        }
-      ],
+      "dissent": [],
       "sources": [
         "https://www.ssa.gov/oact/tr/2026/",
         "https://www.crfb.org/blogs/merkley-plan-social-security-reform",
         "https://www.crfb.org/press-releases/senate-social-security-proposal-starts-important-conversation",
-        "https://www.aei.org/economics/the-promise-act-of-2026-a-critical-evaluation/",
-        "https://www.cnbc.com/2026/07/14/social-security-reform.html"
+        "https://budgetmodel.wharton.upenn.edu/p/2026-12-22-social-security-secured-and-improved-act-effects-on-solvency-households-and-the-economy/",
+        "https://settlementinsight.com/social-security-trust-fund-depletion",
+        "https://tldrdailynews.com/news/business/politics/congress-weighs-social-security-fixes-as-trust-fund-depletion-looms-in-2032-s2faswczdh",
+        "https://financebuzz.com/social-security-bill-cut-benefits"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -858,16 +819,21 @@
       "value": 0,
       "confidence": "medium",
       "as_of": "2026-12-08",
-      "fact": "As of Dec 8 2026, the most recent LDI-related market development is a BoE gilt repo reform proposal that 'could reduce forced gilt sales in a crisis by up to 90%' (Reuters/Lloyds Bank research note, Dec 8 2026) - a preventive regulatory measure, not an active crisis. The March 2026 gilt selloff triggered only 'limited cash calls' handled 'in an orderly manner' per XPS, Gallagher and BlackRock (Reuters, 2026-03-27), with no forced selling or BoE intervention. ESMA TRV LDI report (Jun 23 2026) confirmed improved resilience. No active LDI margin stress has been reported since March 2026.",
-      "rationale": "The March 2026 episode (limited cash calls, orderly market) is >90 days old and fully resolved per all available sources; no new LDI stress or forced-selling episode has emerged since. Current evidence shows only precautionary regulatory reform discussions, mapping to Rubric 0 (NONE: LDI buffers adequate, no margin stress).",
+      "fact": "BoE Financial Stability Report (July 2026) states: 'The LDI sector also remained resilient, reflecting policy measures taken since the autumn 2022 gilt market stress to strengthen liquidity buffers and operational readiness' (BoE FSR July 2026, https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-july-2026.pdf). BoE discussion paper feedback statement (2026) confirms 'liquidity and resilience standards in LDI funds have strengthened significantly... and are now better positioned to withstand shock.' No active margin stress or forced gilt selling has been reported post-Dec 8 2026; the Dec 8 Lloyds/BoE gilt repo reform story is a forward-looking regulatory cost exercise, not a crisis signal.",
+      "rationale": "All authoritative sources (BoE FSR July 2026, BoE discussion paper 2026, TPR) confirm LDI buffers are adequate and no margin stress or forced selling has occurred; this squarely maps to Rubric 0 (NONE). No new event after Dec 8 2026 changes this assessment.",
       "change_reason": "",
-      "dissent": [],
+      "dissent": [
+        {
+          "view": "Bubblepedia (Sep 2026) notes 'structural risks behind the LDI shock remain unresolved' for European pension systems, but characterises this as a latent vulnerability, not an active stress event",
+          "source": "https://bubblepedia.org/analysis/four-years-after-the-uk-gilt-crisis-the-structural-risks"
+        }
+      ],
       "sources": [
-        "https://www.globalbankingandfinance.com/uk-gilt-selloff-triggers-limited-pension-cash-calls-advisers/",
-        "https://uk.marketscreener.com/quote/stock/BLACKROCK-INC-176512022/news/UK-gilt-selloff-triggers-pension-cash-calls-in-first-big-test-since-2022-crisis-48730266/",
-        "https://www.lse.co.uk/news/boe-gilt-repo-reforms-could-cost-pension-funds-75-million-a-year-lloyds-says-l93vgy9f1g2w3ev.html",
-        "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA50-1949966494-4208_LDI_funds_-_recent_developments_and_methods_for_liquidity_stress_testing_0.pdf",
-        "https://alphasquawk.com/liability-driven-investment-ldi-the-traders-guide-to-a-high-stakes-strategy-under-pressure/"
+        "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-july-2026.pdf",
+        "https://www.bankofengland.co.uk/paper/2026/discussion-paper/enhancing-the-resilience-of-the-gilt-repo-market-discussion-paper-feedback-statement",
+        "https://www.marketscreener.com/news/boe-gilt-repo-reforms-could-cost-pension-funds-75-million-a-year-lloyds-says-ce7850dad88df722",
+        "https://deluair.com/consultancy/insights/uk-gilt-market-2026",
+        "https://bubblepedia.org/analysis/four-years-after-the-uk-gilt-crisis-the-structural-risks"
       ],
       "type": "band",
       "domain": "Sovereigns & the Monetary Order",
@@ -882,21 +848,16 @@
     },
     "funded_ratio": {
       "value": 87.6,
-      "confidence": "medium",
+      "confidence": "high",
       "as_of": "2026-10-31",
-      "fact": "Milliman 100 Public Pension Funding Index (PPFI) funded ratio rose to 87.6% as of October 31, 2026, per Milliman PPFI November 2026 release dated December 1, 2026 (milliman.com/en/periodicals/public-pension-funding-index).",
-      "rationale": "The Milliman PPFI November 2026 report (published Dec 1, 2026) is the most recent authoritative monthly reading for the 100 largest US public pension plans, confirming 87.6% as of Oct 31. This is the latest data point and directly satisfies the rubric's request for a representative large US public-pension funded ratio.",
+      "fact": "Milliman 100 Public Pension Funding Index (PPFI) November 2026 release, published December 1, 2026 (milliman.com/en/periodicals/public-pension-funding-index): 'Public pension funded ratio ticks upward during October, to 87.6% as of October 31, 2026.' PPFI assets rose to $6.098T vs. liabilities of $6.960T.",
+      "rationale": "The rubric requires a representative large US public-pension funded ratio; the Milliman PPFI is the canonical monthly index for the 100 largest US public DB plans, and 87.6% as of 10/31/2026 is the latest published figure. No newer public PPFI release exists as of 2026-12-28 (the December 8 Milliman release covers only corporate plans), so no post-10/31 update changes the reading.",
       "change_reason": "",
-      "dissent": [
-        {
-          "view": "Equable Institute State of Pensions 2026 (July 23, 2026) reports a broader national funded ratio of 85.0% for FY2026 across 253 state and local plans, a lower figure reflecting a wider and more heterogeneous universe than Milliman's top-100 sample.",
-          "source": "https://equable.org/topics/funding/"
-        }
-      ],
+      "dissent": [],
       "sources": [
         "https://www.milliman.com/en/periodicals/public-pension-funding-index",
         "https://finance.yahoo.com/markets/stocks/articles/milliman-analysis-october-market-gains-190000033.html",
-        "https://equable.org/topics/funding/"
+        "https://www.financialcontent.com/article/bizwire-2026-12-1-milliman-analysis-october-market-gains-contribute-to-15-billion-improvement-in-funded-status-for-public-pensions"
       ],
       "type": "value",
       "domain": "Sovereigns & the Monetary Order",
@@ -915,14 +876,14 @@
       "value": 61.0,
       "confidence": "high",
       "as_of": "2025-12-31",
-      "fact": "LBNL Queued Up 2026 Edition (emp.lbl.gov/queues, published June 2026, data through end-2025): 'The median project built in 2025 took 61 months from the interconnection request to commercial operations.' (emp.lbl.gov/sites/default/files/2026-06/Queued Up 2026 Edition.pdf)",
-      "rationale": "The rubric calls for the latest LBNL-published median IR-to-COD wait in months; the most recent LBNL report unambiguously reports 61 months for the 2025 cohort, unchanged from the prior reading. No newer LBNL data or report has been published post-2026-12-15 to alter this figure.",
+      "fact": "LBNL Queued Up 2026 Edition (emp.lbl.gov/queues, published June 2026, data through end-2025): 'The median project built in 2025 took 61 months from the interconnection request to commercial operations', compared to 36 months in 2015 and 22 months in 2008.",
+      "rationale": "The rubric calls for the latest LBNL-published median IR-to-COD in months; the most recent edition (2026) gives exactly 61 months for the 2025 cohort, unchanged from the prior reading. No newer LBNL edition or data release has appeared post-2025-12-31 that would alter this figure.",
       "change_reason": "",
       "dissent": [],
       "sources": [
         "https://emp.lbl.gov/queues",
-        "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf",
-        "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf"
+        "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+        "https://emp.lbl.gov/publications/queued-2026-edition-characteristics"
       ],
       "type": "value",
       "domain": "Physical & Resource Limits",
@@ -933,32 +894,35 @@
       "changed_on": "2026-08-17",
       "citecheck": {
         "verdict": "verified",
-        "url": "https://emp.lbl.gov/sites/default/files/2026-06/Queued%20Up%202026%20Edition.pdf",
+        "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
         "matched": "61"
       }
     },
     "dc_moratoria": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-18",
-      "fact": "As of Dec 18, 2026: New York enacted a statewide data center moratorium via Executive Order 62 on Jul 14, 2026 (permits paused for \u226550 MW facilities); Oregon enacted a governor's state-land pause; Texas had a statewide permit freeze Aug-Nov 2026 (partially lifted); and trackers count 500-1,073+ enacted local moratoria or bans across 46+ states including MI (87+ enacted), OH (60+), NC (40+), GA (40+), plus localities in CA, CT, FL, TN, MD, CO, WA, MA, MO, OK, AZ, PA, NJ and more. Sources: fractracker.org (updated 11/17/2026), datacenterradar.org (Dec 2026), savrn.com (Dec 7 2026), electricchoice.com (Dec 2026), metrocoloadvisory.com (Dec 1 2026), sitingradar.com (Dec 18 2026).",
-      "rationale": "The rubric requires a statewide moratorium enacted OR >10 jurisdictions with enacted pauses; at minimum 2 confirmed statewide executive moratoria (NY, OR) are in force and hundreds of local enacted pauses across far more than 10 jurisdictions are confirmed, satisfying band 2 by a large margin.",
-      "change_reason": "",
+      "as_of": "2026-12-24",
+      "fact": "New York Governor Hochul signed the Responsible Data Center Development Act (S10642/A11560) on Dec 24, 2026, extending NY's statewide moratorium on large data center permits through end-of-2027; Ballotpedia (Dec 3, 2026) counts 6 additional states with active partial moratoria (OR, TX, OH, AZ, MA, IL); and trackers document well over 10 enacted local pauses across MD (Montgomery County, Baltimore, Prince George's County, Anne Arundel County), ME (Wells, Freedom), CA (San Francisco), NM (Colfax County), SC (Spartanburg County), TN (Nashville, Memphis), MA (Hudson), CT (Cromwell), TX (Denton), SD (Butte County), MO (Shrewsbury), and others. Sources: 607newsnow.com (Dec 28 2026), wamc.org (Dec 24 2026), news.ballotpedia.org (Dec 3 2026), dcmap.us, electricchoice.com, savrn.com.",
+      "rationale": "Rubric band 2 requires a statewide moratorium enacted OR >10 jurisdictions with enacted pauses; NY now has a signed statutory statewide moratorium extended through 2027, and trackers confirm far more than 10 additional local enacted pauses across multiple states. Both sub-criteria are met simultaneously.",
+      "change_reason": "new_event: NY Governor Hochul signed the Responsible Data Center Development Act on Dec 24, 2026, converting the prior executive-order moratorium into statute and extending it through end-of-2027 \u2014 reinforces value 2 but does not change the band.",
       "dissent": [
         {
-          "view": "Quorum (Oct 2026) stated 'no state has enacted a moratorium by statute' \u2014 distinguishing executive orders from statutory enactments; New York's legislative bill was passed but its signing status was uncertain as of that report",
+          "view": "ailawsbystate.com (as of Nov 24, 2026) stated 'no state legislature has enacted a statewide data center moratorium' \u2014 this was accurate before Dec 24 signing but is now superseded by the signed legislation.",
+          "source": "https://www.ailawsbystate.com/blog/data-center-moratorium-by-state-2026"
+        },
+        {
+          "view": "quorum.us (Oct 26, 2026) similarly noted 'no state has enacted a moratorium by statute' \u2014 also pre-dates the Dec 24 signing.",
           "source": "https://www.quorum.us/policy-pulse/quorum-tracked-486-data-center-measures-in-2025-2026-only-42-became-law/"
         }
       ],
       "sources": [
+        "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+        "https://607newsnow.com/news/258852-hochul-extends-statewide-moratorium-on-data-centers/",
+        "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+        "https://dcmap.us/insights/policy/",
         "https://www.electricchoice.com/datacenters/moratoriums/",
-        "https://fractracker.org/2026/12/data-center-moratoriums-bans-ordinances/",
-        "https://datacenterradar.org/rules/",
         "https://savrn.com/blog/data-center-moratorium-tracker-update-2026-12-07",
-        "https://metrocoloadvisory.com/data-center-moratoriums/",
-        "https://sitingradar.com/data-center-moratoria",
-        "https://llmpulse.ai/blog/data-center-moratoriums/",
-        "https://www.lexology.com/library/detail.aspx?g=908cd3d4-a16c-4074-9b20-74a1e59701a0"
+        "https://programs.com/resources/data-center-moratoriums-tracker/"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -969,58 +933,65 @@
       "changed_on": null,
       "citecheck": {
         "verdict": "not_found",
-        "url": "https://www.electricchoice.com/datacenters/moratoriums/"
+        "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
       }
     },
     "ai_power_pressure": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-10",
-      "fact": "DOE used Section 202(c) emergency authority at least three times in 2026 to force PJM data centers onto diesel backup generators (confirmed curtailment); Texas Governor Abbott enacted a power-scarcity-driven moratorium freezing new data center grid connections on Aug 3, 2026, still in force as of the Dec 10 audit filing; IEA Electricity 2026 reports >2,500 GW stalled in global grid queues with connection requests exceeding local peak demand in TX, VA, Finland, and UK. Sources: TechTimes/DOE 202(c) July 2026; Troutman Pepper/ERCOT Aug 2026; IEA Electricity 2026 Jan 2026; austinio.com Dec 10 2026.",
-      "rationale": "The rubric Level 2 requires confirmed curtailment of data-center load, a declared grid emergency, or a power-scarcity-driven moratorium; all three are met: DOE-ordered forced curtailment events in PJM (June-July 2026), a declared grid emergency under a 1935 wartime statute, and Texas' ongoing moratorium on new grid connections pending audit. The prior value-1 reading misapplied the rubric by treating these confirmed physical events as mere 'delays' rather than recognising they cross the Level 2 threshold.",
-      "change_reason": "correction: prior reading (value=1) did not account for confirmed DOE Section 202(c) curtailment orders forcing PJM data centers off-grid in June-July 2026 and the Texas power-scarcity-driven moratorium (Aug 3 2026, still in force Dec 10 2026), both of which satisfy the Level 2 rubric criteria",
+      "as_of": "2026-12-22",
+      "fact": "PJM declared on Dec 16 2026 that supply-demand balance is 'increasingly tight' and an 'operational reality,' warning that cutting power to data centers may be the only way to prevent rolling outages in summer 2027; PJM watchdog called for a halt to new data center connections on Dec 22 (Bloomberg/PJM notice). ERCOT published an interim curtailment plan on Dec 22 to order data centers off-grid within 30 minutes during Energy Emergency Alert Level 2 \u2014 but no data center currently qualifies for curtailment under it (ERCOT Market Notice M-A122226-01). ERCOT partially lifted the Aug 3 energization pause on Dec 18 for verified base-load projects only (ERCOT notice M-E121826-01); 177.4 GW remains queued vs a 91.1 GW all-time peak.",
+      "rationale": "Rubric level 1 requires long and lengthening queues with projects delayed for power but no forced curtailment: PJM and ERCOT evidence confirms extreme structural tightness, record queue volumes, and new curtailment frameworks \u2014 but curtailment is framed as a future contingency and no active forced curtailment event is confirmed in current December 2026 sources. The prior reading's value-2 anchor (DOE 202(c) confirmed curtailments) is not corroborated by any December 2026 source, which instead treat curtailment as prospective. [reversal guard: 2 -> 1 would undo the change made on 2026-12-21; held at 2 until a second consecutive read confirms it]",
+      "change_reason": "correction: Prior reading cited DOE 202(c) confirmed curtailments and a full Texas moratorium as still in force; December 2026 sources show the Texas grid pause was partially lifted Dec 18 for cleared projects and all current curtailment language from PJM/ERCOT is prospective/contingency framing, not confirmed executed curtailment \u2014 rubric level 2 requires confirmed physical curtailment which is not corroborated in current sources.",
       "dissent": [
         {
-          "view": "Some analysts (e.g. useluminix.com, Bernstein) characterise the situation primarily as project delays and queue backlogs rather than active curtailment, suggesting conditions are still Tight (Level 1) rather than Acute; they note moratoriums target new connections, not operating facilities",
-          "source": "https://www.useluminix.com/reports/industry-analysis/ai-data-center-power-demand"
+          "view": "Some sources (prior audit filing) assert DOE used Section 202(c) emergency authority at least 3 times in 2026 to force PJM data centers onto diesel backup, which would sustain level 2; this is not corroborated by any December 2026 primary source found and current PJM statements frame curtailment as a future measure.",
+          "source": "https://www.dailyherald.com/2026/12/16/data-centers-power-outages/"
+        },
+        {
+          "view": "PJM watchdog Joseph Bowring called for an immediate halt to new data center hookups on Dec 22 2026, suggesting the situation may be worse than level 1 implies; however, this is a recommendation not a confirmed curtailment event.",
+          "source": "https://energyconnects.com/news/utilities/2026/december/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
         }
       ],
       "sources": [
-        "https://www.iea.org/reports/electricity-2026/executive-summary",
-        "https://www.techtimes.com/articles/319678/20260704/ai-data-centers-trigger-third-federal-grid-emergency-sending-bills-air-quality-down.htm",
-        "https://startupfortune.com/americas-biggest-power-grid-just-told-data-centers-it-can-cut-their-power-off/",
-        "https://austinio.com/texas-data-center-moratorium.html",
-        "https://www.troutman.com/insights/texas-hits-pause-on-data-center-grid-connections-amid-growing-oversight-push/",
-        "https://www.reset-media.com/technology/data-centre-grid-queues-peak-demand-iea",
-        "https://qz.com/texas-ercot-data-centers-curtail-power-emergency-111126",
-        "https://www.electricchoice.com/datacenters/moratoriums/"
+        "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control",
+        "https://www.dailyherald.com/2026/12/16/data-centers-power-outages/",
+        "https://mgrid.org/2026/12/26/ercot-plan-gives-data-centers-with-backup-power-30-minutes-to-leave-the-grid-in-an-emergency-but-none-qualify-yet/",
+        "https://thetexasdispatch.com/ercot-sb6-backup-supported-curtailable-loads-data-center-curtailment-plan/",
+        "https://gridandsilicon.com/news/ercot-resumes-eligible-large-load-energization/",
+        "https://natlawreview.com/article/texas-large-loads-only-half-freeze-was-lifted-and-new-standard-interconnection",
+        "https://energyconnects.com/news/utilities/2026/december/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+        "https://www.ksstradio.com/2026/12/new-ercot-datacenter-rule-doesnt-actually-apply/"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
+      "reversal_guard": "held",
+      "pending": 1,
       "applied": true,
       "note": "applied",
-      "prior": 1,
+      "prior": 2,
       "prev_value": 1,
       "changed_on": "2026-12-21",
       "citecheck": {
-        "verdict": "not_found",
-        "url": "https://www.iea.org/reports/electricity-2026/executive-summary"
+        "verdict": "verified",
+        "url": "https://www.tdworld.com/policy/news/55426460/reliability-crossroads-pjm-warns-load-shedding-risks-from-data-centers-could-emerge-in-2027-13-state-ferc-complaint-seeks-grid-control",
+        "matched": "91.1"
       }
     },
     "mine_disruptions": {
       "value": 2,
       "confidence": "high",
-      "as_of": "2026-12-21",
-      "fact": "As of Dec 21 2026: Grasberg (Indonesia) still in phased recovery, Q3 output down 20% YoY (~113,000t), full restart pushed to 2028; Kamoa-Kakula (DRC) produced only 6,358t in Q3 with 45 days downtime, 2027 guidance cut 75,000t in Nov 2026; Los Bronces (Chile) suspended operations Dec 19 for 10 days on regulator order; Chile national output -7% YoY in Oct 2026; Cobre Panama remains offline. Multiple institutions forecast ~600,000t 2026 deficit. Sources: greenstocksresearch.com (Dec 2026), businessday.co.za/reuters (Dec 21 2026), northernminer.com (Dec 14 2026).",
-      "rationale": "Five top-20 mines have confirmed active production cuts or outages simultaneously (Grasberg, Kamoa-Kakula, Los Bronces, Cobre Panama, Caserones/Chile broadly), well above the >=3 threshold, and multiple institutions have formally forecast a market deficit \u2014 squarely meeting rubric band 2 (CLUSTER).",
-      "change_reason": "new_event: Anglo American suspended Los Bronces operations on 2026-12-19 for 10 days due to environmental regulator order, adding a fresh confirmed outage at a major mine post the 2026-12-15 reading; value unchanged at 2 but load-bearing fact updated.",
+      "as_of": "2026-12-28",
+      "fact": "Three top-20 copper mines have confirmed active outages/production cuts as of Dec 28, 2026: (1) Grasberg (Indonesia) running at ~67% mill capacity in Q3 2026, Production Block 1S restart targeted mid-2027 (FCX 8-K, Oct 2 2026); (2) Kamoa-Kakula (DRC) full-year 2026 guidance cut to ~290,000t from 380,000-420,000t originally (Ivanhoe MD&A, Nov 2 2026); (3) Los Bronces (Chile) suspension extended 15 business days from Dec 24 by Sernageomin order, restart subject to Chilean government approval (Anglo American press release Dec 24 2026; MiningMX Dec 28 2026). Cobre Panama remains offline.",
+      "rationale": "Three major mines (Grasberg, Kamoa-Kakula, Los Bronces) have confirmed active production cuts or full outages currently in force, satisfying the rubric threshold of >=3 disrupted major mines; the new event since Dec 21 is the Los Bronces suspension extension on Dec 24 and its open-ended status confirmed Dec 28, reinforcing the value-2 reading.",
+      "change_reason": "new_event: Los Bronces suspension extended a further 15 business days from Dec 24 2026 by Sernageomin (not the original 10-day halt), with Anglo confirming Dec 28 that restart timing is at Chilean government discretion",
       "dissent": [],
       "sources": [
-        "https://www.businessday.co.za/companies/company-strategy/2026-12-21-anglo-suspends-operations-at-los-bronces-copper-mine-for-10-days/",
-        "https://greenstocksresearch.com/copper-miners-q3-2026-disruptions/",
-        "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
-        "https://www.cruxinvestor.com/posts/mine-supply-disruptions-section-232-tariff-risk-tighten-copper-markets-ahead-of-a-forecast-600-000-tonne-2026-deficit",
-        "https://sprott.com/insights/copper-s-momentum-key-catalysts-to-watch-in-2026/"
+        "https://www.sec.gov/Archives/edgar/data/0000831259/000083125926000043/fcx_261002.htm",
+        "https://www.angloamerican.com/media/press-releases/2026/24-12-2026",
+        "http://www.miningmx.com/2026-12-28-anglo-says-chile-has-last-word-on-reopening-of-los-bronces-mine/",
+        "https://www.ivanhoemines.com/wp-content/uploads/20260930-00000-MDA-vF.pdf",
+        "https://www.teramine.id/en/news/grasberg-mine"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1030,29 +1001,33 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "verified",
-        "url": "https://greenstocksresearch.com/copper-miners-q3-2026-disruptions/",
-        "matched": "113,000"
+        "verdict": "not_found",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000831259/000083125926000043/fcx_261002.htm"
       }
     },
     "copper_deficit_timing": {
       "value": 0,
       "confidence": "medium",
       "as_of": "2026-10-14",
-      "fact": "ICSG October 14, 2026 forecast: global refined copper market surplus of ~104,000 tonnes in 2026, expanding to 368,000 tonnes in 2027 (sources: discoveryalert.com citing ICSG Oct 14 2026; indexbox.io citing ICSG Oct 15 2026; theoregongroup.com).",
-      "rationale": "A forecast surplus of +104,000 kt exceeds the +100kt threshold, mapping cleanly to rubric band 0 (SURPLUS). The prior value=0 reading is confirmed and updated with a sharper ICSG number from October 2026.",
+      "fact": "ICSG October 14, 2026 forecast: global refined copper market surplus of ~104,000 tonnes in 2026, expanding to 368,000 tonnes in 2027 (sources: discoveryalert.com citing ICSG Oct 14 2026; scrapmonster.com Oct 15 2026; gate.com Dec 8 2026 referencing same ICSG figure).",
+      "rationale": "ICSG explicitly forecasts a +104,000 t refined surplus for 2026, well above zero; rubric assigns 0 = SURPLUS for any official forecast of a surplus. No post-Oct-14 ICSG update has been published that revises this figure.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Wood Mackenzie (22 Oct 2026) sees a 460,000-tonne deficit outside the US \u2014 but this is a different scope (ex-US only, not global refined), not a direct contradiction of the ICSG global balance.",
+          "view": "Wood Mackenzie (Oct 22 2026) sees a 460,000-tonne deficit outside the US -- but this is a different scope (ex-US regional, not global refined) and does not contradict ICSG global refined surplus",
           "source": "https://discoveryalert.com/analysis/critical-minerals-demand-copper-rare-earths-november-2026/"
+        },
+        {
+          "view": "Macquarie estimates ~223,000-tonne surplus for 2026 -- same directional call as ICSG but larger magnitude",
+          "source": "https://www.scrapmonster.com/news/copper/copper-price-rally-drives-higher-2026-forecasts-amid-surplus-warnings-2026-10-15/100260"
         }
       ],
       "sources": [
         "https://discoveryalert.com/analysis/copper-deficit-surplus-icsg-iea-forecast-november-2026/",
-        "https://www.indexbox.io/blog/icsg-forecasts-widening-global-refined-copper-surplus-through-2027/",
-        "https://theoregongroup.com/latest-news/coppers-104000-tonne-surplus-masks-continued-mine-supply-constraint/",
-        "https://discoveryalert.com/analysis/critical-minerals-demand-copper-rare-earths-november-2026/"
+        "https://www.scrapmonster.com/news/copper/copper-price-rally-drives-higher-2026-forecasts-amid-surplus-warnings-2026-10-15/100260",
+        "https://www.gate.com/news/detail/lme-base-metals-gain-december-8-as-glencore-cuts-2026-copper-forecast-26160990",
+        "https://discoveryalert.com/analysis/copper-outlook-2027-surplus-december-2026/",
+        "https://j2t.com/solutions/blogview/copper-price-forecast/"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1070,23 +1045,22 @@
     "drought_chip_farm": {
       "value": 0,
       "confidence": "medium",
-      "as_of": "2026-12-20",
-      "fact": "Taiwan WRA live dashboard (2026-12-20) shows major fab-hub reservoirs at 82-97%+ capacity (Shimen 96.34%, 2nd Baoshan 97.53%); US Southwest D3-D4 coverage fell to ~1.82% of Four Corners states per USDM week of Dec 8, 2026 (NASA/theweather.com). No water-rationing order is currently in force in Taiwan or the US Southwest fab/farm hubs.",
-      "rationale": "Both fab-critical regions - Taiwan Hsinchu-area reservoirs and the US Southwest Four Corners - show near-normal to full storage and no active D3-D4 drought in chip or key farm hubs; the Taiwan March 2026 rationing order is >9 months old and long lifted, with no production curtailment documented. Rubric requires D3-D4 now OR a rationing order in force within 90 days; neither condition is met.",
+      "as_of": "2026-12-28",
+      "fact": "Taiwan WRA live dashboard (2026-12-28 11:00): Shimen 99.92%, Second Baoshan 99.92%, Pao Shan 100%, Feitsui 93.35% \u2014 all major fab-hub reservoirs near-full; no rationing order. US Southwest: NASA Earth Observatory (early Dec 2026) confirms only ~3% of Four Corners states in D3/D4 after intense autumn storms; USDM Dec 22 2026 data valid, with Southwest D3-D4 coverage minimal and Arizona recording 233% of normal precipitation since Oct 1. No water-rationing or fab curtailment order in force in Taiwan or the US Southwest.",
+      "rationale": "Taiwan reservoirs are at 93-100% capacity with no active rationing order, and the US Southwest's D3/D4 footprint collapsed to ~3% of Four Corners states after autumn storms \u2014 both conditions fall squarely in the rubric's band 0 (normal or near-normal). No confirmed physical production impact or rationing order meets the threshold for band 1 or 2.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Some residual long-term moisture deficits persist in parts of the Southwest per Dec 17 USDM (western-water.com), though not at D3-D4 level in fab-relevant Arizona/Phoenix corridor",
-          "source": "https://www.western-water.com/2026/12/19/record-wet-fall-season-but-southwest-drought-lingers/"
+          "view": "Arizona and New Mexico snowpack remains short at 69% and 61% of normal as of Dec 22, 2026, suggesting lingering moisture deficit despite wet fall precipitation",
+          "source": "https://www.karmactive.com/western-us-snow-drought-northwest-december-2026"
         }
       ],
       "sources": [
-        "https://droughtmonitor.unl.edu/summary.aspx",
         "https://www.wra.gov.tw/en/",
         "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-        "https://www.theweather.com/news/trending/nasa-imagery-shows-dramatic-turnaround-of-drought-conditions-in-the-southwest-after-wettest-fall-on-record.html",
-        "https://www.western-water.com/2026/12/19/record-wet-fall-season-but-southwest-drought-lingers/",
-        "https://www.taipeitimes.com/News/front/archives/2026/03/27/2003854549"
+        "https://droughtmonitor.unl.edu/summary.aspx",
+        "https://hpj.com/2026/12/24/drought-improvement-noticeable-in-recent-months/",
+        "https://www.karmactive.com/western-us-snow-drought-northwest-december-2026"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1097,29 +1071,29 @@
       "changed_on": "2026-11-09",
       "citecheck": {
         "verdict": "not_found",
-        "url": "https://droughtmonitor.unl.edu/summary.aspx"
+        "url": "https://www.wra.gov.tw/en/"
       }
     },
     "reservoir_stress": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-19",
-      "fact": "Lake Mead elevation 1,041.93 ft as of Dec 19, 2026 (USBR data via coloradorivermonitor.com, lakemead.hydromap.com, lakelevelstoday.com); storage 7.11M acre-feet = 27.2% of 26.12M AF total capacity \u2014 4.77 ft above the all-time record low of 1,037.16 ft set Oct 22, 2026, and below the ~1,050 ft Hoover Dam power-generation intake threshold.",
-      "rationale": "At 27.2% of total capacity, Lake Mead is below the rubric's 30% CRITICAL threshold; it is also operating below the power-generation intake elevation (~1,050 ft), confirming confirmed physical impact on hydropower output. Both CRITICAL triggers are met.",
+      "as_of": "2026-12-27",
+      "fact": "Lake Mead elevation 1,042.32 ft as of Dec 27, 2026 (coloradowaterstorage.com sourcing USBR); storage 7.14M acre-feet = 27% of 26.12M AF total capacity \u2014 still below the ~1,050 ft Hoover Dam power-generation intake threshold.",
+      "rationale": "At 27% of capacity, the reservoir remains below the rubric's 30% CRITICAL threshold; it is also below the ~1,050 ft power-generation intake level, satisfying the second CRITICAL trigger independently. No new event since Dec 19 has changed the rubric outcome \u2014 the level has ticked up ~0.4 ft but remains firmly in the same band.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "lakelevelstoday.com reports 44.0% of 'pool' using conservation pool range (895\u20131,229 ft) as denominator rather than USBR total capacity; this is a methodology difference, not a different level reading",
+          "view": "lakelevelstoday.com reports 44.1% of 'conservation pool' as of Dec 25, 2026 \u2014 but this uses a smaller conservation-pool denominator (~16.2M AF), not the 26.12M AF total capacity used in the rubric.",
           "source": "https://lakelevelstoday.com/lakes/lake-mead-nv"
         }
       ],
       "sources": [
-        "https://coloradorivermonitor.com/lake-mead-water-level",
-        "https://lakemead.hydromap.com/",
-        "https://lakelevelstoday.com/lakes/lake-mead-nv",
+        "https://coloradowaterstorage.com/",
         "https://reservoirbench.com/lake-mead/",
-        "https://western-water.com/2026/12/19/colorado-river-update-lake-powells-2027-outlook-improves",
-        "https://www.usbr.gov/lc/region/g4000/hourly/levels.html"
+        "https://www.lakeprojections.com/lake-mead/water-level",
+        "https://lakemead.hydromap.com/",
+        "https://uslakelevels.com/lakes/lake-mead/",
+        "https://the-waterline.com/reservoir/lake-mead"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1130,60 +1104,63 @@
       "changed_on": null,
       "citecheck": {
         "verdict": "verified",
-        "url": "https://coloradorivermonitor.com/lake-mead-water-level",
-        "matched": "1041.93"
+        "url": "https://reservoirbench.com/lake-mead/",
+        "matched": "1,050"
       }
     },
     "water_dispute": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-12-17",
-      "fact": "No binding Nile/GERD agreement exists; Egypt-Ethiopia dispute is active with diplomat expulsions (Oct 1 2026), the Egypt-Eritrea-Somalia-Sudan El Alamein Declaration formalising anti-Ethiopia security coordination (Oct 2026), fighting in Sudan's Blue Nile state pressing against Ethiopia's GERD region (Horn Review, Dec 17 2026), and Crisis Group warning of growing confrontation (Dec 1 2026). Egypt's FM made a self-defence/military threat tied to the dam in August 2026 \u2014 now >90 days ago. India's Indus Waters Treaty remains in abeyance since April 2025 (a standing Level 1 condition), with India rejecting the Aug 31 2026 PCA ruling and Pakistan pressing for restoration at the UN Water Conference on Dec 8 2026.",
-      "rationale": "The rubric requires an explicit head-of-state or minister threat of war tied to a dam within the last 90 days for Level 2; the Egyptian FM's August 2026 statement now falls outside that window and no confirmed equivalent statement within 90 days has been found. Both the Nile/GERD (no binding treaty, active diplomatic rupture) and Indus (treaty formally held in abeyance, contested by PCA ruling India rejects) are standing Level 1 conditions.",
-      "change_reason": "correction: the load-bearing August 2026 Egyptian FM war-threat statement is now >90 days old (outside the rubric window); no confirmed new explicit ministerial war threat tied to the dam within the last 90 days found; dispute remains a standing Level 1 condition",
+      "as_of": "2026-12-28",
+      "fact": "Two concurrent standing conditions: (1) Nile/GERD \u2014 no binding agreement exists; on Dec 22 2026 Ethiopia's Water & Energy Minister formally demanded $22.5bn compensation from Egypt at a state forum (Al Jazeera/allAfrica, Dec 22-24 2026), and on Dec 24 2026 Ethiopia's PM Advisor warned Egyptian forces near Ethiopia's border is a 'red line' (ENA, Dec 24 2026); Horn Review (Dec 28 2026) documents ongoing Egypt-Sudan military coordination explicitly framed as GERD leverage. (2) Indus \u2014 India has held the Indus Waters Treaty 'in abeyance' since April 2025; PCA ruled Aug 31 2026 this is impermissible; India still rejects PCA jurisdiction; Pakistan reiterated demand for full resumption at UN Water Conference Abu Dhabi, Dec 8 2026 (Al Jazeera/Thursday Times). No binding Nile agreement, no binding IWT compliance.",
+      "rationale": "Both disputes satisfy rubric level 1: a treaty formally in abeyance/formally contested (IWT, standing condition) and a named transboundary dispute with no binding agreement and active escalation under 90 days (Nile/GERD, Dec 22-28 2026). No rubric-qualifying level-2 event \u2014 no armed clash over water, no deliberate flow cut-off actually carried out, and no explicit war threat from a head of state, defence minister or foreign minister within the last 90 days (Egypt FM's self-defence statement was August 2026, >90 days ago; Dec 24 'red line' was a PM advisor, not a qualifying principal).",
+      "change_reason": "",
       "dissent": [
         {
-          "view": "CFR report (~Dec 14 2026) states Egypt 'has also threatened military intervention against Ethiopia over its decision to build the GERD,' which could imply a recent Level 2 threat, but no specific dated statement by a named official within 90 days is cited.",
-          "source": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa"
+          "view": "Some analysts (ADF Magazine, Dec 8; ghanamma.com, Dec 25) characterise the $22.5bn demand and Ethiopia's additional dam plans as pushing the dispute into 'dangerous new territory' or a potential crisis threshold, implying a higher severity reading",
+          "source": "https://adf-magazine.com/2026/12/ethiopias-plans-for-additional-nile-dams-stoke-fears-of-war/"
+        },
+        {
+          "view": "Crisis Group (Dec 2026 'On the Horizon') warns the Egypt-Ethiopia rivalry 'could grow increasingly confrontational' and flags risk of direct Ethiopia-Eritrea conflict, suggesting conditions may be approaching level-2",
+          "source": "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027"
         }
       ],
       "sources": [
-        "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-        "https://hornreview.org/2026/12/17/sudan-ethiopias-western-frontier-and-cairos-selective-doctrine-of-non-interference",
-        "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027",
-        "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
-        "https://www.nextcenturyfoundation.org/could-renewed-conflict-in-ethiopia-spark-a-wider-regional-war/",
-        "https://africa.dailynewsegypt.com/egypt-ethiopia-rivalry-crisis-group/",
-        "https://asiadaily.org/news/22550/",
+        "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+        "https://allafrica.com/stories/202612230033.html",
+        "https://www.ena.et/web/eng",
+        "https://hornreview.org/2026/12/28/the-sudan-border-escalation-egyptian-sudanese-coordination-and-the-risk-of-regionalizing-sudans-civil-war/",
         "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains",
-        "https://en.wikipedia.org/wiki/Indus_Waters_Treaty",
-        "https://www.eurasiareview.com/09122026-the-indus-waters-treaty-and-pakistans-national-security-oped/"
+        "https://thursdaytimes.com/2026/12/09/news/political/pakistan-un-water-conference-india-cannot-suspend-indus-waters-treaty/",
+        "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027",
+        "https://www.nextcenturyfoundation.org/could-renewed-conflict-in-ethiopia-spark-a-wider-regional-war/"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
       "applied": true,
       "note": "applied",
-      "prior": 2,
+      "prior": 1,
       "prev_value": 2,
       "changed_on": "2026-12-21",
       "citecheck": {
-        "verdict": "skipped"
+        "verdict": "verified",
+        "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+        "matched": "22.5"
       }
     },
     "fao_food_trend": {
       "value": 1,
       "confidence": "high",
       "as_of": "2026-11-30",
-      "fact": "FAO Food Price Index averaged 132.0 points in November 2026, down 1.3% MoM from revised October level but up 5.4% YoY from November 2025 (125.2); released by FAO on 4 December 2026. Source: https://reliefweb.int/report/world/fao-food-price-index-declines-november-led-maize-and-sugar-prices",
-      "rationale": "MoM decline of 1.3% disqualifies rubric 0 because YoY is still +5.4% (rubric 0 requires down both MoM and YoY); MoM move is well under the 5% spike threshold and the 3-month trend is declining not rising 10%, so rubric 2 is not met; rubric 1 (elevated, MoM change <3%) applies.",
+      "fact": "FAO Food Price Index averaged 132.0 points in November 2026, down 1.3% MoM from revised October (133.7) but up 5.4% YoY from November 2025 (125.2); released by FAO on 4 December 2026. Source: https://piqmarkets.com/story/fao-food-price-index-falls-1-3-in-november-on-sugar-cereal-declines and https://www.fao.org/worldfoodsituation/foodpricesindex/en",
+      "rationale": "MoM decline of -1.3% fails the rubric-0 requirement of YoY also falling (YoY is +5.4%), and the MoM move is well below the +5% threshold for rubric-2; the index sits at a multi-year elevated YoY level with MoM change <3%, satisfying rubric-1 exactly.",
       "change_reason": "",
       "dissent": [],
       "sources": [
-        "https://reliefweb.int/report/world/fao-food-price-index-declines-november-led-maize-and-sugar-prices",
-        "https://www.potatopro.com/news/2026/fao-food-price-index-declines-further-november-driven-lower-sugar-and-cereal-price",
-        "https://ukragroconsult.com/en/news/global-food-prices-continued-to-decline-in-november-fao/",
-        "https://theagriculturedata.com/commodity-data/fao-food-price-index/",
-        "https://www.fao.org/worldfoodsituation/foodpricesindex/"
+        "https://www.fao.org/worldfoodsituation/foodpricesindex/en",
+        "https://piqmarkets.com/story/fao-food-price-index-falls-1-3-in-november-on-sugar-cereal-declines",
+        "https://mtdp.fao.org/?tab=food-price-index",
+        "https://theagriculturedata.com/commodity-data/fao-food-price-index/"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1194,30 +1171,30 @@
       "changed_on": null,
       "citecheck": {
         "verdict": "verified",
-        "url": "https://reliefweb.int/report/world/fao-food-price-index-declines-november-led-maize-and-sugar-prices",
+        "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en",
         "matched": "132.0"
       }
     },
     "china_export_curbs": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-11-05",
-      "fact": "As of Nov 5 2026 (Prosperous America), DAP and MAP exports remain blocked with no customs clearances accepted post-Aug 31; urea is managed under controlled quotas with NDRC-set minimum FOB price floors ($660-670/ton); DAP/MAP exports 'fell about 95 percent through September' per the same source.",
-      "rationale": "Active Chinese phosphate (DAP/MAP) export suspension continues beyond its nominal Aug 31 deadline with no clearances granted, and urea remains under annual quota controls \u2014 squarely matching rubric band 1 (restrictions in place unchanged). The last material broadening was in March 2026 (>90 days ago), so band 2 is not warranted.",
+      "as_of": "2026-12-24",
+      "fact": "As of 24 Dec 2026 (Ukragroconsult/Vinachem): 'the phosphate fertilizer market continues to face supply constraints due to Chinese export restrictions'; Chinese phosphate exports 'almost completely halted' in 2026 vs 5.3 mmt in 2025; Argus projects only 2 mmt recovery in 2027. Urea flows under a controlled quota regime (allowance raised to ~5-5.5 mmt per Bloomberg/AmericasOilWatch) but phosphate DAP/MAP remain effectively blocked with no resumed clearances reported after the Aug 31 suspension end-date.",
+      "rationale": "DAP/MAP exports remain near zero with no post-August resumption confirmed, meeting rubric band 1 (existing suspension continues). No NEW product addition or quota reduction in the trailing 3 months (Oct-Dec 2026) was found, so value 2 is not warranted; urea is flowing under quotas rather than hard-banned, consistent with the prior reading.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "SMM Flash (Aug 2026) reported that 'starting from September 1, China will resume normal export declaration for agricultural phosphate fertilisers' \u2014 suggesting restrictions would lift. However, subsequent trade sources (Keyuan Sept 11, Prosperous America Nov 5) confirm this did not materialise in practice.",
-          "source": "https://news.metal.com/newscontent/104085651-smm-flash-temporary-controls-on-phosphate-fertiliser-exports-are-expected-to-be-lifted"
+          "view": "Fertiaxis/MOFCOM notes a 3.3 mmt urea figure which is an IMPORT tariff-rate quota, not an export ceiling \u2014 some sources may misread this as an export cap, overstating urea restriction severity.",
+          "source": "https://fertiaxis.com/insights/china-urea-export-policy/"
         }
       ],
       "sources": [
+        "https://ukragroconsult.com/en/news/global-urea-prices-decline-while-phosphate-fertilizer-supplies-remain-tight/",
+        "https://americasoilwatch.com/global-disruption-status",
         "https://prosperousamerica.org/chinas-fertilizer-export-restrictions-are-still-in-place-and-harming-american-agriculture/",
-        "https://www.keyuanfertilizer.com/china-fertilizer-policy-map-dap-export-outlook.html",
+        "https://www.chemanalyst.com/ProcurementGuides/diammonium-phosphate-dap-procurement-guide-107",
         "https://www.foodsecurityportal.org/tools/COVID-19-food-trade-policy-tracker",
-        "https://fertiaxis.com/insights/china-urea-export-policy/",
-        "https://www.fertilizerdaily.com/20260729-china-phosphate-export-restrictions-august-2026-russia-quotas/",
-        "https://news.chemnet.com/news-4573.html"
+        "https://www.sphericalinsights.com/news/cheaper-fertilizer-worse-affordability-why-falling-world-prices-are-not-helping-farmers-2026"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1227,32 +1204,32 @@
       "prev_value": 2.0,
       "changed_on": "2026-12-01",
       "citecheck": {
-        "verdict": "skipped"
+        "verdict": "verified",
+        "url": "https://ukragroconsult.com/en/news/global-urea-prices-decline-while-phosphate-fertilizer-supplies-remain-tight/",
+        "matched": "5.3"
       }
     },
     "hormuz_fertilizer": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-13",
-      "fact": "IMF PortWatch recorded 3.7 transits per day (7-day average to 13 December 2026) through the Strait of Hormuz, against a pre-crisis baseline of ~85 per day \u2014 approximately 4.4% of baseline. Single-day count on 13 Dec was 1 transit. Source: hormuz.now/faq and straits.live, citing IMF PortWatch, updated 21 Dec 2026.",
-      "rationale": "3.7 transits/day is ~4.4% of the 85/day baseline, far below the 25% threshold; the rubric requires commercial transits below 25% of baseline for a rating of 2 (CUT), which is unambiguously met. Gulf fertilizer/sulfur/ammonia loadings are also severely impaired by the near-total strait closure, reinforcing the CUT rating.",
+      "as_of": "2026-12-20",
+      "fact": "IMF PortWatch recorded 3 transits on 20 December 2026 (its latest published day); the 7-day average to 20 Dec 2026 is 3.7 transits/day and the December 2026 monthly average is 3.2/day, against a pre-crisis baseline of 84.8/day \u2014 approximately 4.4% of baseline. Source: hormuz.now/faq and hormuz.now/traffic, citing IMF PortWatch, updated 28 Dec 2026.",
+      "rationale": "3.7 transits/day is ~4.4% of the ~85/day pre-crisis baseline, far below the 25% threshold required to exit rating 2. Gulf sulfur loadings remain well below 50% of normal (confirmed curtailed through December 2026), corroborating the CUT classification on both the transit and fertilizer-loading limbs of the rubric.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "UKMTO (week of 3-9 Dec) counted 161 vessel transits (23/day) and characterized traffic as down ~80% from pre-war levels \u2014 implying ~20% of baseline, still below 25% threshold, still a 2.",
-          "source": "https://tafs.uz/en/2026/12/11/shipping-through-the-strait-of-hormuz-has-fallen-by-80-from-pre-war-levels-ukmto"
-        },
-        {
-          "view": "hormuz.data-tracking.net AIS monitor (broader vessel detection) counted ~28 crossings/day for Dec 1-16, ~32% of an ~88/day pre-crisis norm \u2014 which if taken alone would imply a rating of 1, but this counts dark/unverified AIS and diverges from the PortWatch primary feed mandated by the rubric.",
-          "source": "https://hormuz.data-tracking.net/stats/2026-12"
+          "view": "JMIC/UANI counts ~33-35 US-facilitated transits/day (24-26 Dec), and UKMTO logged ~25 AIS-visible crossings/day (10-16 Dec); these higher figures reflect dark-ship and escorted movements invisible to IMF PortWatch AIS, but the rubric instructs use of IMF PortWatch transit counts as the primary measure, keeping the rating at 2.",
+          "source": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725"
         }
       ],
       "sources": [
         "https://hormuz.now/faq",
-        "https://straits.live/",
-        "https://straits.live/briefs/2026-12-20",
-        "https://straits.live/briefs/2026-12-18",
-        "https://strategicenergymap.org/chokepoints/strait-of-hormuz/"
+        "https://hormuz.now/traffic",
+        "https://globaloilshock.com/en/data/strait-of-hormuz-ship-transits/",
+        "https://straits.live/briefs/2026-12-27",
+        "https://commandelevenintel.substack.com/p/sulfur-shortage-explained-hormuz-fertilizer-metals",
+        "https://commoditynews.morgandowney.com/news/fertilizers",
+        "https://wavesandpositions.substack.com/p/decoupled-december-2026-update-the"
       ],
       "type": "band",
       "domain": "Physical & Resource Limits",
@@ -1270,19 +1247,17 @@
     "taiwan_tension": {
       "value": 1,
       "confidence": "high",
-      "as_of": "2026-12-21",
-      "fact": "Taiwan MND Dec 21 2026 report (via ANI/PLA Tracker): 0 PLA aircraft sorties detected, 5-6 PLAN naval vessels and 1 official ship operating around Taiwan, plus one Chinese balloon. Month-to-date Dec 1-21: 88 aircraft sorties, avg ~8 vessels/day \u2014 consistent with sustained grey-zone patrolling. No named large-scale exercise announced in December 2026; Taiwan MND confirmed 'no unusual signs or anomalies' on Dec 1. Last major named drill was Justice Mission-2025 (Dec 29-30 2025). PLA air sorties in 2026 YTD are 49% below same period 2025 (2,643 vs ~5,200). China coast guard has maintained assertive patrols east of Taiwan since mid-2026. Sources: Taiwan MND official release Dec 21 2026 (air.mnd.gov.tw / mnd.gov.tw); PLA Tracker (pla-tracker.skyfaring.net) Dec 21 2026; ANI Dec 21 2026.",
-      "rationale": "Persistent PLA naval patrols (~6-8 vessels/day), coast guard assertive operations east of Taiwan, and occasional ADIZ incursions constitute elevated grey-zone pressure well above routine; however, no named large-scale drill, blockade rehearsal, kinetic clash, or full mobilisation has occurred since the last reading date of Dec 15 \u2014 squarely rubric level 1. No new post-Dec-15 event meets the threshold to change from the prior reading.",
+      "as_of": "2026-12-28",
+      "fact": "Taiwan MND Dec 28 2026 report (via PLA Tracker / Defcon Level): 0 PLA aircraft sorties detected, 6 PLAN naval vessels operating around Taiwan. Dec MTD (1-28): 145 aircraft sorties, avg ~8.1 vessels/day \u2014 consistent with sustained grey-zone patrolling. No named large-scale exercise in December 2026; the last named drill was 'Justice Mission-2025' on Dec 29-30 2025. China's Ministry of Transport ran a four-day maritime law enforcement operation east of Taiwan (concluded ~Dec 28), condemned by the US as 'intentionally coercive.' Source: Taiwan MND via pla-tracker.skyfaring.net and defconlevel.com, Dec 28 2026.",
+      "rationale": "Daily grey-zone patrolling (aircraft sorties, persistent PLAN vessels, coast-guard law-enforcement ops) fits Rubric 1 (elevated: assertive patrols/blockade rehearsals). No kinetic clash, no formal blockade, and no named large-scale PLA exercise in December 2026 \u2014 precluding Rubric 2.",
       "change_reason": "",
       "dissent": [],
       "sources": [
-        "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59466",
-        "https://www.mnd.gov.tw/en/news/plaact/88496",
         "https://pla-tracker.skyfaring.net/en/",
-        "https://www.aninews.in/news/world/asia/taiwan-detects-5-chinese-naval-vessels-1-official-ship-around-island20261221065234/",
-        "https://focustaiwan.tw/politics/202612010012",
-        "https://learnorbis.com/conflicts/china-taiwan-tensions",
-        "https://theopenpress.in/article/china-taiwan-tension-five-naval-vessels-balloon-detected"
+        "https://defconlevel.com/alert/2026-12-28-taiwan-ministry-of-national-defense-6-plan-vessels-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today",
+        "https://ips.nsysu.edu.tw/en/explore/strait/2026",
+        "https://taiwanstraitwatch.org/today/",
+        "https://taipeitimes.com/News/front/archives/2026/12/28/2003870225"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -1298,34 +1273,32 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "not_found",
-        "url": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59466"
+        "verdict": "verified",
+        "url": "https://pla-tracker.skyfaring.net/en/",
+        "matched": "8.1"
       }
     },
     "export_controls": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "US Senate unanimously passed the Export Controls Modernization Act of 2026 (inc. MATCH Act) on Dec. 21, 2026, adding new semiconductor/AI chip export controls pressing allies (incl. Netherlands/ASML) to match US China restrictions; BIS also published new quantum/semiconductor licensing rules Dec. 11, 2026 and ~140-entity Entity List additions Dec. 3, 2026. China retaliated: MOFCOM banned gallium, germanium, and antimony exports to the US (suspended under trade truce but expiring Jan. 2027), scheduled robot export controls effective Dec. 29, 2026, and China MFA vowed 'resolute measures' on Dec. 21, 2026. Sources: nltimes.nl Dec. 21 2026; roic.ai Dec. 14 2026; en.sedaily.com Dec. 21 2026; chipdispatch.com Dec. 21 2026; api.finexus.net Dec. 3 2026.",
-      "rationale": "Three distinct US tightening measures (BIS Dec. 3 entity-list sweep, BIS Dec. 11 quantum/SME rule, Senate MATCH Act/ECMA Dec. 21) satisfy rubric level 1; China's active critical-mineral export ban (suspended but expiring Jan. 2027), new robot controls (Dec. 29), and official vows of 'resolute measures' constitute enacted countermeasures satisfying rubric level 2.",
-      "change_reason": "new_event: US Senate passed Export Controls Modernization Act / MATCH Act on 2026-12-21 (after 2026-12-15 cutoff), and China MFA issued formal retaliation warning the same day; BIS quantum/SME interim final rule effective 2026-12-15 also post-dates last reading",
+      "as_of": "2026-12-28",
+      "fact": "Export Controls Modernization Act of 2026 (incl. MATCH Act) passed Congress 331-0 (Dec 20-21); Trump on Dec 28 said he will NOT sign but will let it become law Jan 1, 2027, forcing ASML/allies to align China controls within 150 days (Euronews/ABC News, Dec 28). China MOFCOM on Dec 25 issued unconditional pledge to 'take countermeasures' (trendandticker.com, Dec 26); on Dec 23 fined two Japanese firms ~519M yuan total for unlicensed gallium exports; gallium exports to US remain near-zero (CSIS: -94% in 2025, no recovery per Forbes Dec 6).",
+      "rationale": "Both rubric thresholds are met: (1) new US allied-controls legislation enacted within 90 days (MATCH Act, Dec 21, effective Jan 1); (2) China has active counter-controls (gallium/germanium/antimony near-ban, enforcement fines Dec 23) and an unconditional retaliation pledge (Dec 25 MOFCOM), satisfying the 'target country enacts countermeasures' criterion for level 2.",
+      "change_reason": "",
       "dissent": [
         {
-          "view": "China's mineral bans are currently SUSPENDED under a trade truce (expiring Jan. 2027), not fully in force \u2014 some would score this as threatened rather than enacted retaliation (level 1.5)",
-          "source": "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/"
+          "view": "China suspended its formal gallium/germanium/antimony ban to US until Jan 27, 2027 and approved one shipment Dec 8, suggesting partial easing rather than full retaliation in force",
+          "source": "https://finance.yahoo.com/energy/articles/china-approves-first-u-bound-085542962.html"
         }
       ],
       "sources": [
-        "https://nltimes.nl/2026/12/21/us-senate-approves-export-restrictions-cut-chipmaker-asmls-revenue-10",
-        "https://www.roic.ai/news/china-vows-to-assess-impact-of-new-us-export-controls-on-quantum-semiconductor-items-12-14-2026",
-        "https://en.sedaily.com/world/2026/12/21/china-warns-of-resolute-measures-over-us-chip-export-curbs",
-        "https://chipdispatch.com/articles/rare-earth-exports-expire-as-congress-weighs-ai-chip-curbs",
-        "https://api.finexus.net/api/news/events/6f4296f7-e78e-4911-9d27-810f8c23d99f/html",
-        "https://api.finexus.net/api/news/events/73f181b2-45d1-498b-90ed-fdc28d48b4e1/html",
-        "https://meridian.news/p/5435637517611448720/",
-        "https://whbl.com/2026/12/09/asml-warns-on-us-bill-that-could-curb-its-china-sales/",
-        "https://particle.news/story/us-push-to-tighten-ai-chip-controls-prompts-beijing-to-threaten-retaliation",
-        "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/"
+        "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+        "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+        "https://trendandticker.com/news/technology/2026-12-26/china-commerce-ministry-vows-to-counter-chip-export-bill",
+        "https://manilatimes.net/2026/12/26/world/asia-oceania/china-vows-to-retaliate-against-us-chip-export-controls/2497631",
+        "https://www.washingtontimes.com/news/2026/dec/28/know-new-us-chip-export-curbs-would-affect-china-world/",
+        "https://www.forbes.com/sites/kensilverstein/2026/12/06/china-has-put-the-metals-behind-ai-and-the-grid-on-a-60-day-leash/",
+        "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -1341,22 +1314,23 @@
     "fab_concentration": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-10-15",
-      "fact": "TSMC CEO C.C. Wei confirmed on Oct 15, 2026 earnings call that Arizona Fab 2 (3nm) construction is complete and tools are moving in, with volume production targeted for Q3 2027 \u2014 no \u22643nm wafers yet produced outside Taiwan. Japan METI approved Kumamoto Fab 2 for 3nm at 6,000 wpm on Oct 16, 2026, with production start December 2028. As of Q2-Q3 2026, >90% of TSMC leading-edge (\u22643nm) output remains in Taiwan (Taiwan Embassy/ITRI Jan 2026 paper; TSMC Oct 2026 earnings). Source: TSMC Oct 15 2026 earnings call via shyneltd.com; METI approval via vlsi.kr Oct 16 2026.",
-      "rationale": "No operational overseas \u22643nm fab exists as of Dec 2026: Arizona Fab 2 (3nm) begins volume production only in Q3 2027, and Kumamoto Fab 2 (3nm) not until December 2028. Taiwan holds effectively ~100% of operational \u22643nm capacity, well below the rubric threshold of <10% outside Taiwan with no overseas operational leading-edge fab, mapping squarely to value 2 (EXTREME).",
+      "as_of": "2026-12-27",
+      "fact": "As of late December 2026, TSMC Arizona Fab 2 (3nm/N3) is in tool move-in with volume production confirmed for Q3 2027 (TSMC Oct 15 2026 earnings call; shattered.io Dec 27 2026). Arizona Fab 1 produces 4nm \u2014 not <=3nm. No <=3nm wafers are produced outside Taiwan; >90% of leading-edge (<=3nm) capacity remains in Taiwan (theboard.world 2026; shattered.io Dec 27 2026: 'Only Arizona makes leading-edge wafers outside Taiwan, and every CoWoS package is still assembled in Taiwan' \u2014 but that fab runs 4nm today).",
+      "rationale": "Zero operational <=3nm capacity exists outside Taiwan as of December 2026 \u2014 Arizona Fab 2 is in tool move-in with volume production 9+ months away (Q3 2027), satisfying the rubric condition '<10% outside Taiwan AND no operational overseas leading-edge fab' = EXTREME (2). No post-Oct-15 event changes this; tool move-in is an intermediate step, not production.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "One forward-looking projection (TrendForce via BigGo, Sept 2026) states the sub-2nm capacity mix is 'expected to reach roughly 70% Taiwan / 30% US' \u2014 but this refers to a future planned steady-state, not current operational capacity, and applies to sub-2nm nodes not yet in volume production anywhere outside Taiwan.",
-          "source": "https://finance.biggo.com/news/b8e1ef85-db81-4a2a-a33b-b419fe0c005f"
+          "view": "Aterio satellite analysis (Jul 2026) states TSMC's 'stated volume-production date for the 3nm fab is 2028' citing the official TSMC page, implying Q3 2027 target may slip further \u2014 but this predates the Oct 15 2026 earnings call confirmation of Q3 2027",
+          "source": "https://www.aterio.io/blog/tsmc-phoenix-gigafab-satellite-construction-arizona"
         }
       ],
       "sources": [
+        "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+        "https://shattered.io/tsmc-75-percent-foundry-share-151b-nvidia-amd-apple-broadcom-dec-27/",
         "https://shyneltd.com/tsmc-arizona-phoenix-chip-cluster/",
-        "https://www.vlsi.kr/en/jasm-kumamoto-3nm-fab2-en/",
-        "https://www.roc-taiwan.org/uploads/sites/86/2026/09/Taiwan-at-the-Core-20260923.pdf",
-        "https://tai-semicon.medium.com/tsmc-kumamoto-fab-2-gets-official-nod-for-3nm-starting-at-6-000-wafers-a-month-oct-17-2026-1c714f16cccf",
-        "https://promptandpower.com/tsmc-arizona-165-billion-fabs-packaging-explained/"
+        "https://chipdispatch.com/articles/tsmc-shares-fall-4-69-as-100-billion-arizona-expansion-advances",
+        "https://theboard.world/articles/geopolitics/tsmc-semiconductor-supply-chain-risk-factors/",
+        "https://talkwithtech.com/tsmc-arizona-expansion-new-fab-gadgets/"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -1366,33 +1340,36 @@
       "prev_value": null,
       "changed_on": null,
       "citecheck": {
-        "verdict": "verified",
-        "url": "https://www.vlsi.kr/en/jasm-kumamoto-3nm-fab2-en/",
-        "matched": "6,000"
+        "verdict": "skipped"
       }
     },
     "hormuz_redsea_status": {
       "value": 2,
       "confidence": "medium",
-      "as_of": "2026-12-21",
-      "fact": "IMF PortWatch recorded a 7-day average of 3.7 commercial transits/day through the Strait of Hormuz to 2026-12-13 (source: hormuz.now/faq citing IMF PortWatch, updated 2026-12-21), against a pre-crisis baseline of ~85/day (~4.4% of baseline); UKMTO confirmed 174 transits in 7 days to Dec 16 (~25/day, ~29% of baseline) but traffic remains ~80% below pre-war levels; JMIC confirmed 12+ vessels struck in Hormuz since Dec 1, with fresh UKMTO-confirmed attacks on Dec 20-21 (warnings 256-26, 257-26); JMIC threat level SEVERE.",
-      "rationale": "Hormuz is the worse chokepoint: IMF PortWatch shows ~4.4% of baseline (well below the 25% CLOSED threshold), and even the broader UKMTO count (~29%) is paired with record-high ongoing attacks and a SEVERE threat level, satisfying CLOSED under any reading. Bab el-Mandeb rates Level 1 (CONTESTED: ~37% of 70/day baseline with a Dec 16 attack near approaches), but Hormuz governs as the worse chokepoint.",
+      "as_of": "2026-12-20",
+      "fact": "IMF PortWatch recorded 3.7 commercial transits/day through the Strait of Hormuz in the 7 days to 2026-12-20 (source: hormuz.now/faq citing IMF PortWatch, updated 2026-12-28); pre-crisis baseline 84.8/day = ~4.4% of baseline. UKMTO confirmed a tanker struck by projectile near Oman on 2026-12-28; Iranian Navy claims tankers struck by sea mines on 2026-12-22, 2026-12-25, and 2026-12-27.",
+      "rationale": "At ~4.4% of the 84.8/day pre-crisis baseline, Hormuz is far below the 25% threshold for CLOSED (level 2); the rubric applies automatically. Active mining and projectile strikes on 2026-12-22, 2026-12-25, 2026-12-27, and 2026-12-28 reinforce CLOSED, with Bab el-Mandeb at ~37-46% of baseline (level 1) being the lesser chokepoint.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "UKMTO weekly overview (Dec 18) counted 174 verified transits in 7 days to Dec 16 (~25/day, ~29% of baseline), which would put Hormuz in the CONTESTED band on traffic alone \u2014 but this is overridden by the SEVERE attack frequency (12+ vessels struck since Dec 1, attacks on Dec 20-21) which keeps it at CLOSED/Level 2 under the rubric.",
-          "source": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+          "view": "hormuz.now AIS (broader detection) records ~10.3 crossings/day in December 2026, vs PortWatch 3.2/day \u2014 implies some dark-ship traffic not captured by PortWatch AIS; still well below 25% of baseline on either count.",
+          "source": "https://hormuz.now/timeline"
+        },
+        {
+          "view": "Kpler/MarineTraffic recorded 126 Hormuz crossings in one week (~18/day), down 41.4% from prior week's 215 (~31/day) \u2014 higher than PortWatch but methodology differs and still below 25% of ~85-100/day baseline.",
+          "source": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
         }
       ],
       "sources": [
         "https://hormuz.now/faq",
-        "https://straits.live/briefs/2026-12-21",
-        "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
-        "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
-        "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
-        "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf",
-        "https://www.overwatts.com/chokepoint/cp-babelmandeb",
-        "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs"
+        "https://hormuz.now/timeline",
+        "https://globaloilshock.com/en/data/strait-of-hormuz-ship-transits/",
+        "https://businessupturn.com/usa/news/tanker-struck-by-unidentified-projectile-near-oman-crew-member-injured-during-strait-of-hormuz-transit",
+        "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz",
+        "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+        "https://straits.live/briefs/2026-12-27",
+        "https://zedthree.io/briefs/suez-canal-return-red-sea",
+        "https://www.overwatts.com/chokepoint/cp-babelmandeb"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -1410,23 +1387,22 @@
     "cable_incidents": {
       "value": 1,
       "confidence": "medium",
-      "as_of": "2026-12-15",
-      "fact": "On December 10, 2026, an Iranian MP stated Iran had completed a 'comprehensive assessment' of cutting undersea fiber-optic cables in the Strait of Hormuz and could act if necessary (Iran International / Yahoo News, Dec 15, 2026). No cable cuts in the Gulf or Red Sea have been confirmed as a result; monitorworld.app (published ~Nov 26, 2026) explicitly notes 'We found no confirmed cable cut in the Gulf during the war.' PEACE cable shunt fault (Dec 1-10, 2026) was a technical fault under repair, expected complete Dec 10. Alcatel Submarine Networks paused Gulf repair operations as of May 2026.",
-      "rationale": "A named Iranian lawmaker issued a credible official threat to cut Hormuz cables as recently as Dec 10, 2026, meeting the rubric-1 criterion of 'credible official threats' within 90 days. No authoritative source confirms a major cable severed and currently unrepaired, so rubric-2 is not met.",
+      "as_of": "2026-12-26",
+      "fact": "AVDD Strait of Hormuz SITREP (Dec 26, 2026) reconfirms the Dec 8, 2026 Iranian MP threat to cut undersea fiber-optic cables in the Strait of Hormuz; separately, the PEACE cable had a shunt fault with repairs scheduled Dec 1\u201310, 2026 (PTA/Wikipedia). No confirmed unrepaired hostile cable cut in the Red Sea, Hormuz, or Baltic has been found in any authoritative source as of Dec 28, 2026.",
+      "rationale": "Credible official threats (Iranian MP, Dec 8) and a repair incident within 90 days (PEACE cable shunt fault, Dec 1\u201310) satisfy rubric level 1 (THREATENED); no primary source confirms a cable is severed and unrepaired today, so rubric level 2 is not met.",
       "change_reason": "",
       "dissent": [
         {
-          "view": "Some aggregator sites (njfx.net, submarine-cables-summit.com) characterise Red Sea and Hormuz corridors as experiencing 'simultaneous closures' and multiple cuts in 2026, potentially implying a value-2 reading; however monitorworld.app and Iran International both confirm no actual cable cut has been executed in the Gulf, and Red Sea cuts from late 2024/early 2025 are outside the 90-day window and have been repaired or rerouted.",
-          "source": "https://monitorworld.app/live/undersea-cable-map"
+          "view": "Marenbrief/Data Center Dynamics (~Sep 2026) reported a PEACE cable Red Sea cut in July 2026 'with repair estimated in months,' which could imply an unrepaired cut still ongoing; however Wikipedia's PEACE Cable article records no such July 2026 cut and only logs a Dec 1 shunt fault with Dec 10 estimated repair, so this claim is unsubstantiated by a primary source.",
+          "source": "https://marenbrief.substack.com/p/the-daily-maren-brief-watchman-protocol-5f3"
         }
       ],
       "sources": [
-        "https://www.yahoo.com/news/world/articles/irans-keeps-threatening-cut-undersea-192945928.html",
-        "https://irannewswire.org/iran-undersea-cable-threat-strait-of-hormuz/",
-        "https://monitorworld.app/live/undersea-cable-map",
-        "https://www.dawn.com/news/2048457/another-undersea-cable-hit-by-a-fault-pta",
-        "https://warwatchlive.com/analysis/undersea-cable-security-2026.html",
-        "https://houseofsaud.com/iran-cable-hormuz-vision2030/"
+        "https://avddemocracy.substack.com/p/avdd-strait-of-hormuz-sitrep-f3c",
+        "https://en.wikipedia.org/wiki/PEACE_Cable",
+        "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta",
+        "https://x.com/PTAofficialpk/status/2127651258718969978",
+        "https://warwatchlive.com/analysis/undersea-cable-security-2026.html"
       ],
       "type": "band",
       "domain": "Geoeconomics & Trade Weapons",
@@ -1442,18 +1418,16 @@
     "treasury_clearing_rollout": {
       "value": 0,
       "confidence": "high",
-      "as_of": "2026-12-19",
-      "fact": "SIFMA (Dec 2, 2026) confirmed UST cash clearing 'on track' for Dec 31, 2026; DTCC July 2026 survey showed 79% of FICC GSD Netting Members already had required account structures in place with >$1.2T/day already clearing; September 2026 pulse survey (340 experts, DTCC/SIFMA/BNY/Broadridge) showed 'broad industry readiness for the cash go-live date in December'; NY Fed President Williams (Sep 22, 2026) said transition 'ahead of schedule'; CME Securities Clearing went live Dec 7, 2026; no extension, failure, or major non-compliance reported as of Dec 19, 2026 (indrastra.com, fi-desk.com, dtcc.com, sifma.org).",
-      "rationale": "All primary sources (DTCC, SIFMA, NY Fed) confirm broad readiness and on-track status for the December 31, 2026 cash deadline with no reported operational failures, deadline extensions, or major participant non-compliance \u2014 squarely mapping to rubric score 0 (SMOOTH). Repo deadline risks (June 2027) are acknowledged but are a future concern outside the current rating window.",
+      "as_of": "2026-12-02",
+      "fact": "SIFMA CEO Kent Bentsen at the December 2, 2026 annual state of the industry briefing confirmed UST cash clearing is 'on track' for the December 31 deadline; SEC Commissioner Uyeda stated November 20, 2026 that the SEC 'does not currently intend to extend the Treasury Clearing Rule compliance dates of December 31, 2026'; no extension, operational failure, or major participant non-compliance reported post-Dec 19.",
+      "rationale": "No rubric-triggering event (deadline extension, participant failure, or operational breakdown) has emerged since the Dec 19 reading; broad readiness confirmed by SIFMA, DTCC, and the SEC through early December 2026, satisfying the SMOOTH criterion.",
       "change_reason": "",
       "dissent": [],
       "sources": [
         "https://www.fi-desk.com/sifma-us-treasury-central-clearing-on-track-to-meet-implementation-dates/",
-        "https://www.dtcc.com/press-releases/2026/dtcc-survey-firms-progress-toward-us-treasury-clearing-deadline",
-        "https://www.dtcc.com/press-releases/2026/US-Treasury-Central-Clearing-Survey-Industry-Ready-for-Cash-Clearing-Repo-Work-Remains",
+        "https://www.grcreport.com/post/sec-commissioner-uyeda-confirms-treasury-clearing-deadlines-hold-as-scope-relief-requests-remain-pen",
         "https://www.sifma.org/news/blog/countdown-to-clearing-preparing-for-the-shift-to-u-s-treasury-central-clearing",
-        "https://cryptobriefing.com/fed-williams-treasury-central-clearing-ahead-schedule/",
-        "https://www.indrastra.com/2026/12/central-clearing-changes-where-leverage.html",
+        "https://www.dtcc.com/news/2026/july/27/dtcc-survey-firms-progress-toward-us-treasury-clearing-deadline",
         "https://home.treasury.gov/system/files/221/TBACCharge1Q22026.pdf"
       ],
       "type": "band",
@@ -1464,37 +1438,32 @@
       "prev_value": 1.0,
       "changed_on": "2026-12-01",
       "citecheck": {
-        "verdict": "verified",
-        "url": "https://www.dtcc.com/press-releases/2026/dtcc-survey-firms-progress-toward-us-treasury-clearing-deadline",
-        "matched": "1.2"
+        "verdict": "skipped"
       }
     },
     "oat_bund": {
       "value": 1.25,
       "confidence": "low",
-      "as_of": "2026-12-21",
-      "fact": "On 21 December 2026 at 08:36 CET, the French 10-year OAT yielded 4.52% and the German 10-year Bund yielded 3.18%, giving an OAT-Bund spread of 134 basis points (1.34 percentage points). Source: aktiencheck.de market data report dated 21 Dec 2026; corroborated by ANSA (IT) open of 21 Dec 2026 and worldgovernmentbonds.com (134.1 bps as of 18 Dec 2026).",
-      "rationale": "The rubric requires the latest 10-year OAT minus Bund spread in percentage points from a reading within the last 7 days. The 21 Dec 2026 intraday reading of 134 bps (1.34) is newer than the prior 15 Dec reading of 129.6 bps (1.296) and replaces it; sources broadly agree at 134 bps. [cross-check (asi1): two reads disagreed (1.34 vs 0.6); held for review]",
-      "change_reason": "new_event: OAT-Bund spread widened to ~134 bps by 21 Dec 2026 (up from 129.6 bps on 15 Dec 2026), per aktiencheck.de and ANSA market data dated 21 Dec 2026.",
+      "as_of": "2026-12-28",
+      "fact": "On 28 December 2026 (published 5:34 AM ET), BNN Bloomberg reported France 10Y OAT at 4.706% and Germany 10Y Bund at 3.266%, implying an OAT-Bund spread of ~144 basis points (1.44 percentage points). Corroborated by ANSA (28 Dec 2026, 08:41 CET) reporting French OAT at 4.67% and German Bund at 3.23%, also ~144 bps.",
+      "rationale": "Applying the rubric mechanically: OAT (4.706%) minus Bund (3.266%) = 0.440 percentage points = 144 bps = 1.44. This is a fresh same-day reading from a major newswire (Bloomberg/BNN) dated 28 Dec 2026, superseding the prior 21 Dec reading of 1.34 (134 bps). [cross-check (asi1): two reads disagreed (1.44 vs 0.65); held for review]",
+      "change_reason": "new_event: BNN Bloomberg and ANSA both report the OAT-Bund spread widened to ~144 bps on 28 December 2026, up from 134 bps on 21 December 2026, as euro zone yields rose to their highest since early December amid rising ECB rate expectations.",
       "dissent": [
         {
-          "view": "ideal-investisseur.fr reports 129.6 bps as of 15 Dec 2026 (OAT 4.40%, Bund 3.10%) \u2014 this is the prior week's reading, not today's",
-          "source": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
-        },
-        {
-          "view": "cbonds.com reports 131.8 bps as of 14 Dec 2026 \u2014 also a prior-week reading",
-          "source": "https://cbonds.com/indexes/173613/"
+          "view": "crossvolresearch.com (citing Banque de France and Bundesbank official daily yields) reported the spread at ~142 bps on 23 December 2026 (OAT 4.66%, Bund 3.24%)",
+          "source": "https://crossvolresearch.com/notes/the-oat-bund-spread-explained-france/"
         }
       ],
       "sources": [
-        "https://aktiencheck.de/en/artikel/euro-staatsanleihen-frankreich-zahlt-33-basispunkte-mehr-als-italien-wer-gilt-am",
-        "https://www.worldgovernmentbonds.com/spread/france-10-years-vs-germany-10-years/",
-        "https://ansa.it/sito/notizie/economia/2026/12/21/lo-spread-tra-btp-e-bund-tedeschi-apre-in-lieve-rialzo-a-1006-punti_75b581e1-c6b4-4b38-b891-9ceea65daaa6.html"
+        "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+        "https://ansa.it/sito/notizie/topnews/2026/12/28/lo-spread-tra-btp-e-bund-tedeschi-scende-a-1056-punti-in-apertura_91f6ba08-3196-4b49-a2e6-33543b461a03.html",
+        "https://crossvolresearch.com/notes/the-oat-bund-spread-explained-france/",
+        "https://tradingeconomics.com/france/government-bond-yield"
       ],
       "type": "value",
       "domain": "Sovereigns & the Monetary Order",
       "crosscheck": {
-        "second_value": 0.6,
+        "second_value": 0.65,
         "agree": false,
         "by": "asi1",
         "provider": "asi1",
@@ -1506,8 +1475,9 @@
       "prev_value": 1.38,
       "changed_on": "2026-12-08",
       "citecheck": {
-        "verdict": "not_found",
-        "url": "https://aktiencheck.de/en/artikel/euro-staatsanleihen-frankreich-zahlt-33-basispunkte-mehr-als-italien-wer-gilt-am"
+        "verdict": "verified",
+        "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+        "matched": "4.706"
       }
     }
   },
@@ -1522,11 +1492,10 @@
     "copper_deficit_timing",
     "dc_moratoria",
     "direct_lending_default",
+    "dollar_reserve_share",
     "drought_chip_farm",
     "export_controls",
     "fab_concentration",
-    "funded_ratio",
-    "genius_impl",
     "gpu_refi_stress",
     "hormuz_fertilizer",
     "hormuz_redsea_status",
@@ -1534,11 +1503,12 @@
     "insurer_exits",
     "license_flow",
     "oat_bund",
-    "plan_financing",
+    "pension_leverage_event",
+    "rating_action",
+    "re_blacklist",
     "redemption_gates",
     "regional_bank_stress",
     "reservoir_stress",
-    "ss_reform_news",
     "subprime_auto_dpd",
     "trade_actions",
     "truce_status",
