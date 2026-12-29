@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T21:55:25.745729+00:00",
+  "generated": "2026-12-29T19:04:05.831561+00:00",
   "version": "1.0",
   "calibration": {
     "calm_overall": 5.5,
@@ -126,7 +126,7 @@
     }
   },
   "sensitivity": {
-    "as_of_overall": 7.7,
+    "as_of_overall": 7.5,
     "max_story_swing": 2,
     "max_overall_swing": 0.4,
     "movers": [
@@ -161,6 +161,26 @@
         "overall_swing": 0.0
       },
       {
+        "id": "license_flow",
+        "label": "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen)",
+        "story": "Critical minerals as a weapon",
+        "set": 4,
+        "weight": 1.5,
+        "story_swing": 1,
+        "set_swing": 0.4,
+        "overall_swing": 0.4
+      },
+      {
+        "id": "taiwan_tension",
+        "label": "Taiwan / cross-strait tension (0 calm / 1 elevated / 2 crisis)",
+        "story": "The lithography (ASML) chokepoint",
+        "set": 4,
+        "weight": 1.5,
+        "story_swing": 1,
+        "set_swing": 0.4,
+        "overall_swing": 0.1
+      },
+      {
         "id": "real10",
         "label": "US 10y real yield (TIPS, %)",
         "story": "Developing-world debt crisis",
@@ -188,7 +208,7 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
       },
       {
         "id": "gpu_refi_stress",
@@ -198,7 +218,7 @@
         "weight": 1.0,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.3
+        "overall_swing": 0.4
       },
       {
         "id": "china_export_curbs",
@@ -206,6 +226,16 @@
         "story": "Food & fertilizer fragility",
         "set": 5,
         "weight": 1.0,
+        "story_swing": 1,
+        "set_swing": 0.3,
+        "overall_swing": 0.4
+      },
+      {
+        "id": "move",
+        "label": "MOVE index (Treasury volatility)",
+        "story": "Treasury basis trade (hidden leverage)",
+        "set": 1,
+        "weight": 1.5,
         "story_swing": 1,
         "set_swing": 0.3,
         "overall_swing": 0.3
@@ -218,37 +248,7 @@
         "weight": 1.5,
         "story_swing": 1,
         "set_swing": 0.3,
-        "overall_swing": 0.2
-      },
-      {
-        "id": "dxy",
-        "label": "Broad US dollar index (FRED DTWEXBGS)",
-        "story": "Developing-world debt crisis",
-        "set": 3,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.2
-      },
-      {
-        "id": "license_flow",
-        "label": "Rare-earth export license flow (0 flowing / 1 slowing / 2 frozen)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "weight": 1.5,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.2
-      },
-      {
-        "id": "re_blacklist",
-        "label": "US domestic RE producer blacklist (0 none / 1 entity-specific ban / 2 sector-wide ban)",
-        "story": "Critical minerals as a weapon",
-        "set": 4,
-        "weight": 1.0,
-        "story_swing": 1,
-        "set_swing": 0.3,
-        "overall_swing": 0.2
+        "overall_swing": 0.3
       }
     ],
     "note": "The overall is tail-weighted, not a flat mean, so a single indicator still can't swing it far - the headline is robust by construction. The leverage that matters is on each STORY: the indicators below are where a wrong fact does the most damage and most deserves cross-checking."
