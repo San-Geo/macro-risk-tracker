@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30 23:21 UTC",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 18:58 UTC",
   "aggregates": {
     "1": 5.7,
     "3": 5.1,
@@ -9,7 +9,7 @@
     "5": 5.4,
     "overall": 7.7
   },
-  "narrative": "**EOD MACRO-RISK BRIEF | 30 December 2026**\n\n**Headline:**\nOverall macro risk stands at High, with eight stories at High or above and no intraday shifts.\n\n**Stories with Level Changes:**\nNone.\n\n**Highest-Risk Story to Watch:**\nPrivate credit's opaque expansion (High, level 8)\u2014the single highest-scored risk on the tracker.\n\n---\n\n**Context:**\nNo drivers changed band since the previous run. The High overall score reflects persistent concentration: eight stories at High or above, led by Private credit's opaque expansion, Japan fiscal / JGB / carry trade, Developing-world debt crisis, China's price spillover, AI build-out circular financing, AI power & the grid bottleneck, Food & fertilizer fragility, and Sea lanes & undersea cables. Six additional stories remain Elevated. No relief signals emerged today.",
+  "narrative": "**EOD MACRO-RISK BRIEF | 31 DEC 2026**\n\n**HEADLINE**\nMacro risk remains High with no intraday moves, 8 stories at High or above.\n\n**NO STORIES CHANGED BAND TODAY**\nAll positions held from previous close.\n\n**HIGHEST-RISK WATCH**\nPrivate credit's opaque expansion (High, level 8)\u2014widest reach into undermonitored leverage channels; critical to monitor given absence of real-time disclosure or stress-test coverage across non-bank intermediaries.",
   "stories": [
     {
       "id": "s1_basis_trade",
@@ -23,7 +23,7 @@
         {
           "id": "sofr_effr_spread",
           "label": "SOFR minus EFFR (%)",
-          "value": 0.07,
+          "value": 0.06,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -32,13 +32,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/SOFR",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "provenance": "FRED"
         },
         {
           "id": "move",
           "label": "MOVE index (Treasury volatility)",
-          "value": 88.6419,
+          "value": 100.0559,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -46,8 +46,10 @@
           "source": "market:^MOVE",
           "cadence": "daily",
           "stale": false,
+          "band_raw": 1,
+          "buffer_held": true,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "Market"
         },
         {
@@ -81,14 +83,14 @@
         5,
         5,
         5,
-        5,
+        6,
         6,
         6,
         6
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 1
       }
     },
@@ -104,7 +106,7 @@
         {
           "id": "usdjpy",
           "label": "USD/JPY (yen strengthening = lower = risk)",
-          "value": 162.378,
+          "value": 162.868,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -113,7 +115,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/JPY=X",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "Market"
         },
         {
@@ -169,7 +171,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -185,7 +187,7 @@
         {
           "id": "hy_oas",
           "label": "US high-yield OAS (%, \u2248310bps)",
-          "value": 3.51,
+          "value": 3.56,
           "band": 1,
           "baseline_band": 0,
           "weight": 1.0,
@@ -196,7 +198,7 @@
           "band_raw": 0,
           "buffer_held": true,
           "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "provenance": "FRED"
         },
         {
@@ -252,7 +254,7 @@
       ],
       "trend": {
         "prev": 8,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -333,7 +335,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -364,7 +366,7 @@
         {
           "id": "usdcny",
           "label": "USD/CNY (yuan depreciation = higher = risk)",
-          "value": 6.6532,
+          "value": 6.6543,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -373,7 +375,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/CNY=X",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "Market"
         },
         {
@@ -414,7 +416,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -503,14 +505,14 @@
         7,
         7,
         7,
-        7,
+        6,
         6,
         6,
         6
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": -1
       }
     },
@@ -526,7 +528,7 @@
         {
           "id": "peg_deviation",
           "label": "Largest stablecoin max peg deviation (%)",
-          "value": 0.1,
+          "value": 0.12,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.5,
@@ -535,7 +537,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "DefiLlama"
         },
         {
@@ -550,7 +552,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://defillama.com/stablecoins",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "DefiLlama"
         },
         {
@@ -591,7 +593,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -616,7 +618,7 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
-          "as_of": "2026-12-29",
+          "as_of": "2026-12-30",
           "provenance": "FRED"
         },
         {
@@ -672,7 +674,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -738,7 +740,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -820,7 +822,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -901,7 +903,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -983,7 +985,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1025,7 +1027,7 @@
           "source_url": "https://fred.stlouisfed.org/series/DRSFRMACBS",
           "as_of": "2026-07-01",
           "provenance": "FRED",
-          "age_days": 182,
+          "age_days": 183,
           "stale_for_cadence": true
         },
         {
@@ -1066,7 +1068,7 @@
       ],
       "trend": {
         "prev": 5,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1147,7 +1149,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1174,7 +1176,7 @@
           "source_url": "https://emp.lbl.gov/queues",
           "as_of": "2025-12-31",
           "provenance": "Agent",
-          "age_days": 367,
+          "age_days": 368,
           "stale_for_cadence": true
         },
         {
@@ -1230,7 +1232,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1312,7 +1314,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1393,7 +1395,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1475,7 +1477,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1556,7 +1558,7 @@
       ],
       "trend": {
         "prev": 6,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1641,7 +1643,7 @@
       ],
       "trend": {
         "prev": 7,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     },
@@ -1657,7 +1659,7 @@
         {
           "id": "vix",
           "label": "Equity volatility (VIX)",
-          "value": 16.82,
+          "value": 18.59,
           "band": 0,
           "baseline_band": 0,
           "weight": 1.0,
@@ -1666,13 +1668,13 @@
           "cadence": "daily",
           "stale": false,
           "source_url": "https://finance.yahoo.com/quote/^VIX",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "Market"
         },
         {
           "id": "move_ccp",
           "label": "Treasury volatility (MOVE)",
-          "value": 88.6419,
+          "value": 100.0559,
           "band": 0,
           "baseline_band": 0,
           "weight": 0.5,
@@ -1680,8 +1682,10 @@
           "source": "market:^MOVE",
           "cadence": "daily",
           "stale": false,
+          "band_raw": 1,
+          "buffer_held": true,
           "source_url": "https://finance.yahoo.com/quote/^MOVE",
-          "as_of": "2026-12-30",
+          "as_of": "2026-12-31",
           "provenance": "Market"
         },
         {
@@ -1709,7 +1713,7 @@
         5,
         5,
         5,
-        5,
+        4,
         4,
         4,
         4,
@@ -1722,7 +1726,7 @@
       ],
       "trend": {
         "prev": 4,
-        "since": "2026-12-23",
+        "since": "2026-12-24",
         "change": 0
       }
     }
@@ -3758,7 +3762,7 @@
     "live_total": 19,
     "fell_back": 0,
     "agent_last": "2026-12-28",
-    "agent_days_ago": 2,
+    "agent_days_ago": 3,
     "agent_flags": 9,
     "offline": false,
     "carried": [
@@ -3777,7 +3781,7 @@
   "aggregates_trend": {
     "overall": {
       "prev": 7.8,
-      "since": "2026-12-23",
+      "since": "2026-12-24",
       "change": -0.1,
       "crosses_methodology": false,
       "ref_version": "3.1",
@@ -4253,8 +4257,8 @@
       {
         "id": "vix",
         "label": "VIX",
-        "value": 15.55,
-        "as_of": "2026-12-29",
+        "value": 16.82,
+        "as_of": "2026-12-30",
         "unit": "",
         "note": "Expected US stock-market volatility - the most-watched fear gauge. Calm markets usually sit below ~20.",
         "url": "https://fred.stlouisfed.org/series/VIXCLS"
@@ -4271,8 +4275,8 @@
       {
         "id": "hy_oas",
         "label": "High-yield spread",
-        "value": 3.51,
-        "as_of": "2026-12-29",
+        "value": 3.56,
+        "as_of": "2026-12-30",
         "unit": "pp",
         "note": "The extra yield markets demand to lend to risky companies - the market's own price of credit stress. Calm is roughly below ~4.",
         "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
